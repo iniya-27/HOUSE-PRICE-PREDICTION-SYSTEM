@@ -33,5 +33,5 @@ The dataset is **synthetic**, generated inside the code from realistic pricing r
 - Add charts of similar houses to the Streamlit app
 
 ## Author
-**YOUR NAME** · [LinkedIn](https://www.linkedin.com/in/YOUR_PROFILE) · [GitHub](https://github.com/iniya-27)
+**YOUR NAME** · [LinkedIn](https://www.linkedin.com/in/iniya-s-238280386/) · [GitHub](https://github.com/iniya-27)
 
