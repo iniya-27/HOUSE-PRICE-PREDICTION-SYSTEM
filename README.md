@@ -26,13 +26,6 @@ The model's error is about **4× smaller than simply guessing the average price*
 
 **What the model learned:** +1 sq ft adds about ₹5,400 · each year of age lowers the price by ~₹0.9 lakh · each km from the metro lowers it by ~₹2.5 lakhs · parking adds ~₹5 lakhs.
 
-![EDA](images/01_eda_overview.png)
-
-| Actual vs predicted | Feature impact |
-|---|---|
-| ![actual vs predicted](images/02_actual_vs_predicted.png) | ![feature impact](images/03_feature_impact.png) |
-
-
 ## How to Run
 ```bash
 pip install -r requirements.txt
