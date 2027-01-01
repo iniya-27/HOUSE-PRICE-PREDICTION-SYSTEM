@@ -1,0 +1,3041 @@
+location,area_sqft,bedrooms,bathrooms,age_years,parking,furnishing,metro_distance_km,price_lakhs
+Adyar,886.0,1,1.0,26.0,1,Unfurnished,4.0,85.2
+Velachery,1569.0,2,2.0,27.0,0,Unfurnished,2.4,96.2
+Porur,1078.0,1,2.0,22.0,1,Fully-furnished,5.9,44.9
+T Nagar,2032.0,3,4.0,3.0,0,Unfurnished,4.8,201.2
+Adyar,793.0,1,1.0,22.0,0,Unfurnished,5.8,87.4
+Tambaram,1470.0,3,3.0,20.0,1,Unfurnished,5.0,76.1
+T Nagar,1782.0,3,3.0,1.0,1,Semi-furnished,6.3,183.3
+Adyar,727.0,1,2.0,17.0,1,Unfurnished,6.7,89.6
+Tambaram,14740.0,1,1.0,1.0,1,Unfurnished,4.9,74.6
+Porur,1491.0,3,3.0,19.0,0,Unfurnished,7.9,76.5
+Velachery,1011.0,1,1.0,25.0,1,Semi-furnished,9.0,68.0
+Velachery,1306.0,2,1.0,19.0,1,Semi-furnished,0.3,94.0
+OMR,1919.0,3,3.0,24.0,1,Semi-furnished,1.2,105.1
+Anna Nagar,1540.0,3,3.0,24.0,0,Semi-furnished,9.3,108.0
+Adyar,1204.0,2,1.0,23.0,1,Semi-furnished,6.9,93.6
+OMR,1309.0,1,1.0,15.0,0,Semi-furnished,8.6,62.2
+OMR,1641.0,2,2.0,23.0,1,Unfurnished,6.4,94.2
+Velachery,2057.0,4,5.0,2.0,0,Semi-furnished,7.8,136.0
+OMR,1816.0,4,3.0,11.0,1,,9.2,90.5
+Porur,1783.0,3,2.0,8.0,1,Unfurnished,9.0,121.0
+Tambaram,2205.0,4,4.0,,0,Unfurnished,3.9,116.6
+Adyar,630.0,1,1.0,29.0,1,Unfurnished,9.4,50.5
+Porur,685.0,1,1.0,23.0,1,Semi-furnished,0.5,55.7
+Velachery,450.0,1,1.0,2.0,0,Fully-furnished,9.9,40.6
+Anna Nagar,1832.0,3,3.0,13.0,1,Semi-furnished,3.7,149.8
+Porur,450.0,2,3.0,1.0,0,Unfurnished,7.2,34.7
+Anna Nagar,1387.0,3,3.0,30.0,1,Semi-furnished,1.0,125.3
+OMR,1790.0,3,3.0,11.0,1,Unfurnished,9.0,91.0
+Tambaram,703.0,1,1.0,18.0,1,Semi-furnished,7.1,15.0
+Adyar,1074.0,1,1.0,18.0,1,Unfurnished,2.6,114.2
+Velachery,1275.0,2,3.0,1.0,1,Semi-furnished,7.2,97.4
+Anna Nagar,1775.0,2,1.0,22.0,0,Unfurnished,3.7,130.2
+T Nagar,641.0,1,1.0,3.0,1,Unfurnished,8.4,94.3
+Tambaram,15670.0,2,2.0,24.0,1,Unfurnished,7.2,46.0
+Velachery,1757.0,4,4.0,16.0,0,Unfurnished,8.7,113.9
+Adyar,1477.0,3,4.0,22.0,0,Unfurnished,0.5,129.2
+OMR,1485.0,3,2.0,4.0,0,Fully-furnished,9.5,90.7
+Adyar,2034.0,3,3.0,30.0,0,,5.2,149.2
+Tambaram,1516.0,3,3.0,21.0,1,Semi-furnished,5.8,57.9
+Adyar,1393.0,1,1.0,26.0,0,Semi-furnished,3.3,110.7
+T Nagar,1235.0,1,1.0,5.0,1,Unfurnished,8.8,105.9
+Adyar,1732.0,4,4.0,11.0,0,Semi-furnished,6.4,153.5
+Anna Nagar,1258.0,3,2.0,7.0,1,Fully-furnished,4.4,131.8
+Velachery,1732.0,3,3.0,4.0,1,Semi-furnished,6.7,134.8
+Tambaram,1454.0,2,2.0,7.0,1,Semi-furnished,0.3,87.5
+OMR,1971.0,2,2.0,10.0,0,Unfurnished,10.0,91.0
+Anna Nagar,1005.0,1,2.0,3.0,1,Semi-furnished,8.7,106.2
+T Nagar,1441.0,2,3.0,2.0,1,Semi-furnished,0.9,172.5
+Adyar,1578.0,2,1.0,4.0,0,Unfurnished,7.2,144.3
+Tambaram,1610.0,3,2.0,19.0,0,Semi-furnished,7.6,40.4
+Velachery,1971.0,4,5.0,2.0,0,Unfurnished,2.1,168.0
+OMR,1601.0,2,2.0,22.0,0,Semi-furnished,2.0,83.8
+T Nagar,1857.0,3,4.0,0.0,0,Unfurnished,6.8,175.2
+T Nagar,2387.0,4,3.0,21.0,0,Fully-furnished,3.9,201.5
+OMR,1826.0,3,2.0,4.0,1,Fully-furnished,6.4,108.4
+Porur,871.0,1,1.0,18.0,0,Semi-furnished,0.4,64.3
+Anna Nagar,686.0,3,2.0,11.0,0,Unfurnished,7.5,86.3
+Anna Nagar,1739.0,2,1.0,11.0,0,Semi-furnished,5.8,132.0
+T Nagar,1213.0,2,,26.0,0,Semi-furnished,3.4,113.6
+Adyar,1548.0,3,3.0,24.0,1,Semi-furnished,4.8,129.6
+T Nagar,1315.0,3,3.0,15.0,0,Unfurnished,9.0,122.0
+OMR,2058.0,2,1.0,25.0,0,Fully-furnished,8.9,96.6
+Velachery,2004.0,2,2.0,0.0,0,Unfurnished,7.5,141.2
+Adyar,837.0,1,1.0,12.0,0,Unfurnished,9.1,88.0
+OMR,1539.0,2,2.0,14.0,1,Unfurnished,9.3,71.9
+Adyar,1251.0,2,2.0,1.0,0,Unfurnished,6.7,130.9
+T Nagar,745.0,1,1.0,11.0,0,Unfurnished,7.7,79.1
+Porur,1726.0,3,3.0,14.0,1,Unfurnished,5.8,111.0
+Tambaram,1330.0,3,3.0,22.0,1,Unfurnished,6.8,49.5
+T Nagar,1624.0,1,2.0,17.0,0,Fully-furnished,2.0,154.6
+OMR,2643.0,5,5.0,26.0,0,Unfurnished,6.3,145.5
+Adyar,2067.0,3,2.0,29.0,0,Unfurnished,0.5,153.8
+T Nagar,1955.0,3,2.0,11.0,0,Unfurnished,2.6,171.7
+T Nagar,1197.0,2,1.0,0.0,0,Fully-furnished,1.5,149.6
+Anna Nagar,809.0,3,2.0,4.0,1,Fully-furnished,5.8,98.5
+OMR,2027.0,2,2.0,22.0,0,Semi-furnished,7.2,104.2
+Velachery,1249.0,3,3.0,2.0,1,Semi-furnished,4.0,96.4
+OMR,1424.0,2,2.0,4.0,0,Semi-furnished,2.2,95.7
+Adyar,1213.0,2,1.0,21.0,0,Unfurnished,8.5,109.6
+Anna Nagar,1451.0,3,2.0,12.0,0,Semi-furnished,5.0,129.7
+Anna Nagar,2607.0,4,3.0,21.0,0,Unfurnished,7.4,172.9
+Tambaram,1243.0,2,2.0,7.0,1,Semi-furnished,3.4,69.2
+Tambaram,1259.0,3,3.0,26.0,1,Semi-furnished,0.7,77.3
+Anna Nagar,1502.0,2,2.0,3.0,0,Unfurnished,1.8,146.3
+Velachery,1543.0,4,3.0,0.0,1,Semi-furnished,8.4,129.1
+Anna Nagar,799.0,2,2.0,27.0,0,Semi-furnished,2.4,99.5
+OMR,511.0,1,1.0,6.0,0,Semi-furnished,9.4,20.1
+T Nagar,1108.0,2,2.0,22.0,0,Semi-furnished,9.0,105.3
+T Nagar,1292.0,2,1.0,10.0,0,Fully-furnished,7.1,138.5
+Velachery,1004.0,2,2.0,22.0,0,Unfurnished,1.0,67.9
+Anna Nagar,895.0,2,1.0,4.0,1,,5.9,104.2
+OMR,925.0,2,2.0,2.0,0,Unfurnished,8.5,48.5
+OMR,1197.0,2,2.0,4.0,1,Unfurnished,2.8,98.6
+Porur,1333.0,2,1.0,18.0,0,Fully-furnished,6.2,60.8
+OMR,576.0,1,2.0,22.0,1,Unfurnished,1.2,39.3
+OMR,1117.0,1,1.0,14.0,0,Unfurnished,3.5,52.9
+OMR,1568.0,2,1.0,5.0,1,Semi-furnished,7.9,96.0
+Tambaram,1328.0,2,2.0,11.0,0,Fully-furnished,0.3,83.8
+Adyar,709.0,1,1.0,11.0,0,Unfurnished,8.5,67.8
+Porur,1210.0,1,1.0,18.0,1,Fully-furnished,1.8,75.1
+Adyar,1379.0,1,1.0,22.0,1,Semi-furnished,9.0,113.0
+Velachery,1772.0,3,4.0,3.0,1,Fully-furnished,2.3,156.9
+OMR,574.0,1,1.0,8.0,1,Fully-furnished,10.0,15.0
+Tambaram,1729.0,2,,16.0,0,Fully-furnished,3.9,77.2
+OMR,1156.0,2,1.0,26.0,1,Unfurnished,6.0,53.2
+T Nagar,1488.0,3,3.0,24.0,1,Semi-furnished,5.0,137.9
+Anna Nagar,1727.0,3,3.0,11.0,1,Semi-furnished,9.3,123.1
+Adyar,951.0,1,2.0,15.0,0,Fully-furnished,7.2,105.9
+Tambaram,982.0,1,1.0,2.0,1,Unfurnished,9.3,43.5
+Adyar,1328.0,1,1.0,13.0,1,Unfurnished,2.1,126.8
+Anna Nagar,1747.0,3,2.0,9.0,1,Semi-furnished,1.6,157.1
+Anna Nagar,1112.0,3,3.0,30.0,1,Unfurnished,9.5,81.7
+T Nagar,678.0,2,,5.0,0,Unfurnished,7.1,84.3
+Tambaram,1036.0,2,2.0,17.0,0,Unfurnished,4.3,18.0
+Porur,1575.0,3,3.0,16.0,0,Fully-furnished,4.3,101.7
+Adyar,1962.0,3,3.0,23.0,1,Semi-furnished,5.4,170.8
+Velachery,1129.0,3,3.0,22.0,0,Unfurnished,9.4,69.9
+T Nagar,1219.0,1,,3.0,0,Unfurnished,2.3,124.6
+Porur,1291.0,2,2.0,9.0,1,Semi-furnished,1.5,106.6
+Anna Nagar,1313.0,2,1.0,14.0,0,Unfurnished,2.1,110.8
+T Nagar,907.0,1,1.0,9.0,0,,5.2,124.5
+Adyar,1159.0,2,2.0,12.0,0,Unfurnished,0.9,117.9
+Porur,1486.0,3,3.0,10.0,0,Fully-furnished,1.8,100.8
+Porur,1430.0,2,2.0,5.0,1,Semi-furnished,9.4,94.5
+Anna Nagar,1390.0,3,3.0,12.0,0,Semi-furnished,1.8,120.5
+Porur,877.0,2,1.0,10.0,1,Semi-furnished,5.9,57.9
+Anna Nagar,1104.0,2,1.0,23.0,1,Fully-furnished,1.5,110.0
+Adyar,1023.0,2,2.0,20.0,0,Unfurnished,3.0,112.0
+Anna Nagar,1902.0,3,3.0,0.0,0,Fully-furnished,9.4,176.8
+Velachery,2102.0,4,5.0,23.0,0,Semi-furnished,2.4,145.0
+Tambaram,1549.0,2,2.0,11.0,1,Semi-furnished,1.4,91.1
+Adyar,2172.0,4,4.0,8.0,0,Semi-furnished,7.6,194.8
+T Nagar,1232.0,1,1.0,24.0,0,Fully-furnished,8.0,102.7
+Porur,1235.0,2,1.0,3.0,0,Unfurnished,8.2,69.3
+Tambaram,733.0,1,1.0,25.0,1,Semi-furnished,4.2,24.0
+Tambaram,1494.0,2,1.0,11.0,1,Semi-furnished,7.2,62.7
+OMR,1153.0,1,1.0,12.0,0,Fully-furnished,6.7,63.2
+T Nagar,1426.0,2,1.0,27.0,0,Semi-furnished,3.7,142.4
+OMR,1622.0,3,3.0,30.0,1,Unfurnished,1.5,83.9
+OMR,1260.0,2,3.0,16.0,1,Unfurnished,1.3,71.7
+Adyar,822.0,1,1.0,5.0,1,Fully-furnished,2.8,131.6
+Velachery,1359.0,2,2.0,27.0,0,Unfurnished,9.0,70.4
+T Nagar,1345.0,1,1.0,24.0,0,Fully-furnished,8.6,124.1
+OMR,1395.0,2,1.0,5.0,1,Fully-furnished,2.3,109.3
+OMR,1717.0,2,1.0,27.0,0,Fully-furnished,1.9,100.1
+OMR,1276.0,2,2.0,25.0,0,Semi-furnished,6.3,64.7
+OMR,1250.0,3,3.0,12.0,1,Unfurnished,6.6,65.8
+Anna Nagar,2243.0,3,2.0,4.0,1,Unfurnished,0.6,192.9
+OMR,1916.0,3,2.0,23.0,0,Semi-furnished,9.2,74.9
+Anna Nagar,1339.0,2,1.0,24.0,1,Unfurnished,1.7,104.5
+Adyar,921.0,2,2.0,10.0,0,Unfurnished,9.1,116.1
+Velachery,1164.0,2,2.0,1.0,1,Unfurnished,7.4,79.7
+Velachery,1575.0,3,2.0,23.0,0,Semi-furnished,4.8,109.9
+Anna Nagar,1804.0,2,2.0,,1,Fully-furnished,7.3,140.2
+Porur,2580.0,3,3.0,8.0,0,Semi-furnished,6.9,153.5
+Porur,1266.0,2,1.0,16.0,0,Semi-furnished,6.5,72.4
+Anna Nagar,1465.0,1,1.0,21.0,1,Semi-furnished,3.5,131.5
+Porur,1214.0,2,1.0,2.0,0,Semi-furnished,2.8,76.9
+Anna Nagar,1431.0,2,1.0,29.0,1,Semi-furnished,3.3,120.4
+OMR,1202.0,1,1.0,20.0,0,Fully-furnished,1.9,66.0
+Anna Nagar,863.0,1,2.0,1.0,0,Unfurnished,5.2,90.5
+OMR,1899.0,4,5.0,4.0,0,Fully-furnished,6.5,131.6
+Velachery,1457.0,3,2.0,19.0,1,Semi-furnished,0.5,125.3
+Porur,2031.0,3,3.0,24.0,0,Unfurnished,4.6,120.3
+OMR,1146.0,2,2.0,26.0,0,Semi-furnished,9.1,57.3
+Velachery,1526.0,3,3.0,15.0,0,Unfurnished,0.6,117.4
+Anna Nagar,1722.0,3,4.0,7.0,1,Unfurnished,7.7,158.7
+Tambaram,469.0,1,1.0,21.0,1,Semi-furnished,7.8,15.0
+T Nagar,745.0,1,1.0,4.0,0,Unfurnished,9.3,84.7
+Anna Nagar,1770.0,3,,27.0,1,Unfurnished,9.4,117.3
+Porur,1449.0,2,1.0,18.0,0,Semi-furnished,7.4,71.2
+T Nagar,492.0,1,1.0,11.0,0,,4.8,86.2
+Adyar,1035.0,1,1.0,23.0,0,Fully-furnished,3.6,116.6
+OMR,881.0,2,2.0,7.0,1,Unfurnished,8.5,51.2
+OMR,1163.0,1,2.0,11.0,1,Unfurnished,9.7,58.2
+Porur,2166.0,3,3.0,27.0,0,Semi-furnished,1.2,142.7
+Tambaram,1119.0,2,1.0,2.0,1,Fully-furnished,5.2,50.5
+OMR,2405.0,3,3.0,12.0,1,Unfurnished,9.2,138.7
+Anna Nagar,1280.0,2,2.0,16.0,0,Unfurnished,1.2,108.4
+Porur,1042.0,1,2.0,0.0,0,Unfurnished,9.0,64.0
+Anna Nagar,2179.0,4,4.0,4.0,1,Semi-furnished,8.1,175.4
+OMR,1874.0,3,3.0,23.0,1,Unfurnished,3.5,87.7
+Velachery,2088.0,2,1.0,0.0,0,Semi-furnished,8.5,126.1
+Adyar,2368.0,3,4.0,3.0,0,Fully-furnished,5.9,201.4
+Tambaram,1934.0,1,2.0,19.0,0,Semi-furnished,1.5,94.3
+OMR,2013.0,3,2.0,15.0,0,Fully-furnished,5.8,97.4
+OMR,561.0,1,1.0,18.0,0,Semi-furnished,0.3,15.8
+Porur,1004.0,1,1.0,13.0,0,,6.5,54.1
+OMR,1631.0,2,1.0,2.0,1,Fully-furnished,2.9,115.3
+Velachery,1514.0,2,2.0,9.0,0,Unfurnished,1.3,97.8
+Porur,1770.0,2,3.0,10.0,1,Unfurnished,5.4,119.7
+T Nagar,1180.0,2,1.0,23.0,0,Semi-furnished,9.3,122.4
+Porur,1965.0,3,2.0,12.0,1,Unfurnished,9.9,115.8
+OMR,2414.0,3,2.0,3.0,1,Unfurnished,6.1,145.5
+OMR,1707.0,3,3.0,22.0,1,Unfurnished,3.5,110.8
+OMR,1833.0,3,3.0,17.0,0,Fully-furnished,8.0,85.1
+Velachery,1671.0,2,2.0,5.0,0,Unfurnished,3.8,117.3
+Tambaram,1880.0,4,4.0,26.0,1,Semi-furnished,3.7,105.6
+Adyar,1528.0,4,3.0,2.0,0,Unfurnished,8.0,155.2
+Tambaram,1173.0,3,2.0,22.0,1,Unfurnished,6.1,44.0
+Velachery,1521.0,3,4.0,11.0,0,Fully-furnished,0.4,120.6
+T Nagar,1477.0,2,2.0,,0,Semi-furnished,6.1,141.8
+Porur,669.0,1,1.0,25.0,0,Unfurnished,6.2,17.4
+Velachery,1539.0,1,1.0,5.0,0,Semi-furnished,6.0,103.0
+Velachery,1437.0,2,1.0,11.0,0,Unfurnished,4.3,76.7
+OMR,1527.0,3,3.0,1.0,0,Semi-furnished,9.5,92.8
+Adyar,1153.0,2,2.0,27.0,0,Unfurnished,1.6,109.2
+Porur,1662.0,2,2.0,22.0,1,Semi-furnished,7.8,86.5
+Velachery,1733.0,4,3.0,15.0,0,Semi-furnished,8.4,104.5
+Velachery,1074.0,3,2.0,28.0,1,Unfurnished,5.5,76.1
+Velachery,1583.0,3,2.0,19.0,0,Unfurnished,5.5,111.3
+Adyar,1809.0,2,1.0,3.0,0,Semi-furnished,4.1,166.6
+Velachery,1791.0,3,3.0,27.0,0,Semi-furnished,1.7,113.5
+Tambaram,967.0,1,1.0,8.0,1,Unfurnished,8.3,15.0
+Adyar,915.0,1,1.0,20.0,1,Semi-furnished,4.7,99.6
+T Nagar,1432.0,3,2.0,30.0,0,Unfurnished,2.8,129.8
+T Nagar,901.0,2,1.0,29.0,0,Semi-furnished,9.5,73.3
+Velachery,2653.0,4,4.0,5.0,1,Unfurnished,7.3,182.1
+Tambaram,1014.0,1,1.0,6.0,0,Semi-furnished,2.0,31.7
+T Nagar,1020.0,1,1.0,8.0,1,Unfurnished,1.6,146.6
+Tambaram,1731.0,3,2.0,23.0,0,Unfurnished,0.3,47.7
+Velachery,1177.0,1,1.0,9.0,0,Unfurnished,6.0,78.2
+Adyar,450.0,1,1.0,29.0,1,Fully-furnished,0.6,90.6
+Velachery,1333.0,2,1.0,11.0,0,Unfurnished,4.3,93.9
+Adyar,915.0,1,1.0,26.0,0,Unfurnished,1.2,89.9
+OMR,1142.0,2,1.0,27.0,1,Unfurnished,8.1,57.4
+Porur,601.0,1,1.0,28.0,1,Unfurnished,4.5,15.0
+Anna Nagar,950.0,2,1.0,18.0,0,Fully-furnished,1.7,85.2
+Anna Nagar,1313.0,3,3.0,27.0,0,Fully-furnished,1.7,116.0
+Tambaram,1353.0,1,1.0,5.0,1,Fully-furnished,9.9,45.5
+OMR,839.0,1,1.0,0.0,0,Semi-furnished,6.6,46.3
+Velachery,1033.0,2,1.0,12.0,1,Semi-furnished,6.9,71.9
+Velachery,964.0,2,1.0,17.0,0,Fully-furnished,9.5,38.3
+OMR,1452.0,3,,26.0,1,Semi-furnished,1.1,86.0
+Tambaram,1308.0,2,2.0,13.0,0,Semi-furnished,3.0,67.3
+T Nagar,763.0,2,2.0,12.0,1,Unfurnished,2.1,135.3
+Adyar,1696.0,3,2.0,25.0,1,Semi-furnished,4.4,157.8
+Velachery,1033.0,1,1.0,15.0,1,Unfurnished,8.4,54.6
+Velachery,1568.0,3,3.0,16.0,1,Unfurnished,7.7,112.8
+T Nagar,923.0,1,,18.0,0,Semi-furnished,3.2,101.0
+T Nagar,1521.0,2,2.0,3.0,1,Fully-furnished,6.9,138.2
+Adyar,1315.0,2,1.0,25.0,1,Semi-furnished,5.6,122.0
+Velachery,1400.0,2,2.0,13.0,1,Unfurnished,8.7,84.4
+OMR,1621.0,3,3.0,17.0,1,,1.5,109.2
+Porur,1588.0,2,2.0,27.0,0,Unfurnished,4.8,79.9
+T Nagar,1453.0,3,4.0,20.0,0,Unfurnished,0.9,138.3
+T Nagar,1452.0,2,1.0,4.0,1,Semi-furnished,9.8,143.7
+Velachery,744.0,2,1.0,13.0,1,Unfurnished,5.0,68.6
+Tambaram,1337.0,2,3.0,24.0,0,Unfurnished,8.6,39.1
+Tambaram,450.0,2,1.0,,0,Unfurnished,7.9,15.0
+Velachery,450.0,1,1.0,21.0,1,Fully-furnished,5.5,19.2
+Tambaram,1217.0,2,1.0,18.0,0,Unfurnished,3.7,39.2
+Tambaram,1261.0,1,1.0,17.0,0,Unfurnished,7.3,27.5
+Velachery,2109.0,3,3.0,11.0,0,Fully-furnished,4.3,145.1
+OMR,1700.0,4,4.0,22.0,0,Semi-furnished,9.6,85.7
+Velachery,1919.0,3,3.0,4.0,0,Semi-furnished,4.3,134.0
+Adyar,1219.0,2,2.0,8.0,1,Unfurnished,8.3,116.9
+Porur,1591.0,3,4.0,16.0,0,Unfurnished,3.8,89.1
+T Nagar,1948.0,4,4.0,21.0,0,Semi-furnished,0.3,169.9
+OMR,1635.0,2,1.0,11.0,0,Unfurnished,7.0,76.3
+OMR,1550.0,2,1.0,27.0,1,Unfurnished,6.9,58.3
+Tambaram,1428.0,2,2.0,24.0,0,Unfurnished,8.2,42.5
+Velachery,924.0,2,2.0,13.0,0,Semi-furnished,9.4,67.8
+Adyar,938.0,1,1.0,16.0,0,Unfurnished,2.5,102.6
+Tambaram,673.0,1,2.0,28.0,1,Unfurnished,5.1,15.0
+Tambaram,1582.0,2,1.0,18.0,1,Unfurnished,8.2,51.6
+Tambaram,1247.0,2,1.0,19.0,0,Semi-furnished,6.3,43.5
+Porur,1049.0,2,1.0,5.0,1,Semi-furnished,8.4,70.0
+OMR,1558.0,3,3.0,7.0,0,Semi-furnished,4.9,106.8
+Velachery,1100.0,1,1.0,18.0,0,Unfurnished,1.9,62.4
+Adyar,1900.0,2,1.0,23.0,0,Semi-furnished,2.9,155.8
+Anna Nagar,2327.0,3,2.0,24.0,1,Unfurnished,2.2,193.6
+OMR,1608.0,3,3.0,14.0,0,Semi-furnished,0.6,118.8
+Anna Nagar,1045.0,2,2.0,13.0,1,Fully-furnished,8.2,108.7
+OMR,648.0,1,1.0,21.0,0,Unfurnished,7.8,15.0
+Velachery,2380.0,3,4.0,10.0,0,Fully-furnished,4.5,161.5
+Velachery,1610.0,3,3.0,2.0,1,Unfurnished,5.5,125.4
+Tambaram,807.0,1,1.0,8.0,0,Fully-furnished,9.8,15.0
+Adyar,1918.0,3,3.0,21.0,1,Fully-furnished,8.1,147.2
+Velachery,565.0,2,2.0,15.0,1,Semi-furnished,1.9,63.9
+Adyar,1171.0,2,2.0,3.0,1,Semi-furnished,0.8,122.5
+Tambaram,1271.0,1,1.0,10.0,1,Semi-furnished,4.8,54.9
+Velachery,1211.0,3,2.0,30.0,0,Unfurnished,7.3,73.6
+Anna Nagar,826.0,2,3.0,0.0,1,Unfurnished,3.3,99.0
+Adyar,2573.0,4,4.0,12.0,1,Fully-furnished,3.2,218.7
+Porur,1193.0,2,2.0,11.0,0,Semi-furnished,3.0,72.0
+Velachery,1579.0,3,3.0,24.0,0,Fully-furnished,8.7,112.3
+Adyar,1407.0,2,1.0,27.0,1,Unfurnished,5.8,113.3
+T Nagar,599.0,1,1.0,1.0,1,Semi-furnished,4.8,112.7
+Velachery,1119.0,1,2.0,21.0,1,Fully-furnished,4.5,69.3
+Porur,1494.0,2,1.0,8.0,0,Fully-furnished,4.2,96.1
+Velachery,1851.0,3,2.0,12.0,0,Semi-furnished,4.6,113.4
+Tambaram,1220.0,2,2.0,1.0,1,Semi-furnished,8.9,49.6
+Tambaram,1572.0,3,3.0,4.0,0,Unfurnished,5.6,67.3
+Tambaram,1223.0,2,1.0,26.0,0,Unfurnished,8.5,15.0
+OMR,1683.0,1,1.0,26.0,0,Unfurnished,6.6,74.6
+Velachery,450.0,1,1.0,22.0,0,Unfurnished,3.0,34.1
+Velachery,1689.0,2,1.0,22.0,0,Fully-furnished,0.3,112.2
+Velachery,1084.0,2,2.0,21.0,0,Fully-furnished,7.3,67.8
+Velachery,1105.0,2,2.0,23.0,0,Semi-furnished,6.0,68.1
+T Nagar,450.0,2,1.0,12.0,0,Unfurnished,1.5,94.4
+OMR,865.0,1,1.0,27.0,0,Fully-furnished,9.2,15.0
+Anna Nagar,1697.0,2,2.0,23.0,0,Unfurnished,8.3,122.0
+T Nagar,2539.0,3,3.0,11.0,0,Semi-furnished,8.2,193.9
+Velachery,1044.0,3,2.0,9.0,1,Unfurnished,9.6,71.7
+OMR,1066.0,2,2.0,0.0,0,Unfurnished,4.2,84.2
+Velachery,1637.0,2,1.0,30.0,1,Unfurnished,8.0,72.2
+Velachery,1536.0,2,1.0,30.0,1,Unfurnished,9.8,92.3
+Porur,1103.0,2,1.0,6.0,1,Fully-furnished,1.2,83.7
+Adyar,1311.0,2,2.0,15.0,0,Unfurnished,8.7,100.8
+T Nagar,1204.0,3,2.0,13.0,1,Fully-furnished,5.9,151.2
+Porur,1702.0,2,1.0,14.0,0,Fully-furnished,9.0,79.9
+Velachery,1789.0,2,2.0,15.0,1,Fully-furnished,5.6,124.2
+Tambaram,2269.0,3,2.0,19.0,1,Unfurnished,2.5,98.0
+Velachery,1851.0,3,3.0,20.0,1,Semi-furnished,3.9,133.0
+OMR,1727.0,3,3.0,6.0,0,Semi-furnished,8.9,87.5
+T Nagar,1474.0,3,2.0,13.0,0,Semi-furnished,6.7,131.9
+T Nagar,1862.0,3,2.0,22.0,1,Unfurnished,5.1,184.8
+Porur,908.0,2,1.0,25.0,1,Unfurnished,9.0,21.4
+Anna Nagar,2469.0,4,4.0,22.0,0,Semi-furnished,4.2,187.1
+T Nagar,1537.0,3,2.0,,0,Semi-furnished,5.0,167.4
+Adyar,2100.0,4,4.0,18.0,1,Semi-furnished,9.6,171.2
+Velachery,1003.0,2,1.0,14.0,1,Semi-furnished,5.4,73.2
+Anna Nagar,1911.0,2,3.0,22.0,0,Fully-furnished,2.6,123.5
+Porur,1598.0,2,1.0,0.0,1,Semi-furnished,1.1,114.8
+Tambaram,1306.0,2,2.0,17.0,0,Semi-furnished,0.5,76.7
+Velachery,1066.0,1,1.0,3.0,0,Unfurnished,8.5,48.0
+Adyar,961.0,2,2.0,5.0,1,Fully-furnished,6.2,108.2
+Porur,2294.0,4,5.0,2.0,1,Fully-furnished,6.7,176.4
+T Nagar,2006.0,4,3.0,,0,Semi-furnished,9.2,168.2
+Velachery,1457.0,3,3.0,13.0,0,Semi-furnished,1.8,104.8
+Anna Nagar,1497.0,3,2.0,18.0,0,Semi-furnished,6.7,118.8
+Velachery,1038.0,1,1.0,12.0,0,Fully-furnished,4.2,68.8
+T Nagar,486.0,2,2.0,16.0,0,Unfurnished,1.5,94.9
+Porur,508.0,1,1.0,29.0,0,Unfurnished,1.8,19.9
+Porur,1097.0,2,1.0,30.0,1,Fully-furnished,3.8,67.2
+OMR,1323.0,2,1.0,23.0,1,Semi-furnished,6.4,64.7
+Tambaram,816.0,2,2.0,18.0,0,Semi-furnished,5.6,23.4
+Anna Nagar,1797.0,3,4.0,1.0,0,Unfurnished,6.8,165.4
+Porur,1657.0,3,4.0,1.0,1,Fully-furnished,3.6,134.7
+Velachery,1480.0,2,2.0,9.0,0,Unfurnished,2.5,92.1
+Adyar,523.0,1,1.0,25.0,1,Unfurnished,2.5,62.2
+Tambaram,1293.0,1,1.0,14.0,0,Semi-furnished,2.1,48.2
+OMR,1385.0,2,2.0,0.0,0,Unfurnished,7.9,95.1
+Tambaram,771.0,1,1.0,8.0,1,Unfurnished,5.7,15.0
+OMR,450.0,1,1.0,2.0,0,Fully-furnished,4.8,33.3
+Tambaram,2355.0,4,4.0,9.0,0,Fully-furnished,2.2,111.2
+Adyar,1709.0,2,2.0,7.0,1,Unfurnished,0.4,156.9
+T Nagar,1208.0,2,2.0,15.0,1,Semi-furnished,5.3,134.1
+Adyar,2197.0,3,2.0,6.0,0,Semi-furnished,4.2,197.4
+Velachery,1954.0,3,3.0,4.0,0,Unfurnished,1.7,155.0
+OMR,1623.0,3,2.0,21.0,0,Fully-furnished,1.1,93.0
+Velachery,1512.0,2,1.0,21.0,0,Semi-furnished,2.9,116.0
+Velachery,1789.0,2,2.0,28.0,0,Semi-furnished,8.4,91.8
+OMR,2130.0,3,3.0,16.0,0,Semi-furnished,4.8,134.8
+T Nagar,1435.0,2,2.0,19.0,0,Fully-furnished,9.4,123.5
+OMR,1285.0,1,1.0,25.0,0,Semi-furnished,0.7,81.5
+T Nagar,1690.0,3,3.0,20.0,1,Unfurnished,0.6,174.8
+Anna Nagar,450.0,1,1.0,24.0,1,Unfurnished,5.5,50.1
+OMR,1444.0,1,1.0,16.0,0,Unfurnished,0.3,86.0
+OMR,1196.0,3,2.0,16.0,0,Semi-furnished,7.6,49.1
+Velachery,1391.0,3,3.0,8.0,0,Unfurnished,7.4,100.3
+Anna Nagar,1308.0,1,1.0,18.0,1,Semi-furnished,5.0,99.2
+OMR,1568.0,3,3.0,16.0,0,Unfurnished,5.7,85.0
+Anna Nagar,1452.0,2,2.0,29.0,1,Fully-furnished,9.2,119.7
+T Nagar,1433.0,3,3.0,3.0,1,Unfurnished,8.4,149.4
+Anna Nagar,1333.0,1,1.0,20.0,1,Unfurnished,2.5,102.5
+T Nagar,1627.0,3,3.0,13.0,1,Unfurnished,10.0,135.6
+OMR,1146.0,2,2.0,22.0,0,Fully-furnished,1.8,70.1
+Adyar,1891.0,3,2.0,13.0,0,Unfurnished,6.8,139.2
+Tambaram,558.0,1,1.0,1.0,1,Semi-furnished,2.7,18.8
+Adyar,1502.0,1,1.0,23.0,1,Semi-furnished,4.7,129.0
+Anna Nagar,1626.0,2,1.0,16.0,0,Fully-furnished,7.7,119.7
+Porur,764.0,1,1.0,20.0,0,Semi-furnished,7.7,34.7
+Anna Nagar,1185.0,2,1.0,16.0,1,Semi-furnished,8.8,101.7
+Velachery,2062.0,4,4.0,,0,Fully-furnished,0.2,181.2
+Adyar,1334.0,3,,4.0,0,Unfurnished,9.2,121.1
+Velachery,959.0,1,1.0,8.0,0,Semi-furnished,0.3,74.1
+T Nagar,450.0,1,1.0,26.0,0,Semi-furnished,9.5,69.3
+Anna Nagar,1570.0,2,2.0,17.0,0,Fully-furnished,5.8,142.4
+Tambaram,1451.0,3,2.0,19.0,1,Semi-furnished,9.1,61.3
+Anna Nagar,1705.0,3,3.0,15.0,0,Unfurnished,1.3,157.5
+Anna Nagar,2425.0,4,3.0,30.0,1,Semi-furnished,7.4,181.3
+OMR,1398.0,2,2.0,3.0,0,Semi-furnished,3.2,102.2
+Tambaram,1467.0,1,1.0,11.0,1,Semi-furnished,1.7,79.8
+Anna Nagar,1057.0,1,1.0,0.0,1,Unfurnished,7.9,108.2
+Velachery,1369.0,1,1.0,4.0,0,Unfurnished,2.5,93.1
+OMR,1385.0,3,2.0,20.0,1,Semi-furnished,2.2,82.2
+OMR,1777.0,3,3.0,20.0,0,Unfurnished,2.6,110.3
+Porur,1677.0,2,2.0,13.0,1,Semi-furnished,0.4,135.5
+Adyar,1018.0,1,1.0,13.0,0,Semi-furnished,0.4,123.9
+Adyar,1162.0,2,1.0,10.0,0,Semi-furnished,6.8,112.3
+OMR,2089.0,3,3.0,8.0,1,Unfurnished,6.1,115.9
+OMR,920.0,1,1.0,17.0,0,Semi-furnished,6.7,45.9
+Tambaram,1774.0,4,4.0,29.0,0,Semi-furnished,4.3,72.0
+OMR,2212.0,3,2.0,14.0,1,Semi-furnished,5.1,143.6
+Velachery,1727.0,2,1.0,30.0,0,Fully-furnished,2.4,92.4
+Adyar,1527.0,2,3.0,23.0,0,Unfurnished,2.4,142.9
+Tambaram,2082.0,3,2.0,19.0,0,Unfurnished,0.4,112.9
+OMR,1577.0,3,3.0,17.0,0,Unfurnished,1.8,101.6
+Porur,1395.0,2,1.0,,0,,0.5,118.6
+OMR,1298.0,1,2.0,6.0,1,Fully-furnished,2.9,69.1
+Velachery,1974.0,3,3.0,12.0,0,Semi-furnished,4.6,145.6
+Anna Nagar,1748.0,4,3.0,18.0,0,Semi-furnished,4.6,147.0
+Porur,2172.0,2,3.0,17.0,0,Semi-furnished,3.0,128.0
+Velachery,1232.0,2,2.0,7.0,1,Unfurnished,0.4,106.8
+OMR,1244.0,3,2.0,10.0,1,Unfurnished,8.9,65.8
+Tambaram,1182.0,2,1.0,22.0,1,Semi-furnished,5.8,38.2
+OMR,1540.0,2,2.0,2.0,1,Fully-furnished,2.1,101.4
+Velachery,1054.0,1,1.0,3.0,0,Semi-furnished,9.6,57.1
+Velachery,1863.0,3,2.0,23.0,0,Fully-furnished,8.8,126.3
+Tambaram,1569.0,3,3.0,26.0,1,Unfurnished,7.9,75.0
+Velachery,909.0,2,2.0,15.0,1,Unfurnished,7.2,59.8
+OMR,450.0,1,1.0,25.0,1,Fully-furnished,6.5,17.8
+T Nagar,487.0,1,1.0,13.0,1,Semi-furnished,2.4,77.8
+Velachery,2119.0,4,4.0,25.0,1,Unfurnished,6.0,149.0
+Velachery,1369.0,2,1.0,29.0,0,Unfurnished,3.1,66.9
+OMR,1473.0,3,3.0,0.0,0,Unfurnished,0.9,109.0
+Tambaram,1187.0,2,2.0,4.0,0,Unfurnished,7.2,63.9
+Adyar,1596.0,4,3.0,26.0,1,Semi-furnished,2.0,145.9
+Porur,450.0,1,1.0,26.0,0,Semi-furnished,7.3,16.4
+Porur,450.0,1,1.0,,1,Semi-furnished,8.2,15.0
+Adyar,581.0,1,1.0,,1,,6.9,65.0
+OMR,1432.0,2,2.0,8.0,1,Unfurnished,4.2,89.8
+Porur,1751.0,1,1.0,19.0,1,Semi-furnished,9.8,94.8
+Tambaram,1636.0,2,2.0,22.0,0,Fully-furnished,8.4,66.0
+Adyar,1335.0,2,1.0,24.0,1,Unfurnished,1.9,124.2
+Velachery,758.0,1,1.0,28.0,0,Unfurnished,3.5,38.9
+Anna Nagar,1797.0,3,3.0,10.0,0,Semi-furnished,3.8,159.7
+Porur,1257.0,2,2.0,17.0,1,Unfurnished,2.8,87.1
+Porur,1388.0,3,3.0,16.0,0,Unfurnished,5.7,61.8
+Velachery,1361.0,2,1.0,30.0,1,Semi-furnished,6.6,83.0
+Anna Nagar,1164.0,1,1.0,,0,Fully-furnished,1.0,93.1
+Velachery,1036.0,1,1.0,2.0,0,Unfurnished,0.3,93.1
+Velachery,1102.0,2,1.0,21.0,0,Semi-furnished,3.4,70.4
+Tambaram,752.0,2,3.0,14.0,1,Unfurnished,3.8,26.4
+Velachery,1522.0,3,2.0,23.0,0,Unfurnished,8.4,89.1
+Velachery,1311.0,2,2.0,21.0,0,Semi-furnished,4.6,77.5
+Anna Nagar,1907.0,3,2.0,4.0,0,Unfurnished,9.0,143.6
+Anna Nagar,492.0,1,1.0,19.0,0,Semi-furnished,7.7,51.6
+Tambaram,1984.0,3,2.0,11.0,0,Semi-furnished,7.5,77.3
+Anna Nagar,1362.0,2,2.0,7.0,0,Semi-furnished,3.2,129.8
+Tambaram,1316.0,2,2.0,9.0,1,Semi-furnished,7.2,69.6
+Porur,995.0,2,1.0,7.0,1,Semi-furnished,9.3,57.7
+Tambaram,989.0,3,3.0,24.0,1,Semi-furnished,9.9,27.2
+Adyar,651.0,1,1.0,20.0,1,Unfurnished,7.8,75.3
+Tambaram,1847.0,3,3.0,28.0,1,Semi-furnished,2.0,95.2
+OMR,1291.0,3,2.0,16.0,0,Unfurnished,10.0,55.5
+Porur,1757.0,3,4.0,20.0,0,Unfurnished,3.5,110.9
+OMR,1812.0,2,1.0,4.0,1,Unfurnished,5.4,126.8
+OMR,1148.0,1,1.0,26.0,0,Unfurnished,1.3,48.9
+Velachery,1279.0,1,1.0,10.0,1,Semi-furnished,1.7,93.7
+Porur,1225.0,2,2.0,22.0,0,Fully-furnished,4.5,62.2
+Anna Nagar,1911.0,3,3.0,11.0,1,,0.5,174.2
+T Nagar,1464.0,2,2.0,12.0,0,Semi-furnished,7.7,148.7
+OMR,1482.0,3,2.0,,1,Fully-furnished,5.6,125.5
+Velachery,1759.0,4,4.0,26.0,1,Fully-furnished,2.3,122.8
+Tambaram,1361.0,2,1.0,17.0,0,Semi-furnished,3.7,46.5
+Anna Nagar,2420.0,5,5.0,6.0,0,Unfurnished,5.0,191.3
+OMR,935.0,3,2.0,0.0,0,Unfurnished,7.5,59.6
+Tambaram,2026.0,4,4.0,15.0,1,Fully-furnished,1.6,130.2
+Tambaram,2101.0,3,3.0,19.0,1,Unfurnished,6.7,87.8
+Tambaram,828.0,1,1.0,7.0,1,Fully-furnished,1.2,46.4
+Adyar,1830.0,2,1.0,0.0,1,Semi-furnished,9.6,155.2
+Adyar,1540.0,2,2.0,14.0,0,Semi-furnished,7.7,122.5
+Anna Nagar,1835.0,2,1.0,10.0,1,Fully-furnished,4.1,153.4
+Velachery,799.0,1,1.0,20.0,1,Semi-furnished,5.6,57.7
+Adyar,1521.0,2,2.0,4.0,1,Unfurnished,1.9,159.3
+Adyar,910.0,3,2.0,21.0,1,Semi-furnished,1.6,112.1
+T Nagar,1234.0,1,1.0,13.0,0,Semi-furnished,5.1,125.4
+Tambaram,2110.0,3,2.0,26.0,1,Fully-furnished,5.8,79.6
+Velachery,1333.0,2,1.0,13.0,1,Semi-furnished,3.0,83.2
+Porur,450.0,2,1.0,10.0,0,Semi-furnished,7.9,27.4
+Velachery,701.0,2,1.0,9.0,0,Unfurnished,0.6,64.6
+OMR,830.0,1,1.0,21.0,1,Fully-furnished,3.6,52.2
+OMR,1908.0,2,1.0,15.0,0,Semi-furnished,7.4,103.5
+Velachery,1051.0,2,2.0,26.0,1,Unfurnished,7.9,50.5
+Velachery,621.0,1,1.0,9.0,0,Semi-furnished,5.2,54.2
+T Nagar,1958.0,3,3.0,25.0,0,Semi-furnished,8.8,141.8
+Anna Nagar,1525.0,2,2.0,27.0,0,Semi-furnished,7.7,101.1
+Anna Nagar,1571.0,2,2.0,24.0,1,Unfurnished,3.4,122.0
+Anna Nagar,1001.0,1,1.0,13.0,0,Unfurnished,3.2,98.2
+Anna Nagar,2114.0,4,3.0,21.0,1,Semi-furnished,1.8,157.2
+Porur,1339.0,2,1.0,2.0,1,Fully-furnished,8.9,94.7
+Anna Nagar,450.0,1,1.0,8.0,0,Unfurnished,7.4,40.2
+Anna Nagar,831.0,2,1.0,13.0,0,Unfurnished,7.9,70.0
+OMR,979.0,1,1.0,14.0,1,Semi-furnished,7.7,45.4
+T Nagar,1319.0,3,3.0,13.0,1,Unfurnished,4.7,173.9
+T Nagar,1782.0,2,1.0,7.0,1,Semi-furnished,4.8,158.3
+T Nagar,1036.0,2,3.0,12.0,1,Fully-furnished,2.8,141.5
+Tambaram,1100.0,1,1.0,12.0,1,Unfurnished,7.2,45.2
+Porur,2502.0,4,3.0,13.0,0,Unfurnished,9.6,141.2
+OMR,1441.0,3,3.0,30.0,0,Semi-furnished,8.2,52.6
+Tambaram,1136.0,2,2.0,16.0,0,Unfurnished,4.6,39.2
+Adyar,1416.0,3,3.0,6.0,0,Unfurnished,7.3,135.4
+Tambaram,774.0,2,2.0,14.0,0,Semi-furnished,8.5,16.6
+Anna Nagar,1668.0,3,3.0,8.0,0,Unfurnished,9.6,136.4
+Velachery,1884.0,3,4.0,29.0,0,Semi-furnished,10.0,89.7
+OMR,1109.0,2,2.0,28.0,0,Unfurnished,8.8,15.0
+OMR,1901.0,4,3.0,3.0,0,Fully-furnished,9.6,129.9
+Anna Nagar,1255.0,2,3.0,18.0,0,Unfurnished,3.3,90.0
+Velachery,1544.0,3,3.0,29.0,1,Semi-furnished,9.9,90.1
+T Nagar,1029.0,2,1.0,13.0,1,Unfurnished,7.0,115.7
+Anna Nagar,1000.0,1,2.0,1.0,0,Fully-furnished,9.0,95.0
+Tambaram,650.0,1,1.0,12.0,0,Unfurnished,3.9,15.0
+Tambaram,1510.0,2,2.0,12.0,1,Fully-furnished,8.8,61.1
+Porur,1258.0,3,2.0,20.0,0,Unfurnished,0.9,80.4
+OMR,1273.0,3,3.0,19.0,0,Semi-furnished,4.6,68.1
+Tambaram,836.0,1,1.0,25.0,0,Unfurnished,1.9,15.0
+Anna Nagar,816.0,1,1.0,2.0,0,Unfurnished,0.4,113.8
+Tambaram,1084.0,2,2.0,22.0,1,Semi-furnished,4.0,39.6
+Velachery,1635.0,3,2.0,10.0,0,Unfurnished,1.3,131.6
+Adyar,1551.0,3,3.0,6.0,1,Semi-furnished,4.4,162.7
+Velachery,1059.0,1,1.0,1.0,1,Semi-furnished,4.1,99.9
+Porur,1547.0,2,2.0,9.0,0,Semi-furnished,7.8,95.9
+OMR,2279.0,3,2.0,3.0,0,Fully-furnished,7.7,151.6
+OMR,1453.0,2,3.0,14.0,0,Semi-furnished,9.9,80.8
+T Nagar,2411.0,4,3.0,2.0,1,Unfurnished,3.4,216.8
+Porur,1617.0,3,3.0,23.0,1,Fully-furnished,6.2,99.0
+Tambaram,2066.0,4,3.0,,1,Fully-furnished,4.0,124.2
+OMR,1136.0,3,2.0,4.0,0,Fully-furnished,3.5,78.5
+Tambaram,1987.0,4,4.0,30.0,1,Unfurnished,5.0,109.7
+Velachery,808.0,1,1.0,7.0,1,Unfurnished,6.9,52.2
+OMR,1522.0,3,4.0,7.0,0,Semi-furnished,0.5,115.4
+Adyar,1233.0,2,2.0,10.0,0,Semi-furnished,1.1,155.5
+Tambaram,450.0,1,1.0,19.0,0,Fully-furnished,5.5,15.0
+Velachery,717.0,1,1.0,27.0,1,Unfurnished,10.0,23.9
+Tambaram,1966.0,3,3.0,23.0,0,Fully-furnished,6.8,67.1
+Anna Nagar,1645.0,3,2.0,9.0,0,Fully-furnished,6.6,146.1
+Porur,2047.0,3,2.0,20.0,0,Unfurnished,4.5,116.3
+OMR,1497.0,1,1.0,5.0,1,Unfurnished,7.3,97.3
+OMR,450.0,1,1.0,14.0,0,Fully-furnished,2.8,21.9
+Porur,1524.0,3,2.0,10.0,0,Semi-furnished,4.1,99.9
+Tambaram,1114.0,1,1.0,14.0,1,Unfurnished,1.0,53.3
+T Nagar,1147.0,3,2.0,14.0,1,Unfurnished,3.4,143.2
+Adyar,1174.0,1,1.0,18.0,0,Unfurnished,9.3,70.6
+Porur,1016.0,2,2.0,10.0,1,Semi-furnished,1.1,90.0
+Tambaram,919.0,2,2.0,25.0,1,Unfurnished,8.8,21.4
+OMR,2019.0,3,3.0,27.0,1,Fully-furnished,2.2,116.1
+Anna Nagar,1622.0,2,2.0,9.0,0,Fully-furnished,0.8,150.2
+Adyar,1072.0,2,1.0,14.0,1,Unfurnished,8.8,88.9
+Velachery,1187.0,2,2.0,28.0,0,Semi-furnished,2.0,63.0
+Velachery,1885.0,3,2.0,27.0,1,Semi-furnished,1.7,137.8
+Velachery,1588.0,2,2.0,18.0,1,Semi-furnished,8.1,90.2
+Porur,1495.0,1,1.0,28.0,0,Fully-furnished,6.4,76.3
+Anna Nagar,785.0,1,1.0,30.0,1,Semi-furnished,7.7,59.7
+Tambaram,1180.0,1,1.0,24.0,1,Semi-furnished,5.3,40.8
+Anna Nagar,830.0,1,1.0,28.0,1,Unfurnished,3.6,69.9
+Adyar,450.0,1,1.0,26.0,0,Unfurnished,5.7,70.1
+Anna Nagar,1844.0,3,4.0,28.0,0,Unfurnished,6.5,117.1
+Tambaram,1233.0,3,3.0,4.0,0,Semi-furnished,4.2,73.7
+Adyar,1191.0,2,2.0,19.0,0,Unfurnished,3.3,130.7
+Anna Nagar,916.0,1,1.0,20.0,0,Semi-furnished,2.3,76.6
+Tambaram,1775.0,4,4.0,5.0,0,Semi-furnished,0.9,96.9
+Anna Nagar,2443.0,4,5.0,17.0,0,Semi-furnished,3.4,203.9
+OMR,1689.0,3,2.0,27.0,1,Unfurnished,3.3,95.9
+T Nagar,1861.0,3,3.0,20.0,0,Semi-furnished,5.7,161.5
+Tambaram,773.0,1,1.0,12.0,1,Semi-furnished,6.7,33.1
+Anna Nagar,1484.0,2,2.0,8.0,0,Unfurnished,3.4,132.1
+Adyar,1505.0,2,,28.0,0,Semi-furnished,2.3,135.3
+OMR,2141.0,4,4.0,15.0,0,Fully-furnished,6.2,131.0
+Tambaram,1401.0,3,2.0,25.0,1,Semi-furnished,7.1,49.9
+Tambaram,924.0,1,1.0,13.0,1,Semi-furnished,3.5,40.9
+OMR,1363.0,2,2.0,8.0,0,Unfurnished,9.8,63.0
+Tambaram,1178.0,2,2.0,17.0,1,Semi-furnished,1.0,74.3
+Tambaram,2119.0,3,3.0,28.0,0,Unfurnished,8.8,81.6
+Porur,1728.0,1,1.0,0.0,1,Semi-furnished,8.1,100.9
+Adyar,1566.0,3,3.0,3.0,0,Unfurnished,5.2,143.2
+OMR,1485.0,2,2.0,,0,Semi-furnished,3.4,57.2
+Velachery,1817.0,3,3.0,22.0,0,Semi-furnished,7.9,116.4
+Anna Nagar,1150.0,2,2.0,17.0,1,Fully-furnished,1.9,113.9
+Velachery,936.0,2,1.0,,0,Semi-furnished,6.5,61.5
+T Nagar,454.0,1,1.0,2.0,1,Unfurnished,0.6,105.6
+T Nagar,1988.0,4,4.0,7.0,0,Semi-furnished,0.5,213.0
+Anna Nagar,1648.0,2,1.0,25.0,1,Fully-furnished,5.4,128.1
+Porur,1715.0,4,3.0,18.0,0,Fully-furnished,6.8,98.3
+OMR,1415.0,3,3.0,23.0,0,Unfurnished,3.3,72.3
+Tambaram,2225.0,4,4.0,25.0,1,Semi-furnished,2.6,118.1
+OMR,903.0,1,1.0,11.0,0,Unfurnished,4.7,36.9
+Tambaram,1995.0,4,4.0,6.0,0,Semi-furnished,8.4,115.9
+Porur,971.0,2,2.0,10.0,1,Unfurnished,7.6,52.4
+OMR,1167.0,1,1.0,12.0,1,Semi-furnished,5.1,56.4
+Porur,784.0,1,1.0,26.0,1,Semi-furnished,6.8,30.4
+T Nagar,1438.0,2,2.0,12.0,1,Semi-furnished,9.3,140.7
+T Nagar,1247.0,1,1.0,23.0,1,Semi-furnished,6.0,125.1
+OMR,1607.0,3,3.0,19.0,1,Unfurnished,9.3,69.4
+Adyar,1099.0,2,1.0,13.0,0,Semi-furnished,7.0,111.9
+OMR,695.0,1,,30.0,1,Unfurnished,3.4,33.2
+Velachery,1675.0,2,1.0,24.0,0,Fully-furnished,5.1,98.7
+T Nagar,2034.0,4,3.0,8.0,1,Unfurnished,5.1,193.3
+Porur,1758.0,2,2.0,6.0,1,Semi-furnished,2.8,126.1
+Velachery,1363.0,1,1.0,3.0,0,Unfurnished,6.9,61.3
+T Nagar,1592.0,1,1.0,16.0,1,Semi-furnished,6.4,153.6
+Anna Nagar,540.0,1,1.0,4.0,1,Unfurnished,7.6,73.1
+Anna Nagar,1222.0,2,2.0,22.0,1,Unfurnished,9.3,89.8
+Anna Nagar,1969.0,2,3.0,29.0,0,Fully-furnished,1.0,155.5
+OMR,1619.0,2,2.0,11.0,1,Semi-furnished,1.6,114.6
+Adyar,962.0,1,1.0,24.0,1,Semi-furnished,4.7,99.8
+Velachery,1817.0,3,2.0,11.0,0,Semi-furnished,5.6,117.8
+Porur,1322.0,1,1.0,27.0,0,Fully-furnished,7.4,57.2
+Tambaram,1754.0,2,2.0,6.0,1,Fully-furnished,0.7,96.9
+Adyar,684.0,2,2.0,10.0,0,Unfurnished,5.1,102.5
+T Nagar,1125.0,2,3.0,20.0,1,Unfurnished,5.5,111.8
+Adyar,1551.0,3,2.0,3.0,1,Semi-furnished,4.4,163.2
+Anna Nagar,1540.0,4,4.0,1.0,0,Semi-furnished,9.3,134.7
+Adyar,1665.0,2,2.0,16.0,1,Semi-furnished,3.7,136.9
+T Nagar,1383.0,2,1.0,14.0,1,Fully-furnished,8.7,130.2
+Adyar,1289.0,3,3.0,16.0,0,Semi-furnished,4.1,128.7
+Anna Nagar,1624.0,3,2.0,13.0,1,Semi-furnished,4.2,152.0
+Velachery,1820.0,3,2.0,15.0,1,Fully-furnished,6.5,136.3
+Porur,631.0,1,1.0,17.0,1,Unfurnished,7.6,15.0
+Velachery,1228.0,1,1.0,6.0,0,Semi-furnished,1.7,76.8
+Adyar,1287.0,2,1.0,21.0,0,Semi-furnished,4.5,118.5
+T Nagar,1468.0,2,,28.0,1,Fully-furnished,2.7,139.1
+Anna Nagar,1894.0,2,3.0,2.0,0,Unfurnished,3.7,156.4
+Adyar,725.0,1,1.0,12.0,0,Unfurnished,3.7,85.2
+Velachery,1655.0,2,1.0,3.0,1,Semi-furnished,7.1,111.8
+Tambaram,524.0,1,1.0,21.0,0,Semi-furnished,4.3,15.0
+OMR,1012.0,1,1.0,22.0,1,Unfurnished,1.7,50.0
+Adyar,1128.0,3,4.0,18.0,0,Semi-furnished,2.7,128.2
+T Nagar,1254.0,3,3.0,9.0,1,Semi-furnished,2.8,164.1
+T Nagar,1083.0,2,1.0,27.0,0,Unfurnished,4.9,102.0
+Velachery,1132.0,2,2.0,6.0,0,Semi-furnished,9.4,76.3
+Velachery,1219.0,3,3.0,25.0,1,Unfurnished,7.0,84.6
+OMR,1254.0,3,2.0,1.0,1,Fully-furnished,9.8,70.0
+T Nagar,469.0,1,1.0,3.0,1,Fully-furnished,1.8,110.1
+Anna Nagar,690.0,1,2.0,4.0,1,Semi-furnished,9.1,73.5
+OMR,1171.0,3,3.0,6.0,0,Unfurnished,2.7,65.6
+Porur,1652.0,3,3.0,13.0,0,Fully-furnished,0.7,106.2
+Velachery,1889.0,3,3.0,20.0,0,Semi-furnished,7.2,125.2
+Tambaram,2811.0,5,5.0,25.0,0,Fully-furnished,7.3,137.2
+Adyar,1443.0,4,4.0,15.0,0,Unfurnished,4.5,144.5
+Adyar,997.0,1,1.0,,0,Semi-furnished,8.0,106.9
+Porur,1478.0,2,2.0,27.0,1,Unfurnished,9.7,74.7
+Porur,1729.0,3,4.0,27.0,1,,4.2,85.3
+Tambaram,1459.0,2,2.0,6.0,1,Unfurnished,2.5,78.1
+Tambaram,862.0,1,1.0,2.0,0,Semi-furnished,7.9,27.1
+Porur,1339.0,1,2.0,11.0,1,Fully-furnished,7.8,88.7
+OMR,1369.0,2,2.0,20.0,1,Unfurnished,3.3,86.1
+OMR,688.0,1,1.0,22.0,1,Unfurnished,9.6,15.0
+Adyar,788.0,2,2.0,2.0,0,Semi-furnished,8.5,90.1
+Porur,1987.0,3,3.0,5.0,0,Semi-furnished,8.1,106.3
+Anna Nagar,450.0,1,1.0,25.0,1,Unfurnished,4.5,62.0
+Anna Nagar,1474.0,2,2.0,17.0,1,Semi-furnished,9.2,129.6
+Adyar,1260.0,1,1.0,23.0,1,Semi-furnished,2.3,111.1
+T Nagar,2080.0,4,4.0,2.0,1,Unfurnished,6.1,203.7
+OMR,1694.0,2,1.0,30.0,1,Semi-furnished,3.5,73.7
+OMR,960.0,2,2.0,14.0,1,Semi-furnished,7.3,33.5
+OMR,2017.0,4,3.0,22.0,0,Unfurnished,7.2,124.6
+Anna Nagar,1111.0,3,3.0,17.0,1,Unfurnished,6.4,101.5
+Velachery,2380.0,4,3.0,28.0,1,Unfurnished,4.4,167.7
+Adyar,2214.0,4,4.0,13.0,0,Unfurnished,7.1,196.1
+Porur,1351.0,1,1.0,10.0,0,Unfurnished,5.8,65.5
+OMR,1775.0,3,3.0,6.0,0,Unfurnished,7.7,106.6
+OMR,1482.0,2,2.0,21.0,0,Semi-furnished,6.1,66.4
+Tambaram,942.0,2,1.0,27.0,1,Semi-furnished,8.5,22.9
+Anna Nagar,1920.0,3,4.0,4.0,1,Semi-furnished,8.2,165.1
+OMR,1603.0,3,3.0,29.0,1,Unfurnished,9.3,73.8
+Adyar,1814.0,2,2.0,,0,Unfurnished,6.9,154.4
+Velachery,1924.0,2,2.0,4.0,0,Semi-furnished,6.1,129.2
+Adyar,2095.0,3,2.0,,0,Semi-furnished,9.6,180.9
+Porur,1908.0,4,4.0,6.0,1,Unfurnished,6.6,123.4
+Porur,1350.0,2,1.0,6.0,1,Unfurnished,0.3,90.5
+Anna Nagar,1438.0,3,3.0,8.0,0,Semi-furnished,8.7,128.8
+Anna Nagar,1600.0,2,2.0,4.0,1,Unfurnished,0.5,139.6
+OMR,1335.0,2,2.0,13.0,0,Unfurnished,9.1,65.1
+Velachery,1278.0,2,3.0,11.0,0,Unfurnished,9.6,80.1
+Velachery,2320.0,3,2.0,21.0,0,Semi-furnished,2.8,151.3
+Adyar,1639.0,2,,14.0,1,Fully-furnished,4.2,162.3
+Anna Nagar,2337.0,4,4.0,13.0,0,Unfurnished,1.6,184.4
+OMR,1015.0,1,,16.0,1,Unfurnished,9.8,32.4
+Tambaram,1377.0,2,3.0,20.0,0,Semi-furnished,3.3,57.4
+Velachery,1182.0,3,4.0,3.0,1,Semi-furnished,7.8,110.6
+Tambaram,1204.0,2,1.0,5.0,1,Semi-furnished,4.1,61.6
+Tambaram,1254.0,2,2.0,13.0,1,Semi-furnished,10.0,41.1
+Adyar,1337.0,2,2.0,28.0,0,Unfurnished,7.3,96.4
+Anna Nagar,1182.0,1,1.0,19.0,0,Unfurnished,4.5,95.8
+OMR,2291.0,4,4.0,11.0,0,Unfurnished,7.2,136.6
+Anna Nagar,1733.0,2,1.0,0.0,1,Fully-furnished,6.7,154.2
+Tambaram,1029.0,3,3.0,27.0,0,Unfurnished,9.2,26.7
+Velachery,1128.0,1,1.0,4.0,0,Fully-furnished,0.7,78.0
+OMR,1767.0,3,,24.0,0,Unfurnished,1.5,105.2
+OMR,1668.0,3,3.0,,1,Unfurnished,1.4,127.5
+Adyar,1097.0,1,1.0,12.0,0,Fully-furnished,9.2,103.8
+Tambaram,1857.0,4,3.0,7.0,1,Unfurnished,5.0,94.2
+Anna Nagar,689.0,2,2.0,24.0,1,Unfurnished,5.1,82.5
+Adyar,1165.0,2,1.0,3.0,1,Unfurnished,1.4,112.9
+T Nagar,2254.0,3,3.0,22.0,1,Semi-furnished,5.1,197.2
+Velachery,450.0,1,1.0,23.0,0,Semi-furnished,5.3,37.9
+Porur,1298.0,3,3.0,13.0,0,Semi-furnished,5.1,79.5
+Anna Nagar,1888.0,3,4.0,10.0,0,Semi-furnished,8.6,145.6
+OMR,1327.0,3,2.0,2.0,0,Semi-furnished,8.0,86.8
+Anna Nagar,1012.0,2,2.0,16.0,0,Fully-furnished,4.4,87.7
+OMR,959.0,1,2.0,7.0,1,Semi-furnished,2.2,76.2
+T Nagar,450.0,1,1.0,8.0,1,Semi-furnished,4.5,81.6
+Anna Nagar,743.0,2,2.0,3.0,0,Fully-furnished,4.2,109.4
+Adyar,1432.0,2,1.0,27.0,1,Unfurnished,3.7,95.3
+Velachery,1117.0,2,2.0,17.0,1,Unfurnished,8.1,68.3
+Anna Nagar,1393.0,2,1.0,30.0,0,Fully-furnished,1.0,114.6
+Velachery,1325.0,2,1.0,14.0,0,Unfurnished,5.0,91.3
+OMR,1540.0,1,1.0,10.0,0,Semi-furnished,3.5,94.7
+Porur,577.0,1,1.0,23.0,1,Semi-furnished,8.4,22.4
+Porur,1247.0,2,2.0,9.0,1,Unfurnished,3.3,75.1
+Velachery,1232.0,2,1.0,,1,Unfurnished,6.3,75.1
+OMR,1245.0,1,1.0,8.0,0,Unfurnished,9.8,46.0
+Velachery,959.0,2,2.0,8.0,1,Unfurnished,7.7,73.8
+OMR,450.0,1,1.0,13.0,1,Semi-furnished,5.9,15.0
+Tambaram,1712.0,2,2.0,4.0,1,Semi-furnished,6.9,81.7
+Porur,1802.0,2,1.0,18.0,1,Semi-furnished,8.3,103.7
+Velachery,2572.0,4,3.0,23.0,1,Fully-furnished,2.5,188.9
+Anna Nagar,1761.0,2,1.0,25.0,1,Semi-furnished,2.5,135.4
+Tambaram,2212.0,4,4.0,5.0,1,Semi-furnished,3.2,125.4
+OMR,1694.0,3,2.0,1.0,1,Fully-furnished,3.0,121.8
+OMR,1211.0,2,1.0,4.0,1,Semi-furnished,3.2,87.4
+Anna Nagar,1645.0,2,2.0,23.0,0,Unfurnished,4.5,142.3
+Velachery,822.0,2,3.0,26.0,0,Unfurnished,6.7,45.4
+Tambaram,1520.0,2,2.0,3.0,1,Semi-furnished,4.1,66.3
+Anna Nagar,1345.0,1,1.0,12.0,0,Fully-furnished,0.8,118.5
+OMR,877.0,2,2.0,15.0,0,Unfurnished,2.4,45.3
+Velachery,2004.0,3,3.0,15.0,1,Fully-furnished,5.4,126.5
+Adyar,1953.0,3,2.0,22.0,0,Semi-furnished,9.4,161.2
+Velachery,1628.0,3,3.0,18.0,0,Unfurnished,1.2,115.7
+T Nagar,1804.0,3,2.0,4.0,0,Fully-furnished,3.3,193.0
+OMR,2215.0,3,3.0,26.0,0,Unfurnished,1.8,137.8
+OMR,1334.0,3,3.0,18.0,1,Unfurnished,5.3,74.2
+T Nagar,731.0,1,1.0,12.0,1,Unfurnished,4.5,102.9
+Anna Nagar,929.0,1,1.0,26.0,1,Semi-furnished,2.9,90.8
+OMR,1746.0,3,2.0,28.0,0,Unfurnished,4.4,88.0
+Adyar,1515.0,2,2.0,26.0,0,Unfurnished,3.0,121.0
+Velachery,665.0,2,2.0,15.0,1,Fully-furnished,2.0,70.6
+OMR,2056.0,3,3.0,10.0,0,Unfurnished,4.0,126.2
+Porur,1508.0,1,1.0,17.0,1,Semi-furnished,6.7,86.3
+Adyar,2201.0,3,3.0,7.0,0,Unfurnished,3.3,171.2
+Tambaram,1961.0,2,2.0,15.0,1,Semi-furnished,5.2,99.1
+OMR,1187.0,3,4.0,21.0,1,Unfurnished,7.3,77.7
+Porur,1450.0,2,2.0,12.0,1,Unfurnished,2.8,91.4
+Anna Nagar,1039.0,2,2.0,21.0,0,Fully-furnished,8.8,87.6
+Porur,987.0,2,3.0,19.0,0,Unfurnished,4.9,78.0
+Velachery,1256.0,2,2.0,10.0,1,Semi-furnished,7.2,100.2
+Adyar,1652.0,2,2.0,7.0,1,Semi-furnished,7.5,127.4
+Adyar,2083.0,4,4.0,0.0,1,Unfurnished,4.5,204.6
+T Nagar,963.0,1,1.0,2.0,1,Semi-furnished,4.6,141.5
+Adyar,1753.0,2,2.0,26.0,0,Unfurnished,8.7,129.9
+Anna Nagar,1425.0,1,1.0,13.0,0,Semi-furnished,6.8,115.9
+Porur,1297.0,3,3.0,15.0,0,Unfurnished,8.8,70.6
+Porur,1967.0,3,3.0,25.0,1,Unfurnished,0.3,127.8
+Porur,1232.0,2,3.0,11.0,0,Fully-furnished,4.1,81.3
+OMR,2092.0,2,3.0,21.0,0,Unfurnished,4.0,123.4
+T Nagar,1244.0,2,2.0,1.0,1,Fully-furnished,3.1,169.2
+Velachery,953.0,1,1.0,9.0,1,Semi-furnished,5.2,87.2
+T Nagar,1791.0,3,2.0,25.0,1,Unfurnished,5.1,167.3
+Velachery,688.0,1,1.0,4.0,0,Semi-furnished,7.4,48.3
+T Nagar,823.0,1,1.0,28.0,1,Fully-furnished,3.6,94.4
+T Nagar,1319.0,2,2.0,9.0,0,Semi-furnished,8.9,127.4
+Adyar,1414.0,1,1.0,30.0,0,Semi-furnished,7.5,105.7
+Velachery,1279.0,1,1.0,8.0,0,Fully-furnished,0.3,101.3
+OMR,450.0,1,1.0,27.0,1,Fully-furnished,3.5,24.0
+Anna Nagar,750.0,2,2.0,3.0,0,Unfurnished,0.6,89.9
+OMR,1668.0,3,2.0,28.0,1,Unfurnished,7.6,85.4
+Anna Nagar,1682.0,3,2.0,13.0,1,Unfurnished,1.6,141.4
+Anna Nagar,913.0,1,1.0,,1,Unfurnished,1.4,82.2
+Velachery,1547.0,3,3.0,19.0,1,Semi-furnished,5.7,110.2
+T Nagar,1517.0,2,1.0,25.0,1,Fully-furnished,1.1,158.2
+Velachery,1920.0,3,4.0,14.0,1,Fully-furnished,5.1,137.3
+Porur,1051.0,2,2.0,22.0,1,Fully-furnished,1.9,75.2
+OMR,2140.0,3,2.0,0.0,1,Unfurnished,5.3,146.3
+T Nagar,1265.0,2,2.0,9.0,0,Semi-furnished,8.0,131.5
+OMR,2133.0,4,3.0,4.0,0,Unfurnished,5.0,125.7
+Porur,1876.0,3,3.0,8.0,0,Fully-furnished,6.3,132.1
+Porur,914.0,1,1.0,13.0,1,Semi-furnished,6.3,27.7
+T Nagar,1262.0,2,1.0,4.0,0,Semi-furnished,9.0,121.9
+Tambaram,1559.0,2,1.0,16.0,1,Semi-furnished,3.9,84.2
+Anna Nagar,1922.0,3,2.0,,0,Semi-furnished,5.4,159.9
+Porur,729.0,1,1.0,13.0,1,Unfurnished,2.0,38.7
+Velachery,1169.0,1,1.0,5.0,0,Unfurnished,1.0,93.1
+Tambaram,1727.0,2,2.0,10.0,0,Semi-furnished,8.7,54.3
+Porur,1655.0,3,3.0,24.0,0,Unfurnished,0.7,125.6
+Tambaram,894.0,2,1.0,23.0,1,Fully-furnished,7.3,17.0
+Anna Nagar,971.0,2,2.0,30.0,1,Fully-furnished,9.2,68.2
+OMR,1631.0,3,3.0,15.0,1,Unfurnished,1.2,101.3
+Porur,908.0,2,2.0,5.0,1,Semi-furnished,3.2,76.6
+Velachery,1533.0,2,2.0,25.0,1,Semi-furnished,1.2,93.0
+Porur,1873.0,3,3.0,3.0,0,Semi-furnished,8.9,128.7
+Porur,1425.0,2,1.0,30.0,1,Semi-furnished,7.5,72.7
+Anna Nagar,450.0,1,1.0,18.0,1,Unfurnished,8.4,40.6
+Porur,2001.0,4,4.0,15.0,0,Unfurnished,3.8,144.7
+T Nagar,1990.0,4,4.0,22.0,1,Fully-furnished,6.4,175.9
+Velachery,2122.0,4,4.0,19.0,0,Semi-furnished,8.6,124.0
+Velachery,1844.0,3,3.0,3.0,0,Semi-furnished,3.8,128.0
+Adyar,579.0,1,1.0,,1,Unfurnished,1.3,88.1
+Porur,2122.0,3,2.0,18.0,0,Semi-furnished,4.8,127.8
+OMR,1589.0,3,3.0,23.0,0,Unfurnished,4.0,84.3
+Adyar,1885.0,2,2.0,29.0,0,Fully-furnished,9.1,133.3
+Anna Nagar,1338.0,2,2.0,3.0,0,Unfurnished,8.8,106.6
+T Nagar,1296.0,1,1.0,16.0,1,Unfurnished,6.3,136.1
+Porur,1300.0,3,3.0,11.0,1,Unfurnished,2.6,99.6
+T Nagar,2212.0,3,3.0,11.0,0,Fully-furnished,4.4,186.8
+Anna Nagar,1554.0,2,2.0,15.0,1,Semi-furnished,4.1,138.2
+Velachery,1316.0,1,1.0,27.0,0,Fully-furnished,2.0,88.6
+Velachery,780.0,1,1.0,8.0,1,Unfurnished,4.0,68.9
+T Nagar,1651.0,2,3.0,2.0,0,Semi-furnished,3.8,172.9
+Tambaram,1423.0,3,3.0,14.0,0,Unfurnished,9.2,58.6
+Anna Nagar,1495.0,3,2.0,27.0,0,Semi-furnished,5.0,104.5
+Porur,1909.0,1,1.0,29.0,0,Unfurnished,1.5,88.8
+Anna Nagar,1778.0,3,3.0,18.0,0,Unfurnished,5.6,132.4
+Porur,1419.0,2,1.0,22.0,1,Semi-furnished,2.9,87.3
+Anna Nagar,1525.0,2,2.0,17.0,0,Fully-furnished,6.1,140.3
+Anna Nagar,1463.0,2,3.0,12.0,0,,6.6,118.6
+Velachery,1775.0,3,2.0,10.0,0,Fully-furnished,3.2,142.4
+Porur,1762.0,2,3.0,13.0,0,,9.6,97.2
+Porur,1488.0,2,1.0,20.0,0,Semi-furnished,4.9,69.0
+OMR,991.0,2,1.0,26.0,0,Semi-furnished,6.7,54.0
+Anna Nagar,1838.0,3,3.0,23.0,0,Unfurnished,1.5,142.0
+T Nagar,1866.0,3,3.0,7.0,1,Fully-furnished,2.7,194.7
+Anna Nagar,884.0,1,1.0,4.0,0,Unfurnished,1.1,86.2
+Anna Nagar,1611.0,3,,21.0,0,Unfurnished,6.0,121.0
+Porur,1224.0,1,1.0,7.0,0,Semi-furnished,6.3,69.7
+Velachery,450.0,1,1.0,21.0,1,Unfurnished,3.4,33.5
+Anna Nagar,1394.0,3,3.0,6.0,0,Unfurnished,2.4,141.0
+T Nagar,1889.0,4,4.0,6.0,0,Semi-furnished,2.9,184.5
+Porur,1051.0,1,1.0,1.0,1,Unfurnished,7.4,71.8
+Adyar,1063.0,2,2.0,10.0,0,Unfurnished,3.4,100.5
+Velachery,1923.0,3,3.0,18.0,1,Unfurnished,6.0,130.4
+OMR,865.0,2,,15.0,1,Semi-furnished,1.5,66.3
+Porur,944.0,1,1.0,27.0,1,Unfurnished,3.5,52.8
+Adyar,1254.0,1,1.0,10.0,1,,7.4,120.8
+Anna Nagar,1723.0,3,3.0,25.0,1,Semi-furnished,3.4,149.5
+Tambaram,1726.0,2,2.0,28.0,1,Unfurnished,9.3,49.0
+T Nagar,1150.0,2,1.0,18.0,0,Semi-furnished,2.7,116.6
+OMR,1258.0,2,2.0,18.0,0,Fully-furnished,3.6,69.1
+Velachery,1457.0,2,2.0,8.0,0,Unfurnished,5.1,84.5
+Porur,1218.0,2,1.0,3.0,1,Fully-furnished,5.4,101.3
+Velachery,981.0,1,1.0,13.0,0,Unfurnished,0.6,60.4
+Adyar,867.0,2,1.0,12.0,1,Semi-furnished,6.3,106.4
+Porur,1767.0,3,3.0,28.0,0,Fully-furnished,6.1,80.7
+T Nagar,1302.0,2,2.0,3.0,1,Unfurnished,0.9,139.7
+Tambaram,2839.0,5,5.0,19.0,0,Semi-furnished,5.2,145.6
+OMR,1722.0,3,,13.0,1,Semi-furnished,8.5,98.9
+Velachery,1037.0,1,1.0,11.0,0,Unfurnished,3.7,77.7
+Velachery,1412.0,2,1.0,22.0,0,Unfurnished,2.8,86.4
+Velachery,1581.0,3,3.0,5.0,1,Semi-furnished,2.7,113.9
+Tambaram,1610.0,2,1.0,13.0,1,Unfurnished,0.5,80.4
+T Nagar,1634.0,2,2.0,30.0,0,Unfurnished,4.0,139.5
+Anna Nagar,1637.0,3,3.0,20.0,0,Semi-furnished,7.5,123.1
+Velachery,1342.0,3,2.0,24.0,1,Fully-furnished,2.2,104.6
+OMR,1735.0,4,3.0,8.0,1,Semi-furnished,7.7,106.5
+OMR,2501.0,3,3.0,26.0,1,Unfurnished,5.0,127.8
+Velachery,1191.0,2,2.0,4.0,0,Fully-furnished,7.1,94.1
+T Nagar,1221.0,2,1.0,18.0,1,Semi-furnished,1.4,135.2
+Porur,1764.0,3,2.0,9.0,0,Unfurnished,4.1,101.9
+Velachery,2032.0,2,2.0,10.0,1,Unfurnished,2.9,147.8
+Adyar,1818.0,3,4.0,24.0,0,,5.2,172.3
+Porur,2017.0,4,3.0,21.0,1,Semi-furnished,2.4,123.7
+Velachery,1386.0,2,,,0,Semi-furnished,2.0,83.8
+Anna Nagar,1296.0,1,1.0,19.0,0,Unfurnished,7.9,86.1
+Anna Nagar,1737.0,3,2.0,14.0,1,Unfurnished,8.7,138.6
+Velachery,1747.0,3,3.0,3.0,0,Unfurnished,4.0,117.3
+Anna Nagar,2244.0,3,3.0,21.0,1,Semi-furnished,9.9,162.1
+Velachery,2187.0,3,2.0,7.0,0,Fully-furnished,4.5,154.0
+Tambaram,501.0,1,1.0,16.0,0,Fully-furnished,8.7,15.0
+Velachery,1798.0,3,3.0,26.0,1,Semi-furnished,9.5,106.1
+Anna Nagar,1077.0,2,1.0,5.0,1,Unfurnished,2.6,98.4
+Velachery,450.0,1,1.0,23.0,1,Semi-furnished,4.0,39.3
+Tambaram,1605.0,2,1.0,15.0,0,Unfurnished,8.1,32.5
+Tambaram,1325.0,3,2.0,28.0,1,Fully-furnished,0.6,55.5
+OMR,1236.0,3,2.0,28.0,1,Unfurnished,5.7,62.5
+Tambaram,769.0,2,2.0,10.0,0,Semi-furnished,7.0,19.2
+OMR,903.0,1,1.0,12.0,0,Unfurnished,1.4,47.4
+OMR,1301.0,2,1.0,19.0,1,Unfurnished,1.4,77.0
+Velachery,663.0,2,2.0,4.0,0,Unfurnished,9.6,39.0
+Adyar,1353.0,2,1.0,25.0,0,Semi-furnished,6.6,110.4
+OMR,1463.0,3,2.0,18.0,0,Fully-furnished,9.7,76.0
+Porur,1330.0,3,3.0,1.0,1,Unfurnished,4.1,109.2
+Tambaram,1555.0,3,2.0,16.0,1,Semi-furnished,1.4,79.7
+Anna Nagar,1372.0,2,2.0,13.0,1,Fully-furnished,6.4,106.8
+Tambaram,826.0,2,1.0,25.0,1,Semi-furnished,3.2,36.4
+Adyar,890.0,1,1.0,7.0,0,Semi-furnished,9.3,88.0
+Tambaram,1472.0,2,2.0,21.0,1,Unfurnished,2.8,50.3
+Tambaram,1885.0,3,2.0,6.0,0,Semi-furnished,5.6,97.7
+T Nagar,1479.0,3,3.0,23.0,1,Semi-furnished,8.9,136.1
+Anna Nagar,1154.0,2,2.0,23.0,1,Fully-furnished,4.8,105.6
+Tambaram,1487.0,3,2.0,17.0,1,Unfurnished,2.1,62.5
+Tambaram,502.0,1,1.0,11.0,1,Unfurnished,4.4,15.0
+OMR,907.0,1,1.0,12.0,0,Semi-furnished,1.9,44.0
+Adyar,1215.0,2,1.0,24.0,0,Semi-furnished,0.8,121.5
+T Nagar,1371.0,2,1.0,21.0,0,Unfurnished,7.0,108.9
+Anna Nagar,1240.0,1,1.0,16.0,0,Unfurnished,1.8,96.9
+Tambaram,1267.0,1,1.0,28.0,0,Semi-furnished,9.8,15.0
+OMR,810.0,1,1.0,17.0,0,Fully-furnished,8.4,33.0
+Velachery,1116.0,1,2.0,5.0,0,Unfurnished,0.9,81.6
+OMR,1525.0,3,2.0,13.0,0,Semi-furnished,7.7,87.5
+Tambaram,483.0,1,1.0,30.0,1,Unfurnished,2.7,15.0
+Anna Nagar,802.0,2,2.0,16.0,0,Semi-furnished,1.1,86.4
+Tambaram,1227.0,2,2.0,22.0,1,Semi-furnished,9.6,28.1
+Anna Nagar,2139.0,4,3.0,11.0,1,Semi-furnished,1.8,180.3
+Anna Nagar,1737.0,2,1.0,27.0,0,Unfurnished,5.9,109.3
+T Nagar,2180.0,4,4.0,,1,Unfurnished,3.8,208.7
+Adyar,2069.0,3,2.0,15.0,1,Semi-furnished,0.6,213.0
+Porur,1176.0,3,3.0,22.0,1,Unfurnished,9.0,63.6
+T Nagar,1365.0,1,1.0,4.0,1,Fully-furnished,4.2,144.5
+Porur,814.0,1,1.0,4.0,1,Fully-furnished,4.4,83.9
+Adyar,1986.0,3,2.0,6.0,0,Fully-furnished,3.7,187.2
+OMR,1763.0,3,2.0,7.0,1,Unfurnished,1.4,115.0
+Adyar,1695.0,2,2.0,18.0,1,Unfurnished,5.4,134.6
+Adyar,1731.0,3,4.0,12.0,1,Semi-furnished,2.2,168.9
+Anna Nagar,1630.0,3,2.0,5.0,1,Fully-furnished,2.1,145.8
+Porur,1504.0,3,3.0,4.0,0,Semi-furnished,5.7,88.0
+OMR,1538.0,2,3.0,28.0,0,Fully-furnished,8.5,80.9
+OMR,2004.0,2,1.0,3.0,0,Fully-furnished,5.1,117.5
+OMR,1008.0,1,2.0,7.0,1,Fully-furnished,0.9,87.2
+OMR,880.0,3,3.0,28.0,0,Unfurnished,6.9,15.0
+Porur,1402.0,2,2.0,20.0,0,Semi-furnished,6.3,75.0
+Anna Nagar,1979.0,4,3.0,26.0,1,Semi-furnished,9.3,161.9
+Adyar,1520.0,2,2.0,18.0,0,Fully-furnished,5.5,144.2
+Tambaram,1299.0,2,2.0,9.0,1,Semi-furnished,1.3,83.5
+Velachery,1816.0,3,2.0,8.0,0,Unfurnished,10.0,121.6
+Porur,1457.0,2,2.0,5.0,1,Unfurnished,2.6,100.5
+T Nagar,454.0,1,1.0,6.0,0,Unfurnished,0.3,112.9
+Velachery,900.0,1,1.0,7.0,0,Fully-furnished,7.2,60.2
+Adyar,450.0,1,1.0,1.0,1,Fully-furnished,5.5,96.6
+Anna Nagar,1291.0,3,2.0,30.0,0,Unfurnished,7.1,83.4
+OMR,1179.0,2,1.0,,1,Unfurnished,6.8,44.5
+Anna Nagar,1620.0,2,2.0,21.0,0,Semi-furnished,5.5,123.3
+OMR,2454.0,5,4.0,27.0,0,Semi-furnished,0.8,150.6
+Adyar,1105.0,3,3.0,17.0,1,Unfurnished,5.6,118.7
+Velachery,1406.0,2,1.0,16.0,1,Unfurnished,4.6,88.4
+Velachery,1212.0,1,1.0,28.0,0,Unfurnished,4.5,58.9
+Velachery,450.0,1,1.0,11.0,0,Unfurnished,9.0,15.0
+Anna Nagar,1023.0,2,3.0,29.0,0,Fully-furnished,0.3,112.3
+OMR,1044.0,1,1.0,20.0,1,Semi-furnished,1.9,76.9
+Tambaram,1539.0,3,2.0,,1,Semi-furnished,2.2,80.0
+OMR,985.0,1,,20.0,0,Semi-furnished,7.4,18.7
+T Nagar,760.0,1,1.0,29.0,1,Semi-furnished,3.4,86.6
+Velachery,1696.0,2,1.0,22.0,1,Unfurnished,1.2,121.0
+Anna Nagar,1370.0,2,,8.0,1,,4.8,126.7
+Porur,957.0,1,1.0,19.0,0,Unfurnished,3.4,25.9
+T Nagar,1025.0,2,2.0,27.0,1,Unfurnished,6.4,105.0
+OMR,1253.0,2,1.0,27.0,1,Semi-furnished,8.4,43.3
+Velachery,1811.0,3,3.0,0.0,0,Unfurnished,9.1,122.5
+Tambaram,2111.0,3,3.0,10.0,1,Semi-furnished,8.2,102.9
+T Nagar,752.0,1,1.0,1.0,1,Fully-furnished,5.0,110.7
+Velachery,1984.0,3,3.0,6.0,0,Semi-furnished,6.1,143.2
+Velachery,1430.0,2,1.0,28.0,0,Unfurnished,2.1,79.6
+OMR,1583.0,3,2.0,13.0,1,Unfurnished,5.6,79.6
+OMR,1887.0,3,3.0,1.0,0,Semi-furnished,1.4,127.3
+Adyar,923.0,1,1.0,30.0,1,Unfurnished,7.4,91.5
+Anna Nagar,1831.0,3,2.0,9.0,1,Unfurnished,2.8,154.5
+OMR,753.0,1,1.0,20.0,1,Fully-furnished,8.4,23.2
+Velachery,1171.0,1,1.0,22.0,1,Fully-furnished,8.5,35.6
+Anna Nagar,980.0,1,1.0,19.0,0,Fully-furnished,8.9,68.6
+Tambaram,2244.0,3,2.0,4.0,0,Fully-furnished,4.1,116.0
+OMR,2221.0,4,4.0,3.0,1,Semi-furnished,0.8,166.5
+Anna Nagar,1782.0,3,2.0,,1,Unfurnished,4.4,126.1
+Porur,1661.0,3,3.0,,1,Unfurnished,5.6,110.0
+Tambaram,1140.0,1,2.0,1.0,1,Semi-furnished,1.9,75.5
+Adyar,2272.0,4,4.0,19.0,1,Unfurnished,9.5,164.9
+Tambaram,2101.0,3,4.0,24.0,0,Fully-furnished,2.2,106.2
+Tambaram,1854.0,3,2.0,9.0,0,Semi-furnished,8.0,100.1
+OMR,1350.0,4,3.0,22.0,1,Unfurnished,4.3,85.0
+OMR,1233.0,1,1.0,7.0,1,Semi-furnished,4.5,66.3
+OMR,1365.0,2,2.0,26.0,1,Semi-furnished,9.2,56.4
+Porur,2069.0,3,3.0,26.0,1,Fully-furnished,5.8,144.9
+Porur,938.0,2,1.0,4.0,0,Semi-furnished,2.7,64.7
+Adyar,1467.0,2,3.0,13.0,0,Unfurnished,5.5,108.3
+Porur,2222.0,3,3.0,24.0,0,Unfurnished,6.9,113.5
+OMR,1849.0,3,2.0,10.0,1,Unfurnished,9.6,95.2
+Velachery,2276.0,3,2.0,7.0,1,Unfurnished,5.1,146.4
+OMR,1617.0,2,2.0,17.0,1,Semi-furnished,1.8,103.6
+Velachery,1625.0,2,1.0,25.0,1,Semi-furnished,3.8,114.3
+OMR,2100.0,3,3.0,12.0,0,Unfurnished,3.5,141.7
+OMR,1738.0,4,4.0,7.0,1,Semi-furnished,5.0,138.0
+T Nagar,1585.0,2,2.0,28.0,1,Fully-furnished,6.4,144.7
+OMR,1162.0,2,1.0,,0,Semi-furnished,1.8,69.2
+Anna Nagar,679.0,1,1.0,7.0,0,Semi-furnished,6.5,68.3
+T Nagar,2156.0,3,2.0,12.0,0,Unfurnished,4.6,170.6
+Adyar,1210.0,3,3.0,22.0,1,Semi-furnished,9.8,120.1
+Anna Nagar,1048.0,2,1.0,25.0,0,Unfurnished,4.0,79.3
+Velachery,1849.0,2,3.0,10.0,0,Unfurnished,3.2,133.0
+Anna Nagar,979.0,1,1.0,24.0,1,Semi-furnished,1.2,97.9
+Adyar,749.0,1,1.0,7.0,0,Unfurnished,7.4,95.1
+OMR,1137.0,1,1.0,6.0,1,Semi-furnished,2.1,75.3
+Velachery,1390.0,3,3.0,9.0,0,Unfurnished,6.4,102.2
+Tambaram,1556.0,2,1.0,4.0,1,Unfurnished,6.6,82.2
+Anna Nagar,1675.0,2,2.0,16.0,0,Fully-furnished,7.8,152.0
+OMR,1902.0,3,2.0,16.0,1,Semi-furnished,1.8,124.3
+Anna Nagar,1364.0,1,1.0,23.0,0,Unfurnished,2.1,112.0
+OMR,1604.0,3,3.0,27.0,0,,3.8,85.8
+Porur,1368.0,1,1.0,10.0,1,Fully-furnished,7.6,67.2
+OMR,1106.0,2,2.0,15.0,1,Unfurnished,8.5,63.1
+T Nagar,1623.0,3,3.0,22.0,1,Semi-furnished,4.5,166.9
+OMR,1599.0,4,3.0,27.0,1,Fully-furnished,5.9,83.8
+Anna Nagar,2341.0,4,4.0,30.0,0,Unfurnished,7.5,170.0
+OMR,1721.0,3,4.0,26.0,1,Unfurnished,8.9,72.2
+OMR,1079.0,1,1.0,20.0,1,Unfurnished,0.7,63.0
+Adyar,1720.0,3,3.0,21.0,1,Fully-furnished,4.6,148.1
+T Nagar,1300.0,2,,23.0,0,Unfurnished,2.5,131.5
+OMR,2205.0,4,,,0,Unfurnished,7.8,105.5
+Tambaram,581.0,1,1.0,26.0,1,Fully-furnished,6.1,25.8
+Tambaram,1097.0,2,1.0,23.0,1,Unfurnished,0.5,39.1
+Velachery,1098.0,3,3.0,,1,Fully-furnished,5.9,101.7
+OMR,1484.0,2,1.0,23.0,1,Unfurnished,5.1,88.6
+T Nagar,1361.0,1,1.0,7.0,1,Semi-furnished,7.7,129.7
+T Nagar,639.0,1,1.0,29.0,1,Unfurnished,3.0,82.1
+Porur,504.0,1,1.0,30.0,1,Semi-furnished,9.0,17.5
+Velachery,1515.0,3,2.0,22.0,1,Unfurnished,2.9,99.9
+OMR,2150.0,4,4.0,5.0,1,Fully-furnished,9.4,134.9
+Anna Nagar,2144.0,4,3.0,5.0,0,Unfurnished,0.9,170.5
+Velachery,1228.0,1,1.0,27.0,0,Semi-furnished,5.7,56.7
+Tambaram,1653.0,3,3.0,24.0,0,Unfurnished,0.8,69.2
+Anna Nagar,998.0,2,2.0,10.0,0,Semi-furnished,5.1,103.9
+Velachery,712.0,1,1.0,8.0,0,Semi-furnished,4.0,61.5
+Porur,2031.0,3,3.0,5.0,1,Semi-furnished,7.9,120.5
+Tambaram,1760.0,3,3.0,11.0,1,Fully-furnished,4.4,90.9
+Adyar,1261.0,2,1.0,23.0,1,Semi-furnished,4.9,110.8
+OMR,1242.0,1,1.0,14.0,1,Unfurnished,6.7,61.8
+Velachery,1879.0,2,1.0,29.0,0,Semi-furnished,0.6,109.5
+Velachery,1585.0,3,3.0,16.0,1,Semi-furnished,0.7,115.3
+Anna Nagar,1261.0,2,2.0,5.0,0,Semi-furnished,4.4,125.4
+Velachery,1566.0,2,1.0,21.0,0,Fully-furnished,4.0,103.8
+Porur,1422.0,4,4.0,5.0,0,Semi-furnished,8.1,96.4
+Velachery,1226.0,3,2.0,18.0,1,Unfurnished,1.2,87.7
+Velachery,1074.0,2,2.0,9.0,1,Semi-furnished,1.0,93.1
+Porur,1884.0,3,4.0,11.0,0,Unfurnished,1.5,131.0
+OMR,1195.0,2,2.0,6.0,1,Unfurnished,6.0,68.3
+Porur,846.0,1,1.0,4.0,1,Unfurnished,9.5,36.4
+Velachery,2319.0,3,2.0,20.0,0,Fully-furnished,8.1,118.6
+Tambaram,2043.0,4,3.0,17.0,1,Fully-furnished,8.9,101.2
+Adyar,1686.0,3,2.0,1.0,1,Fully-furnished,3.5,181.1
+T Nagar,1396.0,3,3.0,6.0,0,Fully-furnished,4.5,185.4
+Tambaram,1525.0,2,3.0,11.0,1,Fully-furnished,4.6,80.8
+Anna Nagar,714.0,1,1.0,5.0,0,Unfurnished,5.6,79.3
+Adyar,1419.0,3,2.0,15.0,1,Fully-furnished,6.4,137.0
+Velachery,1563.0,3,3.0,4.0,0,Semi-furnished,2.6,116.1
+Anna Nagar,1329.0,2,2.0,23.0,1,Semi-furnished,2.8,88.5
+Anna Nagar,1641.0,3,2.0,13.0,0,Semi-furnished,6.4,138.2
+OMR,1049.0,2,1.0,17.0,1,Semi-furnished,5.3,56.9
+Anna Nagar,1515.0,2,2.0,25.0,0,Semi-furnished,8.9,102.1
+Adyar,653.0,1,1.0,15.0,0,Semi-furnished,4.6,93.2
+Adyar,1412.0,3,3.0,20.0,0,Unfurnished,4.8,150.0
+Tambaram,1122.0,2,3.0,,1,Semi-furnished,6.9,24.8
+Velachery,770.0,1,1.0,30.0,0,Semi-furnished,4.0,45.9
+Velachery,1227.0,1,1.0,26.0,0,Semi-furnished,1.4,82.2
+OMR,1432.0,2,1.0,16.0,0,Semi-furnished,7.9,83.1
+Tambaram,1129.0,1,1.0,19.0,0,Unfurnished,3.9,24.8
+Velachery,1877.0,3,4.0,24.0,1,Semi-furnished,0.9,131.1
+OMR,1078.0,2,1.0,18.0,0,Unfurnished,9.5,33.5
+Anna Nagar,1881.0,2,2.0,4.0,0,Unfurnished,3.1,153.6
+Anna Nagar,1778.0,1,1.0,11.0,1,Fully-furnished,7.0,151.3
+Porur,1123.0,1,1.0,26.0,0,Fully-furnished,3.3,41.2
+Anna Nagar,2123.0,3,3.0,27.0,1,Unfurnished,3.5,143.8
+Anna Nagar,750.0,1,1.0,22.0,1,Unfurnished,9.5,80.9
+Adyar,1681.0,3,3.0,18.0,1,Semi-furnished,7.0,142.9
+Anna Nagar,1451.0,2,1.0,20.0,1,Semi-furnished,0.9,118.0
+OMR,1793.0,3,4.0,6.0,0,Semi-furnished,2.0,133.3
+OMR,648.0,1,1.0,5.0,0,Unfurnished,1.2,47.1
+Adyar,832.0,1,1.0,11.0,1,,9.4,85.7
+Anna Nagar,1008.0,3,3.0,20.0,0,Fully-furnished,9.8,88.8
+OMR,1424.0,2,2.0,28.0,1,Fully-furnished,3.3,84.9
+OMR,1455.0,2,2.0,9.0,0,Unfurnished,9.7,68.9
+Porur,1421.0,2,1.0,24.0,0,Unfurnished,5.5,69.6
+OMR,1284.0,3,3.0,26.0,0,Unfurnished,4.6,63.7
+Anna Nagar,1065.0,1,1.0,21.0,1,Fully-furnished,6.6,73.1
+OMR,739.0,1,2.0,18.0,0,Unfurnished,2.7,44.8
+OMR,1199.0,2,2.0,22.0,1,Semi-furnished,6.7,72.8
+Velachery,1668.0,3,3.0,28.0,1,Fully-furnished,6.3,104.1
+Anna Nagar,1907.0,3,3.0,27.0,0,Semi-furnished,8.6,133.8
+T Nagar,1160.0,2,1.0,22.0,1,Fully-furnished,5.8,125.7
+Porur,1933.0,3,2.0,0.0,0,Unfurnished,5.1,116.3
+Porur,744.0,2,2.0,4.0,0,Unfurnished,9.7,41.8
+T Nagar,1788.0,2,2.0,20.0,0,Unfurnished,4.3,143.0
+Velachery,874.0,1,1.0,1.0,1,Unfurnished,1.2,77.3
+Tambaram,1526.0,2,,19.0,0,Fully-furnished,9.6,54.0
+T Nagar,938.0,1,1.0,11.0,0,Unfurnished,6.3,77.6
+Adyar,931.0,1,1.0,23.0,1,Semi-furnished,5.3,75.1
+T Nagar,1139.0,2,1.0,30.0,1,Semi-furnished,7.8,89.5
+Velachery,2101.0,3,2.0,11.0,1,,1.3,139.1
+Velachery,1080.0,3,3.0,,1,Unfurnished,4.1,94.8
+Tambaram,1710.0,3,3.0,6.0,0,Unfurnished,7.1,64.6
+T Nagar,1482.0,2,2.0,17.0,0,Semi-furnished,8.7,130.4
+Adyar,1554.0,2,,18.0,0,Fully-furnished,9.3,131.6
+Tambaram,1559.0,2,1.0,16.0,1,Semi-furnished,7.2,66.0
+T Nagar,1713.0,3,2.0,27.0,1,Unfurnished,2.1,171.7
+Anna Nagar,818.0,1,1.0,28.0,0,Unfurnished,4.7,64.4
+Velachery,1427.0,2,,29.0,0,Fully-furnished,5.8,77.4
+T Nagar,1577.0,2,1.0,28.0,0,Fully-furnished,3.2,139.7
+Anna Nagar,1121.0,1,1.0,0.0,1,Fully-furnished,6.4,120.7
+Porur,1580.0,3,3.0,9.0,0,Unfurnished,2.8,99.6
+Porur,907.0,1,1.0,10.0,0,Semi-furnished,7.5,52.2
+Porur,1761.0,4,4.0,16.0,1,Unfurnished,3.7,127.7
+Porur,1063.0,1,1.0,26.0,1,Unfurnished,4.9,52.7
+Porur,1270.0,2,1.0,1.0,1,Unfurnished,8.4,67.1
+T Nagar,1793.0,3,3.0,3.0,1,Semi-furnished,0.7,201.6
+Porur,1935.0,2,2.0,30.0,1,Unfurnished,4.0,123.1
+Porur,1129.0,1,1.0,24.0,0,Fully-furnished,9.6,59.5
+Adyar,1094.0,1,1.0,26.0,1,Semi-furnished,5.7,92.7
+Velachery,1890.0,3,3.0,,0,Semi-furnished,1.9,116.1
+Anna Nagar,450.0,1,1.0,28.0,1,Semi-furnished,4.7,53.3
+Tambaram,2061.0,3,3.0,23.0,1,Fully-furnished,5.7,97.0
+Anna Nagar,2038.0,2,,20.0,1,Unfurnished,4.0,161.8
+Adyar,885.0,2,1.0,26.0,1,Unfurnished,1.4,113.3
+OMR,1988.0,4,5.0,19.0,1,,3.1,145.9
+OMR,1583.0,3,4.0,0.0,0,Semi-furnished,2.9,126.2
+OMR,1630.0,3,3.0,0.0,1,Semi-furnished,9.3,110.8
+OMR,450.0,1,1.0,1.0,1,Unfurnished,6.8,19.6
+Velachery,1165.0,2,2.0,14.0,0,Fully-furnished,6.9,69.6
+Velachery,1311.0,3,3.0,25.0,0,Semi-furnished,8.4,81.0
+Porur,1205.0,2,1.0,8.0,1,Semi-furnished,6.3,83.0
+Porur,1216.0,2,2.0,13.0,0,Fully-furnished,1.6,87.9
+Tambaram,1265.0,1,2.0,6.0,0,Semi-furnished,6.7,55.6
+Anna Nagar,450.0,1,1.0,19.0,1,Unfurnished,0.6,65.4
+OMR,13070.0,2,2.0,12.0,0,Semi-furnished,9.0,58.9
+T Nagar,1065.0,1,1.0,12.0,1,Unfurnished,10.0,111.2
+Adyar,1361.0,2,3.0,10.0,1,Semi-furnished,7.6,131.0
+Tambaram,1161.0,2,2.0,1.0,0,Semi-furnished,4.0,54.9
+Anna Nagar,1402.0,2,2.0,28.0,1,Unfurnished,3.3,109.6
+Velachery,1542.0,3,2.0,,0,Unfurnished,0.4,122.4
+Tambaram,2272.0,4,3.0,10.0,1,Fully-furnished,6.5,130.8
+Porur,1001.0,2,3.0,9.0,0,Unfurnished,0.3,73.8
+Velachery,2230.0,3,3.0,27.0,1,Semi-furnished,9.2,121.5
+OMR,1285.0,3,2.0,1.0,1,Semi-furnished,9.7,75.3
+Tambaram,966.0,3,4.0,13.0,1,Semi-furnished,2.1,65.7
+Tambaram,694.0,1,1.0,2.0,0,Semi-furnished,9.1,16.8
+Adyar,1826.0,4,3.0,13.0,1,Unfurnished,4.2,180.5
+Adyar,661.0,1,1.0,4.0,1,Unfurnished,9.9,62.5
+Anna Nagar,1849.0,2,2.0,30.0,0,Unfurnished,1.5,142.2
+Adyar,1572.0,2,2.0,8.0,0,Fully-furnished,0.4,159.7
+OMR,1124.0,1,1.0,3.0,1,Unfurnished,1.4,86.5
+OMR,1076.0,2,2.0,28.0,0,Semi-furnished,2.2,38.1
+Adyar,1639.0,3,3.0,17.0,0,Unfurnished,1.6,158.0
+T Nagar,1477.0,2,2.0,30.0,1,Unfurnished,8.7,112.1
+Anna Nagar,1765.0,3,2.0,12.0,0,Semi-furnished,4.0,154.2
+OMR,1401.0,3,3.0,15.0,1,Semi-furnished,2.1,118.6
+OMR,1150.0,2,1.0,15.0,0,Semi-furnished,3.1,67.7
+Velachery,1664.0,2,1.0,6.0,0,Unfurnished,8.7,88.1
+Porur,815.0,1,1.0,15.0,0,Unfurnished,5.1,45.5
+Tambaram,1815.0,2,2.0,18.0,1,Unfurnished,9.3,59.8
+Tambaram,1428.0,3,3.0,2.0,0,,8.3,66.6
+Adyar,854.0,2,2.0,2.0,0,Fully-furnished,6.6,108.3
+OMR,903.0,2,2.0,4.0,1,Fully-furnished,2.4,73.4
+OMR,1242.0,2,3.0,28.0,0,Semi-furnished,0.6,69.2
+Tambaram,510.0,1,1.0,0.0,1,Unfurnished,8.0,32.4
+Velachery,2083.0,2,2.0,0.0,0,Fully-furnished,6.2,148.3
+Adyar,1875.0,4,4.0,21.0,0,Semi-furnished,8.4,141.5
+Velachery,864.0,3,3.0,20.0,0,Unfurnished,6.0,73.9
+Velachery,1345.0,2,2.0,24.0,1,Unfurnished,9.8,64.1
+Velachery,2232.0,2,2.0,0.0,1,Fully-furnished,9.4,154.8
+OMR,1598.0,2,2.0,28.0,0,Fully-furnished,9.3,73.8
+Porur,902.0,1,1.0,2.0,1,Unfurnished,0.8,72.9
+OMR,450.0,1,1.0,11.0,0,Unfurnished,5.5,22.5
+Porur,595.0,1,2.0,17.0,0,Unfurnished,3.5,26.0
+Adyar,1986.0,3,3.0,30.0,0,Unfurnished,1.0,157.1
+T Nagar,1556.0,2,2.0,20.0,1,Semi-furnished,8.0,140.3
+Velachery,756.0,2,1.0,23.0,0,Unfurnished,6.0,41.4
+OMR,1748.0,3,2.0,,0,Unfurnished,5.0,116.9
+Porur,1221.0,1,1.0,8.0,1,Unfurnished,9.7,67.7
+OMR,1071.0,2,3.0,0.0,0,Unfurnished,2.5,80.3
+Porur,1143.0,1,,3.0,1,Unfurnished,0.3,82.1
+OMR,1171.0,2,2.0,14.0,0,Unfurnished,2.3,65.2
+Tambaram,2224.0,3,,29.0,0,Semi-furnished,7.3,88.1
+OMR,934.0,2,1.0,16.0,0,Semi-furnished,3.1,62.0
+Tambaram,1202.0,2,2.0,7.0,0,Semi-furnished,2.4,62.9
+Tambaram,2058.0,3,3.0,7.0,1,Unfurnished,6.3,98.7
+OMR,2143.0,3,3.0,16.0,0,Unfurnished,9.6,109.8
+OMR,916.0,2,1.0,28.0,1,Semi-furnished,8.2,31.8
+T Nagar,2420.0,4,3.0,4.0,0,Unfurnished,3.0,218.1
+T Nagar,1945.0,4,4.0,4.0,1,Fully-furnished,7.2,189.9
+Tambaram,667.0,1,1.0,11.0,1,Semi-furnished,7.3,15.0
+Anna Nagar,2293.0,4,4.0,10.0,1,Semi-furnished,1.6,207.3
+Anna Nagar,670.0,2,1.0,10.0,0,Semi-furnished,1.1,108.2
+Adyar,1737.0,3,3.0,28.0,1,Fully-furnished,5.6,144.2
+Porur,831.0,1,1.0,11.0,1,Fully-furnished,2.7,67.4
+T Nagar,520.0,1,1.0,13.0,0,Semi-furnished,6.6,71.3
+OMR,1822.0,3,3.0,21.0,1,Fully-furnished,4.7,120.6
+Anna Nagar,1609.0,3,2.0,12.0,1,Fully-furnished,9.8,136.5
+OMR,1360.0,2,3.0,3.0,0,Unfurnished,3.6,90.3
+Tambaram,1495.0,3,3.0,20.0,1,Unfurnished,2.5,62.6
+OMR,1350.0,3,3.0,17.0,0,Semi-furnished,4.0,77.5
+Velachery,1273.0,2,3.0,,1,Unfurnished,4.5,82.3
+Porur,871.0,2,2.0,28.0,1,Semi-furnished,0.2,57.7
+OMR,1690.0,2,2.0,28.0,1,Semi-furnished,9.9,85.9
+OMR,1412.0,2,2.0,24.0,1,Semi-furnished,0.9,101.4
+Anna Nagar,1280.0,2,2.0,20.0,1,Fully-furnished,6.1,103.8
+T Nagar,1119.0,3,2.0,11.0,0,Fully-furnished,9.5,131.7
+Tambaram,1262.0,1,1.0,22.0,1,Fully-furnished,2.7,21.0
+Porur,649.0,1,1.0,27.0,1,Semi-furnished,7.1,37.6
+T Nagar,1247.0,2,2.0,5.0,1,Semi-furnished,5.0,148.8
+Porur,913.0,1,1.0,22.0,1,Semi-furnished,6.0,34.5
+Porur,2037.0,2,2.0,19.0,1,Unfurnished,6.3,101.1
+Anna Nagar,929.0,1,1.0,,0,Fully-furnished,0.3,78.4
+Tambaram,1177.0,2,3.0,13.0,0,Fully-furnished,0.9,71.0
+Anna Nagar,1408.0,1,1.0,14.0,1,Semi-furnished,6.9,120.9
+Adyar,1795.0,3,2.0,26.0,0,Unfurnished,2.3,135.2
+Anna Nagar,1629.0,3,3.0,8.0,1,Semi-furnished,1.7,164.8
+Anna Nagar,1408.0,2,2.0,18.0,0,Semi-furnished,0.9,109.0
+Tambaram,2472.0,4,4.0,15.0,0,Unfurnished,2.7,139.5
+Porur,1392.0,1,1.0,9.0,0,Fully-furnished,2.2,92.0
+Adyar,1561.0,2,2.0,17.0,0,Semi-furnished,3.3,125.6
+Velachery,2756.0,4,5.0,7.0,1,Semi-furnished,9.4,187.0
+Adyar,959.0,2,2.0,7.0,0,Semi-furnished,8.4,96.1
+OMR,1878.0,3,3.0,21.0,0,Unfurnished,3.1,84.6
+OMR,1621.0,3,4.0,25.0,0,Unfurnished,3.2,98.6
+T Nagar,748.0,2,3.0,6.0,1,Fully-furnished,8.9,106.0
+Velachery,1092.0,1,1.0,17.0,1,Unfurnished,9.2,41.9
+Anna Nagar,1814.0,2,2.0,18.0,0,Semi-furnished,0.6,150.8
+Anna Nagar,681.0,1,1.0,6.0,0,Semi-furnished,3.0,92.4
+OMR,1309.0,3,4.0,28.0,0,Semi-furnished,0.4,72.1
+Tambaram,1863.0,2,1.0,20.0,1,Unfurnished,6.8,73.5
+Anna Nagar,1283.0,2,2.0,28.0,0,Semi-furnished,5.2,114.6
+Porur,1533.0,3,3.0,28.0,1,Semi-furnished,7.0,88.2
+Anna Nagar,1069.0,2,2.0,4.0,1,Fully-furnished,9.2,105.6
+T Nagar,1091.0,1,1.0,6.0,0,Semi-furnished,6.2,110.2
+Porur,1095.0,1,1.0,3.0,1,Semi-furnished,5.8,85.7
+Adyar,1226.0,2,1.0,18.0,1,Semi-furnished,2.5,126.2
+OMR,17140.0,2,1.0,19.0,1,Unfurnished,6.8,89.9
+OMR,1438.0,1,1.0,22.0,0,Semi-furnished,7.9,59.6
+Adyar,2378.0,3,3.0,20.0,0,Semi-furnished,2.4,188.9
+Porur,1674.0,3,2.0,23.0,0,Semi-furnished,8.3,82.1
+Adyar,1538.0,1,1.0,12.0,0,Semi-furnished,8.5,111.4
+OMR,2515.0,4,3.0,24.0,1,Fully-furnished,2.1,159.1
+Anna Nagar,1346.0,2,1.0,18.0,1,Unfurnished,6.8,112.1
+OMR,1000.0,2,3.0,30.0,1,Unfurnished,2.4,62.0
+Porur,1476.0,2,2.0,17.0,0,Semi-furnished,3.3,91.1
+Porur,859.0,1,1.0,11.0,1,Semi-furnished,2.7,62.5
+Adyar,1656.0,2,2.0,28.0,1,Unfurnished,0.7,150.6
+OMR,2077.0,3,3.0,15.0,0,Semi-furnished,3.5,118.6
+Anna Nagar,1717.0,2,2.0,5.0,1,Unfurnished,3.1,137.0
+OMR,1197.0,3,3.0,1.0,1,Unfurnished,4.9,85.0
+Velachery,1328.0,2,1.0,22.0,0,Semi-furnished,5.6,71.9
+Velachery,1640.0,3,3.0,23.0,0,Semi-furnished,8.9,91.4
+OMR,1986.0,3,3.0,19.0,1,Semi-furnished,9.7,106.2
+Anna Nagar,1202.0,1,1.0,6.0,0,Semi-furnished,4.0,104.1
+OMR,1194.0,2,2.0,10.0,0,Unfurnished,6.3,61.2
+Velachery,1940.0,3,2.0,17.0,0,Unfurnished,8.6,108.7
+OMR,1509.0,1,1.0,6.0,0,Unfurnished,8.7,66.5
+OMR,1572.0,3,3.0,,0,Fully-furnished,2.1,115.5
+Tambaram,1641.0,3,2.0,14.0,0,Fully-furnished,3.1,88.8
+Velachery,1017.0,1,1.0,1.0,1,Unfurnished,3.9,93.7
+Anna Nagar,1327.0,2,2.0,23.0,1,Fully-furnished,4.0,120.0
+Tambaram,1928.0,3,3.0,2.0,0,Semi-furnished,4.4,121.4
+Velachery,1323.0,2,1.0,21.0,0,Unfurnished,3.3,76.2
+Velachery,1303.0,3,2.0,24.0,0,Semi-furnished,2.8,95.1
+OMR,1550.0,2,1.0,11.0,0,Fully-furnished,3.8,105.1
+Anna Nagar,1595.0,3,2.0,11.0,1,Fully-furnished,2.2,168.2
+Tambaram,2663.0,4,4.0,30.0,0,Semi-furnished,1.9,130.7
+OMR,1000.0,1,1.0,0.0,1,Semi-furnished,3.1,73.5
+Porur,1472.0,2,1.0,30.0,1,Unfurnished,3.6,80.9
+Anna Nagar,2403.0,4,4.0,4.0,1,Unfurnished,9.2,192.7
+OMR,1419.0,2,1.0,29.0,0,Semi-furnished,1.9,76.1
+Tambaram,1591.0,2,1.0,8.0,1,Unfurnished,5.2,71.5
+OMR,681.0,1,1.0,6.0,1,Semi-furnished,6.9,37.4
+Tambaram,1886.0,3,2.0,19.0,1,Semi-furnished,9.4,64.2
+T Nagar,1835.0,3,3.0,17.0,0,Semi-furnished,4.8,169.3
+OMR,1810.0,3,,29.0,1,Semi-furnished,6.5,101.6
+Tambaram,1313.0,1,1.0,13.0,0,Unfurnished,7.0,47.8
+Velachery,1587.0,3,3.0,27.0,0,Semi-furnished,7.2,73.8
+T Nagar,1370.0,3,3.0,6.0,1,Semi-furnished,2.0,181.2
+Porur,1826.0,3,3.0,15.0,1,Unfurnished,5.0,93.3
+Anna Nagar,1397.0,3,2.0,23.0,1,Semi-furnished,0.2,119.7
+T Nagar,1794.0,3,3.0,16.0,1,Unfurnished,6.0,156.8
+Tambaram,740.0,2,2.0,29.0,1,Unfurnished,6.7,15.0
+OMR,1240.0,1,1.0,27.0,1,Semi-furnished,0.6,80.4
+Porur,450.0,1,1.0,6.0,1,Unfurnished,9.1,18.8
+OMR,1330.0,2,2.0,18.0,1,Semi-furnished,5.7,91.1
+OMR,17870.0,3,3.0,17.0,0,Semi-furnished,3.5,98.0
+Velachery,1276.0,3,2.0,8.0,0,Unfurnished,2.5,115.4
+Adyar,2571.0,3,3.0,22.0,0,Semi-furnished,9.0,176.9
+Anna Nagar,911.0,1,1.0,3.0,1,Semi-furnished,3.0,94.1
+Velachery,1236.0,2,3.0,30.0,1,Unfurnished,2.8,64.7
+Porur,944.0,2,2.0,21.0,1,Unfurnished,8.9,50.0
+Anna Nagar,1154.0,2,2.0,24.0,0,Semi-furnished,3.7,93.7
+Adyar,1170.0,2,1.0,18.0,0,Unfurnished,1.5,105.2
+Anna Nagar,671.0,1,1.0,23.0,0,Semi-furnished,0.5,60.5
+Adyar,917.0,2,1.0,19.0,0,Semi-furnished,3.2,97.8
+Tambaram,2411.0,4,5.0,3.0,0,Unfurnished,5.0,135.0
+Anna Nagar,1273.0,2,1.0,8.0,1,Semi-furnished,0.5,135.3
+Velachery,1856.0,3,2.0,22.0,1,,2.1,136.1
+Porur,772.0,1,1.0,23.0,0,Unfurnished,6.4,20.0
+Anna Nagar,1345.0,3,2.0,30.0,0,Semi-furnished,7.3,93.6
+Velachery,1669.0,2,2.0,0.0,0,Unfurnished,8.5,101.8
+Porur,1317.0,2,1.0,7.0,1,Semi-furnished,3.5,85.7
+T Nagar,1148.0,1,1.0,25.0,1,Semi-furnished,6.0,120.6
+Tambaram,1309.0,3,2.0,9.0,0,Unfurnished,5.7,74.2
+Velachery,1417.0,3,3.0,28.0,0,Unfurnished,4.2,86.5
+Adyar,1816.0,2,2.0,6.0,1,Semi-furnished,9.8,153.7
+Tambaram,2001.0,3,3.0,17.0,1,Unfurnished,8.6,71.6
+Adyar,747.0,1,1.0,3.0,0,Semi-furnished,3.0,82.9
+OMR,450.0,1,1.0,24.0,0,Semi-furnished,7.4,15.0
+Velachery,1306.0,2,1.0,15.0,1,Semi-furnished,7.3,78.3
+Anna Nagar,1404.0,2,1.0,28.0,1,Semi-furnished,0.8,104.1
+Velachery,1758.0,3,2.0,23.0,0,Semi-furnished,9.1,85.6
+Velachery,1932.0,3,3.0,23.0,0,Semi-furnished,9.8,102.3
+Velachery,1071.0,2,3.0,23.0,0,Unfurnished,2.4,83.0
+Anna Nagar,2426.0,4,4.0,2.0,0,Unfurnished,9.2,199.7
+Velachery,1529.0,3,2.0,12.0,1,Unfurnished,4.1,109.2
+Velachery,523.0,1,1.0,7.0,1,Semi-furnished,5.6,57.8
+OMR,1879.0,2,2.0,18.0,1,Semi-furnished,6.4,98.5
+Adyar,1539.0,1,1.0,26.0,0,Semi-furnished,3.0,128.0
+T Nagar,1544.0,2,1.0,8.0,1,Unfurnished,7.1,150.7
+OMR,611.0,1,1.0,29.0,0,Semi-furnished,2.2,22.2
+T Nagar,1251.0,2,2.0,8.0,1,Semi-furnished,6.2,141.4
+Porur,1481.0,2,2.0,30.0,1,Unfurnished,7.0,68.2
+Porur,1325.0,2,2.0,10.0,0,Semi-furnished,9.6,61.6
+Tambaram,1743.0,3,2.0,6.0,1,Semi-furnished,8.9,72.7
+Adyar,2026.0,4,3.0,21.0,0,Unfurnished,8.8,152.0
+Tambaram,2159.0,3,3.0,9.0,1,Unfurnished,9.7,107.6
+Adyar,2024.0,4,5.0,26.0,0,Fully-furnished,8.5,162.0
+Adyar,1328.0,3,2.0,22.0,1,Unfurnished,5.4,115.0
+Porur,2256.0,3,3.0,10.0,0,Semi-furnished,3.1,135.8
+Adyar,1532.0,3,,23.0,1,Unfurnished,5.0,133.1
+Porur,1827.0,4,3.0,25.0,0,Unfurnished,5.4,102.4
+OMR,1281.0,1,1.0,17.0,0,Semi-furnished,0.5,67.1
+Adyar,709.0,1,1.0,24.0,0,Semi-furnished,5.9,75.5
+OMR,450.0,1,1.0,12.0,1,Fully-furnished,6.2,25.5
+Velachery,1494.0,2,3.0,26.0,0,Fully-furnished,4.1,100.1
+Tambaram,1065.0,2,1.0,11.0,0,Semi-furnished,4.4,32.1
+T Nagar,1398.0,2,1.0,20.0,0,Semi-furnished,6.0,131.7
+T Nagar,1846.0,3,2.0,19.0,0,Semi-furnished,3.6,161.2
+Porur,642.0,1,2.0,11.0,0,Semi-furnished,5.2,38.9
+Anna Nagar,526.0,1,1.0,24.0,1,Semi-furnished,4.8,49.1
+Velachery,1531.0,3,4.0,,1,Unfurnished,7.4,92.5
+Tambaram,1583.0,2,2.0,6.0,1,Unfurnished,10.0,73.2
+Anna Nagar,1266.0,1,1.0,13.0,1,Semi-furnished,5.9,89.1
+T Nagar,1141.0,1,1.0,25.0,1,Unfurnished,1.9,109.1
+Adyar,610.0,1,1.0,19.0,0,Unfurnished,8.0,49.4
+Porur,1359.0,2,2.0,4.0,0,Semi-furnished,1.4,90.6
+OMR,1032.0,2,1.0,1.0,0,Fully-furnished,9.9,59.6
+OMR,1616.0,3,3.0,5.0,0,Fully-furnished,4.4,110.7
+Velachery,1872.0,3,2.0,7.0,1,Semi-furnished,7.3,125.8
+Anna Nagar,1125.0,2,1.0,7.0,1,Semi-furnished,2.8,93.9
+Adyar,1608.0,3,2.0,11.0,1,Semi-furnished,2.5,164.3
+Anna Nagar,1494.0,2,2.0,4.0,0,Semi-furnished,1.3,131.4
+Adyar,1749.0,3,3.0,26.0,0,Semi-furnished,5.8,145.3
+Tambaram,2164.0,4,,25.0,1,Semi-furnished,4.4,121.1
+Velachery,1730.0,2,1.0,,1,Semi-furnished,4.9,105.5
+Adyar,1755.0,3,2.0,12.0,1,Semi-furnished,1.5,176.1
+Porur,1796.0,3,2.0,2.0,1,Semi-furnished,6.4,127.1
+Velachery,1190.0,1,1.0,24.0,0,Unfurnished,9.4,36.3
+T Nagar,1398.0,3,4.0,5.0,0,Semi-furnished,4.3,151.9
+Tambaram,1573.0,3,3.0,7.0,1,Semi-furnished,3.2,78.6
+Tambaram,2017.0,2,2.0,25.0,1,Fully-furnished,2.2,90.8
+Anna Nagar,2045.0,3,3.0,5.0,1,Semi-furnished,9.2,159.9
+OMR,2531.0,4,4.0,21.0,0,,6.9,131.3
+Velachery,859.0,2,1.0,21.0,0,Unfurnished,6.7,47.1
+OMR,1381.0,3,3.0,6.0,1,Unfurnished,9.8,74.2
+Porur,543.0,2,1.0,24.0,1,Semi-furnished,9.9,25.7
+OMR,1134.0,1,1.0,9.0,0,Unfurnished,8.6,44.3
+Velachery,584.0,1,1.0,1.0,0,Semi-furnished,5.8,62.3
+Adyar,1982.0,2,1.0,2.0,0,Semi-furnished,1.3,198.9
+OMR,1777.0,2,3.0,17.0,0,Unfurnished,8.5,89.2
+Velachery,868.0,1,1.0,30.0,1,Semi-furnished,6.6,32.0
+Velachery,1568.0,3,2.0,8.0,0,Fully-furnished,6.4,101.6
+OMR,1768.0,2,2.0,22.0,0,Semi-furnished,3.7,96.2
+OMR,2266.0,4,5.0,4.0,1,Fully-furnished,3.4,155.2
+Tambaram,1814.0,2,2.0,2.0,1,Semi-furnished,4.2,106.6
+Velachery,1464.0,3,2.0,29.0,1,,6.8,85.5
+Porur,1356.0,2,2.0,30.0,0,Unfurnished,2.4,63.2
+T Nagar,1713.0,3,3.0,28.0,1,Semi-furnished,6.4,146.0
+Adyar,1553.0,2,2.0,9.0,1,Semi-furnished,9.5,149.0
+Anna Nagar,1164.0,1,1.0,22.0,1,Unfurnished,0.3,79.2
+Anna Nagar,795.0,2,2.0,11.0,0,Fully-furnished,0.3,99.0
+Velachery,1926.0,3,3.0,20.0,1,Semi-furnished,7.3,125.0
+Anna Nagar,1043.0,1,1.0,19.0,0,Unfurnished,9.5,88.2
+Tambaram,1267.0,2,2.0,18.0,1,Unfurnished,8.7,40.8
+Velachery,1799.0,3,2.0,26.0,1,Unfurnished,7.1,92.3
+Velachery,1374.0,3,3.0,20.0,1,Unfurnished,9.5,83.7
+Tambaram,1965.0,3,2.0,7.0,1,Semi-furnished,8.5,94.8
+OMR,844.0,2,1.0,2.0,0,Unfurnished,3.7,59.4
+OMR,1780.0,3,3.0,20.0,1,Unfurnished,2.7,101.0
+Tambaram,741.0,3,2.0,19.0,1,Unfurnished,2.9,34.4
+OMR,655.0,1,1.0,0.0,0,Semi-furnished,1.3,47.4
+Anna Nagar,883.0,1,1.0,19.0,0,Unfurnished,2.8,83.5
+Tambaram,1460.0,2,2.0,24.0,0,Semi-furnished,5.4,66.2
+T Nagar,1066.0,3,2.0,20.0,0,Semi-furnished,8.3,97.8
+Tambaram,716.0,1,1.0,,1,Fully-furnished,7.4,15.0
+Velachery,1999.0,2,1.0,11.0,0,Semi-furnished,0.6,127.8
+Anna Nagar,923.0,1,1.0,0.0,1,Unfurnished,7.9,114.2
+Velachery,1345.0,2,1.0,0.0,0,Semi-furnished,0.6,115.5
+Velachery,1528.0,2,3.0,0.0,1,Semi-furnished,8.7,114.8
+Tambaram,1165.0,2,3.0,24.0,0,Semi-furnished,1.5,57.7
+OMR,1582.0,3,3.0,,1,Unfurnished,6.6,98.6
+OMR,1709.0,3,3.0,11.0,0,Semi-furnished,0.8,116.0
+Anna Nagar,1351.0,1,2.0,14.0,0,Unfurnished,0.3,105.4
+Velachery,1919.0,3,3.0,30.0,1,Unfurnished,1.1,120.8
+T Nagar,1107.0,2,1.0,30.0,1,Unfurnished,6.8,98.5
+OMR,875.0,1,1.0,8.0,1,Unfurnished,1.2,59.4
+T Nagar,1503.0,3,2.0,27.0,0,Semi-furnished,0.6,142.0
+Velachery,920.0,1,1.0,12.0,0,Fully-furnished,1.2,70.2
+Adyar,1589.0,2,2.0,9.0,0,Semi-furnished,6.3,117.1
+OMR,1351.0,3,4.0,17.0,0,Semi-furnished,7.4,70.3
+Tambaram,1168.0,2,1.0,14.0,1,Semi-furnished,9.4,24.6
+Anna Nagar,1689.0,3,4.0,2.0,1,Semi-furnished,3.8,164.1
+Tambaram,1668.0,3,3.0,9.0,1,Unfurnished,8.4,69.8
+Adyar,450.0,1,1.0,27.0,0,Unfurnished,2.0,59.5
+OMR,1242.0,3,4.0,12.0,0,Semi-furnished,7.6,76.4
+Anna Nagar,1470.0,2,3.0,15.0,1,Semi-furnished,2.4,139.5
+Velachery,1644.0,3,3.0,24.0,1,Unfurnished,6.1,110.7
+Porur,1129.0,2,1.0,9.0,1,Fully-furnished,0.7,79.3
+Anna Nagar,830.0,2,2.0,19.0,0,Fully-furnished,5.1,80.4
+Adyar,1463.0,2,3.0,5.0,1,Semi-furnished,2.7,155.8
+Porur,1740.0,3,4.0,19.0,1,Unfurnished,7.5,106.6
+OMR,450.0,1,2.0,25.0,1,Semi-furnished,1.1,15.1
+Tambaram,653.0,2,2.0,3.0,1,Unfurnished,4.5,24.4
+Anna Nagar,1108.0,1,1.0,15.0,1,Fully-furnished,8.8,110.3
+Anna Nagar,450.0,2,1.0,12.0,1,Unfurnished,8.9,39.6
+T Nagar,1103.0,1,2.0,20.0,0,Semi-furnished,0.8,98.8
+Adyar,1809.0,4,4.0,0.0,0,Unfurnished,3.5,163.7
+T Nagar,871.0,2,1.0,12.0,1,Semi-furnished,1.1,124.1
+Anna Nagar,1469.0,3,3.0,9.0,0,Semi-furnished,7.4,133.7
+OMR,958.0,1,1.0,4.0,0,Unfurnished,1.2,59.4
+Adyar,1610.0,4,4.0,20.0,0,Unfurnished,2.6,141.6
+Porur,1723.0,3,3.0,2.0,1,Semi-furnished,4.7,104.1
+Anna Nagar,2049.0,3,3.0,18.0,0,Unfurnished,8.3,144.8
+Anna Nagar,1437.0,2,2.0,25.0,1,Fully-furnished,9.3,117.7
+Velachery,1924.0,1,1.0,4.0,0,Unfurnished,7.1,122.1
+Velachery,1599.0,2,2.0,17.0,0,Semi-furnished,7.8,96.9
+Velachery,1164.0,1,1.0,14.0,0,Semi-furnished,5.1,66.3
+Adyar,2134.0,3,3.0,19.0,0,Unfurnished,3.6,180.3
+Porur,1101.0,2,1.0,4.0,0,Semi-furnished,3.4,86.2
+Tambaram,1484.0,3,3.0,5.0,1,Unfurnished,0.6,78.6
+T Nagar,2619.0,4,4.0,,0,Semi-furnished,1.8,216.7
+T Nagar,1832.0,4,3.0,10.0,0,Unfurnished,1.7,184.8
+Porur,990.0,1,1.0,26.0,1,Unfurnished,9.6,18.1
+Anna Nagar,1546.0,3,3.0,3.0,0,Unfurnished,1.6,152.7
+Anna Nagar,1124.0,1,2.0,30.0,1,Semi-furnished,8.0,81.0
+Tambaram,1327.0,1,1.0,26.0,0,Fully-furnished,0.3,44.0
+Anna Nagar,649.0,1,2.0,18.0,0,Semi-furnished,8.1,71.6
+Tambaram,1508.0,2,1.0,12.0,0,Fully-furnished,6.7,48.8
+Porur,626.0,1,1.0,30.0,0,Fully-furnished,3.0,23.5
+T Nagar,1584.0,2,3.0,15.0,0,,7.9,142.6
+Anna Nagar,1585.0,2,3.0,12.0,0,Semi-furnished,4.4,125.5
+T Nagar,1821.0,2,2.0,27.0,0,Unfurnished,7.6,146.8
+Velachery,2510.0,5,5.0,6.0,0,Fully-furnished,8.2,161.1
+Tambaram,574.0,1,1.0,15.0,1,Semi-furnished,4.8,15.0
+T Nagar,804.0,1,1.0,3.0,1,Semi-furnished,4.8,113.3
+T Nagar,902.0,1,1.0,14.0,0,Semi-furnished,3.3,94.7
+T Nagar,1116.0,2,2.0,17.0,1,Unfurnished,6.2,122.5
+Anna Nagar,1838.0,2,2.0,18.0,1,Unfurnished,2.9,155.8
+Adyar,1231.0,3,2.0,1.0,1,Fully-furnished,7.1,121.4
+Tambaram,1107.0,1,1.0,27.0,0,Semi-furnished,4.0,28.1
+OMR,836.0,2,1.0,4.0,1,Fully-furnished,0.9,61.2
+Tambaram,1085.0,1,1.0,20.0,1,Unfurnished,1.2,33.7
+Porur,1180.0,1,1.0,29.0,1,Unfurnished,5.8,47.2
+OMR,1347.0,4,3.0,1.0,0,Unfurnished,2.6,101.3
+OMR,684.0,1,1.0,22.0,1,Fully-furnished,4.2,32.4
+Anna Nagar,1360.0,1,1.0,17.0,0,Semi-furnished,3.7,110.0
+Porur,1681.0,2,2.0,10.0,0,Fully-furnished,6.8,105.5
+Anna Nagar,1572.0,2,1.0,12.0,0,Unfurnished,8.5,107.0
+Velachery,776.0,2,3.0,18.0,1,Semi-furnished,2.0,65.3
+OMR,1808.0,3,3.0,28.0,1,Fully-furnished,8.7,88.2
+Anna Nagar,1800.0,2,1.0,18.0,1,Semi-furnished,0.3,151.1
+Adyar,1548.0,3,3.0,15.0,1,Unfurnished,3.1,159.8
+OMR,786.0,1,1.0,3.0,0,Unfurnished,8.3,47.0
+Velachery,664.0,1,1.0,25.0,0,Semi-furnished,6.7,60.6
+Adyar,1418.0,3,3.0,26.0,1,Fully-furnished,3.9,151.3
+Anna Nagar,886.0,2,2.0,7.0,1,Fully-furnished,7.0,89.2
+Anna Nagar,731.0,1,1.0,29.0,1,Semi-furnished,4.8,62.3
+Tambaram,1844.0,2,1.0,21.0,1,Fully-furnished,9.0,58.2
+Velachery,1854.0,3,3.0,11.0,0,Semi-furnished,4.9,111.0
+Tambaram,1719.0,2,2.0,19.0,1,Unfurnished,5.9,57.6
+Velachery,2053.0,3,2.0,26.0,1,Semi-furnished,1.3,134.0
+Tambaram,1849.0,3,3.0,20.0,0,Unfurnished,2.6,86.9
+Tambaram,821.0,1,1.0,30.0,0,Unfurnished,3.4,15.0
+Porur,1971.0,2,2.0,5.0,1,Fully-furnished,6.7,122.2
+OMR,1459.0,2,3.0,18.0,0,Unfurnished,7.2,86.1
+Anna Nagar,1620.0,3,4.0,13.0,0,Semi-furnished,3.1,128.3
+Adyar,2182.0,3,2.0,27.0,0,Semi-furnished,10.0,150.9
+Porur,1620.0,3,2.0,27.0,1,,4.7,74.3
+T Nagar,2185.0,3,3.0,14.0,0,Unfurnished,0.8,185.1
+Velachery,1427.0,2,1.0,7.0,1,Unfurnished,4.6,108.8
+Porur,1209.0,1,1.0,23.0,0,Unfurnished,4.9,67.0
+OMR,1046.0,2,1.0,0.0,0,Fully-furnished,8.7,58.3
+Tambaram,1332.0,1,2.0,15.0,1,Unfurnished,9.2,51.4
+Adyar,559.0,1,1.0,27.0,1,Semi-furnished,8.6,41.1
+Tambaram,1368.0,3,3.0,,0,Semi-furnished,2.2,87.9
+Velachery,1339.0,3,2.0,10.0,0,Fully-furnished,3.0,80.7
+Porur,1132.0,1,1.0,8.0,0,Unfurnished,4.6,64.7
+Velachery,450.0,1,,,1,Fully-furnished,9.7,28.6
+OMR,450.0,1,1.0,15.0,0,Unfurnished,4.3,16.0
+Anna Nagar,1752.0,3,3.0,14.0,1,Semi-furnished,3.2,161.8
+T Nagar,921.0,1,1.0,6.0,1,Semi-furnished,2.5,118.7
+OMR,2084.0,3,2.0,12.0,0,Semi-furnished,4.4,129.2
+OMR,1042.0,1,1.0,25.0,0,Semi-furnished,9.2,34.8
+OMR,1579.0,2,1.0,29.0,0,Unfurnished,3.3,74.5
+Adyar,677.0,1,1.0,29.0,0,Fully-furnished,7.3,47.7
+Adyar,1080.0,3,,17.0,1,Unfurnished,5.5,126.1
+Porur,1289.0,2,1.0,,1,Unfurnished,3.3,82.2
+OMR,1690.0,2,1.0,,1,Semi-furnished,9.4,84.1
+OMR,2240.0,2,1.0,7.0,1,Semi-furnished,4.1,126.5
+Porur,1881.0,4,4.0,8.0,1,Unfurnished,9.1,117.5
+Porur,674.0,2,3.0,14.0,0,Unfurnished,6.5,41.6
+Adyar,1403.0,2,2.0,25.0,1,Semi-furnished,2.4,131.9
+Velachery,1316.0,1,1.0,25.0,0,Unfurnished,2.6,69.7
+Anna Nagar,1081.0,2,2.0,6.0,0,Unfurnished,2.8,93.1
+OMR,1694.0,3,2.0,8.0,1,Semi-furnished,1.2,122.0
+Velachery,2189.0,2,2.0,15.0,0,Semi-furnished,0.7,141.2
+OMR,1172.0,3,3.0,18.0,1,Semi-furnished,0.8,98.2
+OMR,1959.0,3,2.0,18.0,0,,4.2,113.3
+Tambaram,2098.0,3,2.0,3.0,0,Semi-furnished,2.4,104.3
+OMR,869.0,1,1.0,0.0,0,Fully-furnished,7.6,61.2
+T Nagar,2287.0,4,3.0,2.0,1,Semi-furnished,7.9,219.4
+OMR,2244.0,4,5.0,9.0,1,Unfurnished,3.7,160.8
+Velachery,1548.0,3,2.0,9.0,0,Fully-furnished,2.8,113.3
+Adyar,2255.0,4,5.0,12.0,1,Semi-furnished,9.3,168.3
+Velachery,1526.0,2,2.0,3.0,0,Semi-furnished,2.7,119.0
+OMR,1977.0,4,4.0,25.0,1,Unfurnished,9.0,110.4
+OMR,1726.0,2,3.0,22.0,0,Unfurnished,3.7,89.8
+Adyar,969.0,2,2.0,23.0,0,Unfurnished,8.1,75.0
+Adyar,1531.0,3,2.0,29.0,1,Unfurnished,3.4,132.2
+OMR,1316.0,2,1.0,21.0,0,Unfurnished,5.4,48.7
+Tambaram,1153.0,2,2.0,10.0,1,Semi-furnished,7.9,60.6
+T Nagar,824.0,2,1.0,3.0,1,Semi-furnished,8.3,104.9
+T Nagar,1010.0,1,1.0,27.0,0,Semi-furnished,0.8,95.3
+OMR,783.0,1,,,1,Unfurnished,3.6,38.2
+Porur,1969.0,4,4.0,18.0,1,Semi-furnished,3.7,128.7
+OMR,450.0,2,1.0,9.0,0,Semi-furnished,4.0,36.3
+Adyar,1439.0,2,2.0,4.0,1,Unfurnished,1.2,152.5
+Velachery,1094.0,2,1.0,5.0,0,Unfurnished,8.6,64.0
+OMR,775.0,1,1.0,18.0,0,Semi-furnished,8.9,30.7
+Velachery,1763.0,3,3.0,3.0,1,Unfurnished,6.8,122.3
+Velachery,1001.0,1,1.0,26.0,1,Fully-furnished,7.9,48.0
+T Nagar,2004.0,4,3.0,6.0,1,Unfurnished,5.3,193.8
+OMR,1311.0,3,4.0,7.0,0,Semi-furnished,0.8,113.1
+Velachery,1567.0,3,2.0,28.0,0,Unfurnished,1.5,82.2
+Velachery,1335.0,2,2.0,14.0,0,Semi-furnished,8.6,96.7
+Porur,1725.0,3,2.0,15.0,1,Fully-furnished,9.5,95.3
+OMR,1870.0,4,,8.0,1,Unfurnished,4.2,136.9
+Tambaram,1175.0,4,3.0,23.0,0,Unfurnished,2.9,49.0
+Anna Nagar,1396.0,2,1.0,20.0,0,Fully-furnished,2.9,103.4
+Porur,2280.0,3,2.0,23.0,1,Semi-furnished,0.4,149.6
+Velachery,1113.0,3,,9.0,1,Semi-furnished,9.8,69.9
+OMR,2306.0,3,4.0,24.0,1,Unfurnished,1.3,139.7
+OMR,1203.0,1,1.0,13.0,1,Unfurnished,7.7,56.8
+OMR,1121.0,2,2.0,7.0,1,Unfurnished,5.5,73.0
+OMR,556.0,2,2.0,,0,Unfurnished,8.3,28.6
+Velachery,976.0,2,2.0,26.0,0,Fully-furnished,2.6,74.6
+Porur,529.0,1,,21.0,0,Semi-furnished,8.7,15.0
+Adyar,1114.0,2,3.0,0.0,0,Semi-furnished,6.5,124.5
+OMR,1746.0,2,1.0,29.0,1,Unfurnished,5.9,59.5
+Anna Nagar,1370.0,3,2.0,12.0,1,Unfurnished,0.5,139.2
+Porur,1098.0,1,1.0,28.0,1,Semi-furnished,3.1,57.6
+T Nagar,886.0,1,1.0,10.0,1,Unfurnished,9.0,116.5
+Velachery,1056.0,2,1.0,11.0,1,Unfurnished,3.5,84.9
+Porur,672.0,1,1.0,19.0,1,Semi-furnished,0.9,51.9
+Porur,765.0,1,1.0,,1,Semi-furnished,7.1,37.1
+Porur,2374.0,3,2.0,5.0,0,Semi-furnished,3.8,140.3
+Anna Nagar,1520.0,2,1.0,1.0,0,Unfurnished,2.7,132.5
+Porur,942.0,2,1.0,10.0,0,Semi-furnished,8.1,60.9
+OMR,1736.0,2,1.0,11.0,1,Unfurnished,4.0,105.9
+Porur,2150.0,3,2.0,14.0,0,Unfurnished,5.5,138.3
+Velachery,1081.0,2,2.0,12.0,1,Fully-furnished,7.5,82.6
+Adyar,1346.0,2,2.0,3.0,1,Fully-furnished,0.4,161.7
+Porur,772.0,1,1.0,22.0,1,Fully-furnished,5.6,42.8
+T Nagar,602.0,1,1.0,20.0,0,Unfurnished,6.5,77.7
+Tambaram,2090.0,3,3.0,23.0,1,Semi-furnished,7.2,99.6
+Anna Nagar,3113.0,5,5.0,9.0,1,Semi-furnished,9.2,222.0
+Anna Nagar,1030.0,2,3.0,27.0,1,Unfurnished,6.4,95.0
+Velachery,587.0,1,1.0,8.0,0,Unfurnished,8.8,27.4
+Adyar,2110.0,3,3.0,25.0,1,Fully-furnished,6.9,165.6
+Tambaram,1929.0,2,1.0,6.0,1,Semi-furnished,9.6,70.2
+Tambaram,1638.0,3,3.0,4.0,1,Unfurnished,7.2,78.1
+OMR,2136.0,4,3.0,19.0,0,Semi-furnished,5.9,123.6
+Porur,1231.0,2,2.0,14.0,0,,4.3,87.9
+Tambaram,15380.0,3,3.0,23.0,1,Unfurnished,8.6,53.2
+Anna Nagar,1795.0,2,1.0,19.0,0,Fully-furnished,5.0,138.3
+Velachery,1243.0,3,3.0,16.0,0,Fully-furnished,10.0,82.0
+Adyar,1638.0,4,4.0,6.0,1,Unfurnished,5.8,147.1
+Velachery,1281.0,2,,30.0,1,Semi-furnished,7.4,69.6
+Tambaram,1627.0,2,1.0,23.0,0,Semi-furnished,5.9,53.4
+OMR,1480.0,3,3.0,18.0,0,Unfurnished,0.3,93.4
+Porur,450.0,1,1.0,25.0,0,Fully-furnished,10.0,15.0
+Velachery,1444.0,2,1.0,29.0,1,Unfurnished,3.9,80.4
+Porur,684.0,2,1.0,24.0,0,Fully-furnished,9.5,19.4
+Porur,973.0,1,1.0,6.0,0,Unfurnished,5.1,42.4
+Velachery,567.0,1,1.0,9.0,0,Semi-furnished,8.1,35.5
+Velachery,1806.0,2,2.0,18.0,1,Semi-furnished,4.7,141.1
+Adyar,1235.0,2,3.0,7.0,0,Semi-furnished,7.1,134.7
+Velachery,1205.0,2,1.0,0.0,1,Unfurnished,1.6,103.3
+OMR,2022.0,4,5.0,3.0,0,Semi-furnished,1.3,136.3
+Anna Nagar,1754.0,2,1.0,3.0,0,Fully-furnished,9.9,128.7
+Anna Nagar,1291.0,1,1.0,0.0,1,Unfurnished,1.6,123.6
+OMR,450.0,2,2.0,5.0,1,Unfurnished,4.3,38.3
+Adyar,1728.0,3,3.0,2.0,1,Fully-furnished,2.6,172.7
+Adyar,1266.0,2,2.0,30.0,1,Unfurnished,5.6,133.5
+OMR,1216.0,2,1.0,2.0,1,Unfurnished,7.6,87.2
+Adyar,1766.0,3,3.0,25.0,0,Fully-furnished,5.1,144.9
+Anna Nagar,1083.0,2,2.0,28.0,1,Unfurnished,3.4,98.8
+Tambaram,1357.0,2,2.0,3.0,1,Unfurnished,8.0,69.1
+Velachery,1842.0,4,3.0,21.0,1,Unfurnished,1.5,134.9
+OMR,1684.0,2,2.0,16.0,0,Semi-furnished,5.9,83.5
+OMR,1091.0,2,2.0,21.0,0,Fully-furnished,6.7,79.3
+T Nagar,2125.0,4,3.0,10.0,0,Semi-furnished,5.9,195.3
+Adyar,1973.0,3,3.0,26.0,0,Unfurnished,1.7,171.3
+Tambaram,2344.0,4,4.0,3.0,1,Fully-furnished,6.9,136.6
+Anna Nagar,1372.0,2,1.0,4.0,0,Semi-furnished,1.4,149.8
+Velachery,1506.0,2,2.0,14.0,0,Unfurnished,1.2,100.1
+Tambaram,1926.0,2,2.0,28.0,1,Semi-furnished,0.8,104.7
+Adyar,1619.0,3,2.0,0.0,1,Fully-furnished,7.2,161.2
+Tambaram,1469.0,3,2.0,27.0,0,Unfurnished,3.3,51.5
+Porur,1349.0,2,2.0,6.0,0,Fully-furnished,5.7,75.3
+Porur,1249.0,3,3.0,5.0,1,Unfurnished,0.7,106.0
+T Nagar,1074.0,1,1.0,7.0,0,Semi-furnished,0.6,135.1
+Porur,1078.0,2,2.0,4.0,1,Unfurnished,7.4,63.9
+OMR,1603.0,3,3.0,30.0,1,Unfurnished,8.7,86.1
+Velachery,1248.0,1,1.0,22.0,0,Semi-furnished,8.0,55.8
+T Nagar,695.0,1,1.0,8.0,1,Semi-furnished,4.3,108.1
+Adyar,1427.0,2,2.0,16.0,1,Unfurnished,4.7,132.4
+T Nagar,2229.0,3,3.0,24.0,0,Fully-furnished,4.3,171.5
+Velachery,2080.0,4,4.0,6.0,1,Semi-furnished,5.0,158.2
+OMR,450.0,1,1.0,16.0,0,Unfurnished,7.9,15.0
+T Nagar,978.0,2,3.0,21.0,1,Unfurnished,2.0,120.6
+Velachery,1789.0,3,2.0,18.0,1,Semi-furnished,7.9,96.4
+Velachery,1441.0,2,1.0,3.0,0,Semi-furnished,5.2,105.1
+Velachery,1437.0,1,1.0,28.0,1,Fully-furnished,4.3,71.1
+Velachery,1336.0,2,2.0,29.0,1,Semi-furnished,9.4,58.4
+Velachery,1431.0,2,1.0,17.0,0,Unfurnished,2.6,95.2
+Adyar,893.0,1,1.0,6.0,0,Semi-furnished,4.8,93.5
+OMR,1992.0,3,2.0,10.0,0,Unfurnished,2.3,125.7
+Velachery,881.0,2,2.0,5.0,1,Fully-furnished,6.1,75.2
+Anna Nagar,1331.0,2,2.0,4.0,0,Unfurnished,5.0,120.9
+Tambaram,2168.0,3,2.0,18.0,1,Semi-furnished,5.7,104.0
+OMR,1944.0,3,3.0,8.0,1,Fully-furnished,8.6,128.1
+Adyar,1399.0,3,2.0,19.0,1,Semi-furnished,6.1,140.5
+Tambaram,1399.0,3,2.0,12.0,1,Semi-furnished,6.1,56.2
+Porur,1105.0,1,1.0,18.0,0,Semi-furnished,5.1,64.6
+Anna Nagar,1153.0,1,1.0,27.0,0,Semi-furnished,3.1,89.0
+Anna Nagar,1285.0,1,1.0,19.0,1,Semi-furnished,9.5,93.6
+T Nagar,2070.0,3,4.0,18.0,0,Semi-furnished,6.6,162.8
+Anna Nagar,1187.0,2,1.0,13.0,1,Unfurnished,2.5,119.1
+Anna Nagar,1686.0,4,4.0,29.0,0,Unfurnished,8.6,138.3
+Anna Nagar,1618.0,3,2.0,16.0,1,Semi-furnished,8.6,134.4
+Tambaram,1607.0,2,1.0,20.0,1,Semi-furnished,1.2,89.0
+Porur,1265.0,2,2.0,26.0,1,Unfurnished,9.5,53.9
+Adyar,1772.0,3,3.0,17.0,0,Semi-furnished,8.2,145.2
+Velachery,1486.0,1,1.0,8.0,0,Fully-furnished,4.9,83.3
+Velachery,1455.0,2,1.0,7.0,0,Unfurnished,6.4,102.0
+T Nagar,1171.0,1,1.0,10.0,1,Fully-furnished,3.0,131.6
+Velachery,450.0,1,2.0,26.0,1,Unfurnished,8.5,29.1
+Velachery,1771.0,3,2.0,13.0,1,Semi-furnished,9.5,113.6
+Tambaram,1785.0,2,2.0,20.0,0,Semi-furnished,1.3,75.2
+Velachery,1158.0,3,2.0,5.0,0,Unfurnished,6.1,96.9
+OMR,1321.0,2,2.0,19.0,0,Unfurnished,7.3,44.0
+OMR,1552.0,2,1.0,11.0,0,Fully-furnished,2.4,87.1
+Adyar,926.0,1,1.0,8.0,0,Fully-furnished,0.6,110.9
+Porur,1763.0,4,3.0,18.0,1,Fully-furnished,3.5,120.5
+Velachery,1765.0,2,1.0,10.0,0,Semi-furnished,4.2,128.7
+Adyar,1835.0,3,3.0,18.0,0,Unfurnished,7.3,132.5
+T Nagar,1870.0,3,3.0,24.0,0,Unfurnished,3.4,163.1
+Tambaram,467.0,1,1.0,30.0,1,Unfurnished,5.9,15.0
+T Nagar,1672.0,2,1.0,8.0,1,Unfurnished,4.9,161.4
+Tambaram,1194.0,1,2.0,12.0,0,Unfurnished,1.9,51.1
+Velachery,1965.0,3,3.0,17.0,1,Fully-furnished,9.2,131.5
+T Nagar,1939.0,2,1.0,17.0,1,Fully-furnished,4.4,180.8
+Tambaram,1819.0,3,3.0,27.0,0,Fully-furnished,0.2,102.2
+OMR,1372.0,3,4.0,22.0,0,Unfurnished,5.4,77.7
+Velachery,2805.0,4,4.0,3.0,0,Semi-furnished,4.6,197.2
+OMR,1388.0,3,4.0,25.0,1,Fully-furnished,4.6,90.2
+OMR,896.0,1,1.0,20.0,1,Fully-furnished,3.1,64.7
+Velachery,1897.0,5,4.0,29.0,1,Semi-furnished,5.9,117.4
+OMR,696.0,1,1.0,4.0,0,Unfurnished,0.9,53.9
+OMR,23710.0,4,3.0,7.0,1,Semi-furnished,0.7,191.1
+Adyar,1921.0,3,2.0,19.0,1,Unfurnished,2.2,159.6
+OMR,2076.0,3,4.0,1.0,1,Fully-furnished,8.8,118.5
+Tambaram,1937.0,4,4.0,,0,Fully-furnished,9.6,96.4
+OMR,1619.0,2,,30.0,0,Unfurnished,9.8,81.9
+OMR,765.0,1,1.0,21.0,0,Unfurnished,2.0,19.0
+Tambaram,1122.0,1,1.0,12.0,1,Semi-furnished,7.8,43.1
+OMR,1700.0,2,2.0,17.0,1,Fully-furnished,6.2,104.3
+Velachery,1321.0,2,3.0,4.0,0,Semi-furnished,1.6,99.9
+Porur,1605.0,3,3.0,21.0,1,Unfurnished,7.0,84.4
+OMR,1082.0,1,1.0,21.0,0,Unfurnished,0.5,45.1
+Porur,1031.0,1,1.0,16.0,1,Semi-furnished,7.5,45.1
+T Nagar,1569.0,4,5.0,24.0,1,Unfurnished,7.9,153.6
+T Nagar,1789.0,3,3.0,0.0,1,Unfurnished,1.1,189.3
+Anna Nagar,1424.0,3,2.0,10.0,0,Semi-furnished,2.0,144.3
+OMR,937.0,1,1.0,1.0,1,Semi-furnished,5.4,64.2
+Anna Nagar,596.0,1,2.0,25.0,0,Unfurnished,5.7,70.4
+Anna Nagar,2424.0,3,2.0,8.0,0,Unfurnished,0.3,189.6
+OMR,855.0,1,1.0,9.0,1,Semi-furnished,0.7,65.2
+Adyar,987.0,1,1.0,1.0,0,Fully-furnished,3.6,127.6
+Anna Nagar,1058.0,2,2.0,7.0,0,Semi-furnished,8.6,100.0
+Anna Nagar,1862.0,4,4.0,17.0,1,Unfurnished,1.4,173.6
+T Nagar,1043.0,2,2.0,25.0,0,Unfurnished,2.4,113.9
+OMR,1689.0,2,1.0,15.0,1,Semi-furnished,0.8,119.0
+Anna Nagar,1563.0,2,,22.0,0,Semi-furnished,1.8,109.0
+Velachery,850.0,1,1.0,12.0,1,Semi-furnished,9.2,47.8
+Anna Nagar,1494.0,2,2.0,19.0,0,Semi-furnished,4.8,118.0
+T Nagar,809.0,2,2.0,8.0,0,Unfurnished,2.1,125.3
+OMR,1334.0,2,1.0,6.0,0,Semi-furnished,8.6,69.2
+Adyar,1780.0,2,3.0,23.0,0,Unfurnished,3.0,160.7
+Anna Nagar,1296.0,2,2.0,10.0,0,Fully-furnished,6.7,108.3
+OMR,961.0,1,1.0,4.0,0,Fully-furnished,6.8,50.0
+Anna Nagar,1204.0,2,1.0,22.0,1,Semi-furnished,7.8,106.7
+Velachery,1319.0,2,1.0,,0,Fully-furnished,2.9,88.6
+Anna Nagar,1576.0,2,2.0,21.0,1,Semi-furnished,2.1,117.5
+Porur,450.0,1,1.0,26.0,0,Semi-furnished,8.6,15.0
+Anna Nagar,494.0,1,2.0,22.0,1,Semi-furnished,8.1,79.0
+Velachery,1650.0,1,1.0,20.0,1,Unfurnished,4.5,84.2
+T Nagar,1347.0,2,1.0,18.0,0,Fully-furnished,6.1,120.9
+T Nagar,1410.0,2,1.0,19.0,1,Unfurnished,6.1,137.3
+Velachery,1509.0,2,2.0,5.0,1,Unfurnished,1.3,110.3
+OMR,1322.0,3,3.0,26.0,0,Semi-furnished,9.5,77.1
+Tambaram,1178.0,2,1.0,8.0,0,Unfurnished,4.4,35.9
+OMR,1455.0,3,3.0,27.0,0,Semi-furnished,4.6,82.0
+Velachery,1730.0,3,2.0,2.0,1,Unfurnished,4.1,125.6
+Porur,1568.0,2,1.0,14.0,0,Unfurnished,0.8,89.8
+OMR,1409.0,2,2.0,27.0,0,Unfurnished,4.1,57.7
+OMR,883.0,2,3.0,4.0,0,Unfurnished,6.0,69.7
+Tambaram,1515.0,3,2.0,22.0,0,Fully-furnished,8.9,55.5
+Anna Nagar,825.0,1,1.0,19.0,1,Unfurnished,2.6,68.7
+Velachery,1065.0,1,1.0,11.0,0,Unfurnished,3.4,80.2
+OMR,1471.0,1,1.0,11.0,0,Unfurnished,8.1,54.8
+Adyar,1455.0,2,2.0,3.0,0,Fully-furnished,6.0,142.8
+T Nagar,1938.0,3,2.0,25.0,1,Unfurnished,4.8,142.3
+Tambaram,1833.0,3,3.0,30.0,1,Semi-furnished,6.0,91.7
+T Nagar,1639.0,4,3.0,3.0,1,Semi-furnished,8.4,173.9
+Tambaram,1237.0,2,2.0,2.0,0,Unfurnished,4.5,51.2
+Tambaram,1391.0,2,1.0,15.0,0,Semi-furnished,2.1,54.3
+Adyar,1277.0,1,1.0,15.0,0,Fully-furnished,2.8,141.3
+OMR,2255.0,4,4.0,27.0,1,Unfurnished,4.0,151.0
+Anna Nagar,1625.0,3,3.0,27.0,0,Semi-furnished,1.5,141.9
+Anna Nagar,1076.0,1,1.0,8.0,1,Semi-furnished,3.8,112.3
+Tambaram,980.0,1,1.0,12.0,0,Unfurnished,9.1,15.0
+Tambaram,2011.0,3,2.0,26.0,1,Fully-furnished,2.0,101.8
+OMR,968.0,1,1.0,5.0,0,Unfurnished,6.8,55.1
+Velachery,1580.0,3,2.0,21.0,0,Semi-furnished,3.7,77.9
+Tambaram,1487.0,2,2.0,5.0,0,Semi-furnished,0.7,81.1
+Porur,1925.0,3,3.0,28.0,1,Semi-furnished,4.6,91.4
+Tambaram,966.0,1,1.0,1.0,1,Semi-furnished,3.0,29.2
+OMR,1628.0,3,,,0,Fully-furnished,2.5,107.1
+T Nagar,1500.0,3,,13.0,0,Fully-furnished,5.8,161.3
+OMR,1794.0,2,2.0,26.0,1,Unfurnished,1.1,97.1
+OMR,2072.0,2,2.0,19.0,0,Unfurnished,6.9,103.0
+Tambaram,1451.0,1,1.0,12.0,0,Unfurnished,5.6,56.3
+Porur,1290.0,2,1.0,9.0,1,Semi-furnished,0.4,89.4
+T Nagar,1834.0,3,4.0,30.0,1,Unfurnished,5.3,150.2
+Tambaram,705.0,1,,13.0,0,Unfurnished,6.2,15.0
+Velachery,1494.0,2,2.0,16.0,1,Unfurnished,0.7,114.6
+Adyar,916.0,1,1.0,18.0,0,Unfurnished,8.1,68.1
+Adyar,805.0,1,2.0,5.0,0,Semi-furnished,9.7,79.0
+Adyar,622.0,1,1.0,18.0,1,Fully-furnished,7.8,79.3
+OMR,585.0,1,1.0,30.0,1,Unfurnished,8.2,15.0
+T Nagar,1812.0,2,1.0,13.0,0,Fully-furnished,8.2,154.0
+Tambaram,1833.0,2,2.0,22.0,0,Semi-furnished,8.1,65.8
+T Nagar,1454.0,2,1.0,23.0,0,Unfurnished,1.4,140.1
+OMR,1914.0,3,3.0,0.0,1,Fully-furnished,6.3,123.3
+Anna Nagar,1418.0,2,2.0,8.0,0,Semi-furnished,1.7,123.8
+Velachery,1159.0,1,1.0,28.0,0,Semi-furnished,4.7,74.5
+Adyar,870.0,1,1.0,27.0,0,Unfurnished,9.2,76.8
+Tambaram,1783.0,3,2.0,20.0,0,Fully-furnished,2.2,84.8
+Adyar,1806.0,3,3.0,19.0,0,Unfurnished,5.3,147.3
+Velachery,2028.0,3,3.0,16.0,0,Unfurnished,1.0,146.9
+Porur,1010.0,1,2.0,4.0,1,Unfurnished,8.6,58.8
+Velachery,1266.0,2,2.0,11.0,0,Fully-furnished,5.3,86.3
+Adyar,739.0,1,1.0,,0,Fully-furnished,1.7,105.0
+Anna Nagar,1971.0,4,3.0,2.0,0,Fully-furnished,5.9,165.8
+Tambaram,17560.0,1,1.0,8.0,0,Unfurnished,5.2,64.2
+Adyar,1660.0,3,,13.0,0,Unfurnished,1.1,150.2
+T Nagar,1399.0,2,1.0,12.0,1,Fully-furnished,8.1,123.0
+Tambaram,1334.0,2,2.0,5.0,1,Semi-furnished,7.0,61.0
+Tambaram,1227.0,1,2.0,4.0,1,Unfurnished,0.8,63.5
+OMR,1947.0,3,4.0,4.0,1,Unfurnished,4.9,133.7
+Velachery,1096.0,1,1.0,8.0,1,Unfurnished,0.5,88.6
+Tambaram,1847.0,3,2.0,7.0,0,Semi-furnished,6.7,90.3
+Velachery,1550.0,3,2.0,3.0,0,Fully-furnished,1.5,126.0
+T Nagar,912.0,1,2.0,22.0,0,Semi-furnished,8.8,87.4
+Velachery,695.0,1,1.0,17.0,1,Fully-furnished,8.1,43.9
+Velachery,1023.0,2,1.0,0.0,1,Semi-furnished,4.8,87.8
+Porur,1390.0,3,3.0,22.0,1,Semi-furnished,7.5,76.1
+Tambaram,771.0,1,1.0,,0,Fully-furnished,3.2,43.6
+T Nagar,1719.0,1,1.0,5.0,0,Unfurnished,4.5,158.8
+OMR,1971.0,2,2.0,17.0,1,Unfurnished,7.5,100.4
+Velachery,1678.0,3,4.0,30.0,0,Fully-furnished,2.0,118.4
+OMR,574.0,2,2.0,28.0,0,Fully-furnished,7.2,29.6
+Velachery,450.0,1,1.0,8.0,0,Unfurnished,7.9,20.5
+Anna Nagar,1839.0,2,1.0,12.0,0,Semi-furnished,8.6,130.0
+Anna Nagar,2146.0,4,4.0,26.0,1,Semi-furnished,1.9,165.8
+Anna Nagar,1212.0,1,1.0,14.0,0,Semi-furnished,7.1,98.5
+Velachery,1668.0,2,1.0,7.0,0,Semi-furnished,4.7,106.6
+Porur,1276.0,2,1.0,20.0,1,Unfurnished,3.0,83.4
+OMR,1094.0,1,2.0,0.0,0,Unfurnished,1.5,64.0
+Adyar,1901.0,3,2.0,22.0,0,Unfurnished,8.1,151.1
+Velachery,1137.0,1,1.0,2.0,1,Unfurnished,8.1,88.8
+Velachery,1831.0,3,3.0,30.0,0,Semi-furnished,8.7,99.2
+OMR,2262.0,4,3.0,1.0,1,Semi-furnished,9.0,138.9
+OMR,1349.0,3,3.0,24.0,1,Semi-furnished,1.7,89.1
+Porur,2337.0,4,3.0,,0,Semi-furnished,7.4,150.3
+OMR,760.0,1,1.0,29.0,0,Semi-furnished,7.7,15.0
+Velachery,1865.0,2,2.0,16.0,1,Semi-furnished,0.5,112.7
+OMR,1414.0,2,2.0,3.0,0,Unfurnished,7.0,71.8
+OMR,2681.0,4,5.0,25.0,0,Unfurnished,5.3,160.0
+Porur,1431.0,2,3.0,7.0,0,Semi-furnished,9.2,82.3
+Adyar,1016.0,1,1.0,17.0,1,Semi-furnished,3.0,103.3
+Velachery,2216.0,4,5.0,7.0,0,Semi-furnished,9.6,135.8
+Anna Nagar,651.0,1,2.0,0.0,0,Unfurnished,3.2,85.2
+Adyar,1630.0,3,2.0,28.0,0,Semi-furnished,2.0,141.3
+Anna Nagar,1031.0,3,3.0,20.0,0,Fully-furnished,4.5,85.7
+OMR,2095.0,3,3.0,25.0,0,Fully-furnished,1.2,134.1
+Anna Nagar,1359.0,2,3.0,24.0,1,Semi-furnished,1.9,136.9
+Velachery,1836.0,3,2.0,22.0,1,Unfurnished,6.4,108.9
+Velachery,1391.0,2,2.0,14.0,1,Unfurnished,7.7,69.2
+Adyar,862.0,2,2.0,23.0,0,Fully-furnished,4.4,120.1
+Porur,450.0,1,1.0,22.0,1,Semi-furnished,9.2,15.1
+Velachery,2297.0,3,3.0,0.0,0,Unfurnished,2.7,168.3
+Tambaram,1525.0,3,4.0,6.0,0,Unfurnished,1.6,89.3
+Porur,836.0,1,1.0,30.0,1,Unfurnished,7.9,16.9
+Tambaram,1253.0,3,3.0,29.0,0,Semi-furnished,9.7,15.0
+OMR,1900.0,2,1.0,4.0,0,Semi-furnished,4.8,104.8
+Velachery,668.0,1,1.0,30.0,1,Unfurnished,2.2,51.9
+T Nagar,2537.0,3,2.0,15.0,1,Unfurnished,1.0,219.5
+Adyar,1284.0,1,1.0,29.0,1,Semi-furnished,6.8,100.2
+Adyar,1226.0,1,1.0,25.0,1,Unfurnished,8.7,75.1
+OMR,2047.0,3,3.0,11.0,0,Semi-furnished,1.5,133.7
+Adyar,1512.0,3,3.0,28.0,0,Semi-furnished,1.3,124.7
+Porur,909.0,1,1.0,26.0,0,Unfurnished,5.8,29.3
+Anna Nagar,1864.0,2,2.0,16.0,1,Semi-furnished,6.3,154.5
+Velachery,1631.0,2,1.0,19.0,0,Unfurnished,7.4,96.2
+OMR,1967.0,3,3.0,0.0,0,Semi-furnished,9.5,107.8
+Anna Nagar,948.0,1,1.0,9.0,0,Semi-furnished,5.0,69.9
+Adyar,846.0,2,1.0,24.0,0,Unfurnished,0.3,93.5
+Anna Nagar,1718.0,2,1.0,9.0,1,Fully-furnished,5.1,137.4
+Tambaram,1189.0,1,1.0,16.0,1,Fully-furnished,6.7,46.7
+Porur,450.0,1,1.0,2.0,0,Unfurnished,4.7,34.7
+Anna Nagar,1113.0,2,2.0,25.0,1,Semi-furnished,0.7,120.7
+Adyar,1717.0,3,3.0,28.0,1,Unfurnished,8.1,127.7
+T Nagar,1043.0,1,1.0,27.0,0,Semi-furnished,7.4,82.1
+Anna Nagar,2041.0,3,2.0,6.0,0,Unfurnished,0.4,177.7
+Porur,1152.0,2,1.0,4.0,0,Unfurnished,2.7,63.9
+Velachery,1355.0,2,2.0,30.0,0,Unfurnished,7.2,55.2
+OMR,593.0,1,1.0,23.0,0,Semi-furnished,2.5,28.1
+Tambaram,1004.0,2,2.0,10.0,1,Unfurnished,8.7,41.1
+Porur,1308.0,2,2.0,10.0,1,Unfurnished,6.8,76.6
+Anna Nagar,1690.0,3,2.0,9.0,0,Unfurnished,9.6,116.6
+OMR,1495.0,3,2.0,16.0,0,Unfurnished,2.5,70.4
+T Nagar,1931.0,3,2.0,26.0,0,Unfurnished,0.9,140.6
+OMR,450.0,1,1.0,10.0,1,Unfurnished,9.5,15.0
+Tambaram,1413.0,2,1.0,22.0,1,Semi-furnished,7.4,36.7
+OMR,1328.0,2,1.0,2.0,1,Semi-furnished,7.5,61.7
+T Nagar,879.0,1,1.0,1.0,1,Semi-furnished,0.4,125.1
+Porur,1379.0,3,3.0,21.0,1,Fully-furnished,7.5,68.5
+OMR,1028.0,1,1.0,16.0,0,Semi-furnished,4.3,53.2
+Velachery,1614.0,3,2.0,30.0,0,Semi-furnished,9.4,62.3
+OMR,1227.0,2,2.0,11.0,1,Semi-furnished,3.5,88.3
+Adyar,1652.0,2,3.0,9.0,1,Unfurnished,1.5,154.4
+Velachery,946.0,1,2.0,5.0,0,Semi-furnished,8.3,59.6
+Porur,2033.0,3,2.0,6.0,0,Unfurnished,5.3,124.6
+OMR,1598.0,2,2.0,15.0,0,Semi-furnished,2.4,77.9
+Velachery,2290.0,4,4.0,20.0,1,Fully-furnished,9.3,144.9
+Anna Nagar,1333.0,3,3.0,30.0,0,Semi-furnished,0.6,110.6
+OMR,1149.0,1,1.0,16.0,0,Fully-furnished,7.2,43.9
+Adyar,1468.0,1,1.0,22.0,0,Unfurnished,6.0,115.5
+Velachery,1167.0,2,1.0,5.0,1,Fully-furnished,2.4,92.3
+Velachery,880.0,2,3.0,,1,Semi-furnished,0.4,87.9
+OMR,1408.0,3,3.0,27.0,0,Semi-furnished,9.6,56.9
+Velachery,1367.0,1,1.0,,0,Unfurnished,9.1,72.5
+Porur,1075.0,2,2.0,1.0,1,Semi-furnished,1.6,89.0
+OMR,1208.0,3,2.0,2.0,1,Unfurnished,7.4,82.3
+OMR,913.0,2,1.0,11.0,1,Unfurnished,6.3,53.5
+Tambaram,1472.0,3,2.0,1.0,0,Semi-furnished,6.4,59.8
+Velachery,728.0,2,2.0,8.0,0,Semi-furnished,0.9,76.4
+Porur,2248.0,2,2.0,1.0,1,Unfurnished,8.4,133.0
+T Nagar,1415.0,2,1.0,22.0,0,Fully-furnished,2.1,147.2
+Adyar,1872.0,2,1.0,27.0,1,Semi-furnished,8.8,127.7
+Anna Nagar,799.0,1,1.0,20.0,1,Unfurnished,1.1,95.3
+Adyar,1572.0,1,1.0,25.0,0,Semi-furnished,0.9,139.0
+Velachery,1333.0,1,1.0,11.0,0,Semi-furnished,9.1,69.2
+Adyar,1892.0,3,3.0,13.0,1,Semi-furnished,2.0,166.9
+Porur,1837.0,3,3.0,3.0,1,Unfurnished,7.9,125.4
+OMR,580.0,2,3.0,6.0,1,Unfurnished,6.6,45.4
+T Nagar,1975.0,3,3.0,14.0,1,Fully-furnished,1.1,190.2
+Anna Nagar,652.0,2,,25.0,0,Unfurnished,1.9,88.7
+Velachery,2071.0,3,3.0,8.0,0,Fully-furnished,0.4,161.9
+T Nagar,1374.0,2,2.0,,0,Unfurnished,1.0,146.9
+Adyar,801.0,2,1.0,6.0,0,Fully-furnished,0.6,111.8
+Porur,1754.0,3,2.0,16.0,1,Semi-furnished,8.2,93.0
+Velachery,1420.0,2,1.0,10.0,1,Unfurnished,9.7,75.0
+Tambaram,903.0,2,1.0,30.0,0,Unfurnished,9.5,15.0
+Porur,1030.0,1,1.0,20.0,0,Unfurnished,0.8,55.4
+OMR,1640.0,3,3.0,10.0,0,Semi-furnished,3.6,105.2
+Anna Nagar,713.0,1,1.0,16.0,0,Fully-furnished,5.6,51.8
+Velachery,968.0,1,2.0,0.0,1,Semi-furnished,5.9,82.4
+OMR,2329.0,3,3.0,0.0,1,Unfurnished,7.7,141.3
+Porur,1015.0,1,1.0,30.0,1,Unfurnished,3.1,35.1
+Tambaram,1586.0,2,1.0,25.0,0,Semi-furnished,4.2,39.1
+Anna Nagar,1624.0,3,4.0,22.0,0,Unfurnished,7.6,112.4
+Adyar,1882.0,3,3.0,28.0,0,Unfurnished,0.7,172.6
+OMR,1841.0,3,4.0,4.0,1,Fully-furnished,4.4,139.5
+Adyar,450.0,1,1.0,30.0,1,Semi-furnished,4.7,53.9
+T Nagar,1157.0,1,1.0,15.0,0,Unfurnished,7.8,114.7
+Velachery,1995.0,4,4.0,13.0,1,Fully-furnished,1.1,174.8
+OMR,1003.0,1,1.0,5.0,0,Unfurnished,0.8,40.2
+Velachery,2315.0,3,3.0,4.0,1,Unfurnished,3.0,178.7
+OMR,1525.0,2,2.0,20.0,1,Semi-furnished,7.9,61.7
+Velachery,788.0,1,1.0,,1,Unfurnished,1.0,57.7
+Anna Nagar,1685.0,3,3.0,26.0,0,Unfurnished,0.4,141.7
+Velachery,2378.0,4,4.0,24.0,0,Semi-furnished,4.5,147.4
+Porur,1064.0,3,4.0,23.0,0,Fully-furnished,9.9,67.2
+Adyar,1682.0,2,1.0,8.0,1,Unfurnished,0.9,156.4
+Porur,957.0,1,1.0,10.0,0,Fully-furnished,6.3,54.6
+Adyar,1107.0,2,1.0,24.0,1,Unfurnished,3.4,101.0
+Tambaram,1459.0,3,3.0,0.0,0,Unfurnished,8.6,43.8
+Velachery,1659.0,3,2.0,3.0,1,Semi-furnished,4.2,127.6
+Adyar,1579.0,2,1.0,13.0,0,Unfurnished,4.6,131.2
+T Nagar,1508.0,2,1.0,7.0,1,Fully-furnished,9.7,128.0
+Adyar,2612.0,4,4.0,20.0,0,Unfurnished,3.3,204.7
+Anna Nagar,857.0,2,1.0,14.0,0,Unfurnished,1.8,79.5
+Porur,466.0,1,1.0,20.0,0,Unfurnished,1.7,30.8
+OMR,1684.0,3,3.0,4.0,0,Semi-furnished,4.9,123.7
+OMR,1496.0,2,3.0,30.0,1,Unfurnished,7.8,76.4
+Velachery,680.0,2,1.0,9.0,1,Unfurnished,2.3,71.4
+Porur,2270.0,3,4.0,14.0,1,Semi-furnished,5.3,143.3
+Porur,1049.0,1,1.0,28.0,1,Semi-furnished,6.1,63.5
+Anna Nagar,693.0,1,1.0,24.0,0,Unfurnished,0.4,73.7
+Adyar,1615.0,2,2.0,23.0,0,Semi-furnished,8.9,91.3
+Velachery,1725.0,4,3.0,19.0,1,Fully-furnished,4.0,117.1
+OMR,2588.0,4,4.0,1.0,1,Semi-furnished,0.6,185.9
+Adyar,630.0,1,1.0,22.0,0,Semi-furnished,4.1,81.3
+Porur,761.0,1,1.0,20.0,1,Semi-furnished,8.4,33.1
+T Nagar,1264.0,1,1.0,13.0,1,Fully-furnished,1.2,149.3
+Adyar,1182.0,1,1.0,29.0,0,Unfurnished,9.8,91.1
+OMR,1366.0,2,1.0,29.0,1,Unfurnished,2.6,43.4
+OMR,1045.0,2,2.0,22.0,1,Fully-furnished,1.4,63.4
+OMR,618.0,1,1.0,2.0,1,Unfurnished,4.3,36.9
+OMR,1177.0,1,1.0,2.0,1,Unfurnished,0.2,68.5
+Anna Nagar,1760.0,3,3.0,14.0,1,Unfurnished,1.5,136.8
+Tambaram,1801.0,2,2.0,20.0,0,Fully-furnished,4.2,86.9
+Porur,1072.0,2,1.0,17.0,1,Semi-furnished,2.6,69.9
+Tambaram,1674.0,2,1.0,2.0,0,Semi-furnished,6.4,81.1
+Tambaram,1612.0,3,3.0,26.0,0,Unfurnished,4.4,55.8
+Anna Nagar,1154.0,1,,28.0,1,Fully-furnished,1.7,107.2
+Tambaram,1226.0,1,1.0,21.0,1,Fully-furnished,9.3,17.9
+T Nagar,1427.0,2,2.0,28.0,1,Semi-furnished,2.5,134.1
+Porur,2814.0,5,5.0,12.0,1,Unfurnished,6.1,156.3
+Anna Nagar,1487.0,3,3.0,17.0,0,Semi-furnished,7.0,125.9
+T Nagar,955.0,1,1.0,8.0,1,Fully-furnished,2.8,125.5
+Porur,1323.0,1,1.0,21.0,1,Unfurnished,1.8,74.1
+Adyar,1123.0,2,1.0,17.0,1,Unfurnished,1.1,117.0
+OMR,1978.0,4,4.0,17.0,0,Semi-furnished,2.0,127.8
+Velachery,450.0,1,1.0,29.0,1,Semi-furnished,7.2,25.5
+Anna Nagar,852.0,1,1.0,8.0,0,Semi-furnished,4.8,90.0
+T Nagar,1823.0,3,2.0,19.0,1,Unfurnished,2.8,174.7
+OMR,1615.0,3,3.0,12.0,1,Semi-furnished,2.4,106.2
+Porur,1419.0,3,2.0,6.0,0,Semi-furnished,1.0,95.0
+OMR,1768.0,2,1.0,21.0,1,Semi-furnished,5.6,82.0
+Velachery,734.0,1,1.0,25.0,0,Unfurnished,5.3,42.0
+Tambaram,1589.0,3,3.0,1.0,1,Semi-furnished,9.7,56.8
+T Nagar,829.0,2,1.0,7.0,0,Semi-furnished,4.2,119.2
+Tambaram,756.0,1,1.0,16.0,0,Semi-furnished,1.9,21.9
+OMR,1657.0,2,1.0,6.0,0,Unfurnished,1.4,84.6
+Adyar,1002.0,2,3.0,3.0,0,Unfurnished,6.6,112.3
+Tambaram,1224.0,3,2.0,14.0,1,Fully-furnished,2.9,68.7
+T Nagar,1721.0,3,4.0,26.0,1,Semi-furnished,3.3,173.2
+OMR,877.0,2,1.0,19.0,1,Fully-furnished,1.9,72.7
+Anna Nagar,1713.0,2,1.0,15.0,0,Semi-furnished,5.8,124.3
+OMR,2541.0,4,3.0,26.0,0,Semi-furnished,9.2,109.4
+OMR,1305.0,2,2.0,29.0,1,Unfurnished,3.1,73.3
+Adyar,1891.0,3,2.0,4.0,1,Fully-furnished,8.2,175.0
+Anna Nagar,1796.0,3,2.0,10.0,1,Semi-furnished,4.3,161.3
+Tambaram,766.0,1,1.0,9.0,0,Semi-furnished,7.1,15.0
+Velachery,716.0,1,1.0,5.0,1,Unfurnished,5.8,67.3
+Adyar,1409.0,3,3.0,2.0,1,Unfurnished,0.4,160.9
+T Nagar,450.0,1,1.0,3.0,1,Semi-furnished,0.2,95.8
+Adyar,1429.0,3,2.0,5.0,0,Semi-furnished,4.6,143.8
+Adyar,1538.0,4,3.0,6.0,0,Unfurnished,4.3,160.9
+Anna Nagar,1644.0,3,4.0,30.0,1,Semi-furnished,0.4,123.7
+OMR,1635.0,2,1.0,8.0,1,Unfurnished,5.4,121.5
+Velachery,2082.0,4,4.0,18.0,0,Semi-furnished,6.6,149.6
+T Nagar,1240.0,1,1.0,27.0,1,Fully-furnished,9.3,128.1
+Anna Nagar,2091.0,3,2.0,4.0,0,Fully-furnished,2.7,187.0
+Velachery,1677.0,3,3.0,26.0,0,Semi-furnished,5.9,94.0
+Velachery,1676.0,2,2.0,25.0,0,Fully-furnished,2.4,117.2
+Porur,1331.0,2,2.0,5.0,1,Fully-furnished,2.5,90.9
+OMR,1894.0,3,3.0,1.0,1,Unfurnished,3.1,152.6
+OMR,1030.0,2,1.0,5.0,1,Unfurnished,5.2,66.1
+Velachery,1778.0,2,2.0,0.0,0,Unfurnished,7.4,120.2
+T Nagar,1976.0,4,3.0,23.0,1,Fully-furnished,6.9,159.1
+OMR,1072.0,2,2.0,26.0,0,Semi-furnished,4.4,57.3
+OMR,929.0,1,1.0,25.0,0,Semi-furnished,9.1,34.2
+OMR,1028.0,2,3.0,19.0,0,Semi-furnished,7.3,42.5
+Velachery,1391.0,3,3.0,16.0,1,Fully-furnished,9.1,87.9
+Tambaram,1595.0,3,2.0,21.0,0,Unfurnished,1.7,54.4
+T Nagar,1855.0,4,3.0,0.0,0,Fully-furnished,6.5,177.8
+OMR,2371.0,3,,13.0,1,Unfurnished,9.4,120.7
+Porur,2233.0,4,3.0,5.0,0,Unfurnished,6.6,137.9
+OMR,1550.0,2,1.0,1.0,1,Unfurnished,2.1,102.1
+T Nagar,1215.0,2,2.0,5.0,0,Semi-furnished,5.0,144.1
+Tambaram,801.0,1,1.0,6.0,1,Semi-furnished,9.2,31.7
+T Nagar,1829.0,4,4.0,5.0,0,Semi-furnished,8.8,170.9
+Adyar,1674.0,4,4.0,25.0,0,Semi-furnished,7.7,124.9
+Velachery,1270.0,2,2.0,20.0,1,Semi-furnished,4.4,95.2
+Porur,1328.0,2,3.0,0.0,0,Unfurnished,2.9,111.5
+Adyar,1352.0,2,2.0,20.0,1,Semi-furnished,2.0,132.1
+Anna Nagar,450.0,1,1.0,10.0,0,Fully-furnished,1.0,81.0
+Tambaram,1383.0,3,3.0,15.0,1,Unfurnished,0.6,65.8
+Anna Nagar,1577.0,2,2.0,22.0,0,Unfurnished,2.2,137.6
+Velachery,1349.0,1,1.0,8.0,0,Semi-furnished,6.4,95.6
+Adyar,873.0,2,2.0,2.0,0,Semi-furnished,0.4,111.5
+Porur,1435.0,2,1.0,25.0,0,Semi-furnished,1.4,79.0
+OMR,1654.0,2,1.0,7.0,0,Fully-furnished,8.9,76.6
+OMR,2323.0,3,3.0,4.0,1,Semi-furnished,1.6,157.3
+Anna Nagar,1948.0,2,2.0,18.0,0,Semi-furnished,4.2,148.3
+Velachery,1712.0,3,2.0,23.0,1,Unfurnished,6.2,114.1
+Porur,1386.0,1,1.0,27.0,0,Semi-furnished,2.2,71.9
+Tambaram,734.0,1,1.0,19.0,1,Semi-furnished,4.8,16.7
+OMR,1174.0,2,2.0,12.0,1,Unfurnished,9.7,60.4
+Adyar,720.0,1,1.0,26.0,0,Semi-furnished,9.9,55.2
+T Nagar,1360.0,3,4.0,21.0,0,Fully-furnished,9.6,127.6
+Anna Nagar,1951.0,4,4.0,10.0,0,Unfurnished,2.5,162.4
+Velachery,1942.0,3,3.0,16.0,1,Unfurnished,3.6,139.5
+Anna Nagar,1870.0,2,2.0,17.0,0,Unfurnished,7.2,133.7
+OMR,1423.0,2,2.0,21.0,0,Unfurnished,6.2,49.7
+Anna Nagar,1914.0,2,1.0,16.0,1,Fully-furnished,4.7,147.2
+Adyar,1274.0,1,1.0,15.0,1,Unfurnished,0.5,129.8
+Porur,450.0,1,1.0,17.0,1,Semi-furnished,5.4,25.5
+OMR,1482.0,3,2.0,15.0,0,Unfurnished,5.9,69.1
+Adyar,1431.0,1,1.0,28.0,0,Unfurnished,1.8,104.4
+Anna Nagar,530.0,1,2.0,20.0,1,Semi-furnished,7.7,52.7
+Anna Nagar,1144.0,2,2.0,9.0,0,Unfurnished,6.9,95.6
+T Nagar,450.0,1,1.0,7.0,1,Semi-furnished,0.8,102.9
+OMR,1171.0,2,3.0,20.0,1,Semi-furnished,10.0,50.0
+T Nagar,2025.0,4,4.0,,1,Fully-furnished,9.3,154.5
+Porur,1085.0,1,1.0,3.0,0,Unfurnished,7.5,58.7
+Porur,2077.0,4,3.0,1.0,0,Fully-furnished,5.2,150.7
+Velachery,1527.0,2,1.0,0.0,1,Unfurnished,2.6,112.6
+T Nagar,1037.0,1,1.0,14.0,1,Semi-furnished,4.7,129.8
+T Nagar,512.0,2,1.0,27.0,1,Semi-furnished,5.6,90.9
+Velachery,1792.0,3,2.0,4.0,0,Unfurnished,1.4,122.5
+Velachery,1749.0,3,2.0,29.0,0,Unfurnished,2.4,109.7
+T Nagar,659.0,2,2.0,19.0,0,Unfurnished,5.6,84.2
+T Nagar,1198.0,2,2.0,4.0,0,Unfurnished,5.1,122.2
+OMR,1972.0,3,3.0,,1,Semi-furnished,9.7,116.2
+Anna Nagar,1033.0,2,2.0,18.0,0,Semi-furnished,9.3,78.6
+OMR,1612.0,3,4.0,21.0,0,Semi-furnished,1.8,81.1
+Adyar,450.0,1,1.0,8.0,0,Unfurnished,7.1,73.1
+Anna Nagar,944.0,1,1.0,1.0,0,Semi-furnished,5.3,98.6
+Tambaram,1779.0,3,2.0,29.0,0,Semi-furnished,1.5,74.1
+Adyar,812.0,1,2.0,3.0,1,Unfurnished,1.6,112.8
+Velachery,681.0,1,1.0,30.0,1,Semi-furnished,10.0,31.5
+Velachery,706.0,1,1.0,2.0,1,Unfurnished,3.6,64.7
+OMR,1220.0,3,2.0,5.0,0,Semi-furnished,4.9,75.4
+Anna Nagar,613.0,1,1.0,18.0,1,Semi-furnished,7.5,66.3
+Porur,1354.0,2,2.0,2.0,0,Fully-furnished,2.9,82.4
+Anna Nagar,1694.0,2,2.0,10.0,0,Fully-furnished,2.7,156.4
+OMR,2187.0,2,1.0,15.0,0,Unfurnished,0.9,120.4
+T Nagar,1208.0,2,1.0,0.0,1,Unfurnished,8.7,135.2
+Adyar,2229.0,4,3.0,14.0,0,Unfurnished,2.9,180.0
+T Nagar,1695.0,3,3.0,14.0,1,Fully-furnished,5.2,164.5
+Adyar,1299.0,2,1.0,19.0,1,Unfurnished,4.8,121.4
+OMR,1674.0,3,3.0,17.0,1,Semi-furnished,7.8,97.9
+Velachery,2180.0,4,3.0,15.0,1,Fully-furnished,4.7,166.9
+OMR,2169.0,3,3.0,16.0,0,Unfurnished,1.2,133.4
+Tambaram,1794.0,2,3.0,16.0,1,Fully-furnished,3.6,77.3
+Adyar,1365.0,2,2.0,20.0,1,Fully-furnished,3.8,146.8
+OMR,1833.0,3,2.0,0.0,0,Fully-furnished,7.4,112.6
+Tambaram,1521.0,2,2.0,22.0,0,Semi-furnished,1.3,78.7
+Anna Nagar,1497.0,2,1.0,17.0,0,Fully-furnished,9.1,122.9
+T Nagar,1543.0,2,2.0,23.0,0,Semi-furnished,3.1,137.6
+Velachery,2330.0,3,3.0,12.0,1,Unfurnished,9.9,137.7
+Porur,804.0,1,1.0,24.0,1,Unfurnished,9.0,15.0
+OMR,1372.0,2,2.0,20.0,1,Fully-furnished,9.1,71.2
+Porur,858.0,2,2.0,24.0,0,Semi-furnished,9.2,17.5
+Anna Nagar,1850.0,3,2.0,19.0,0,Unfurnished,1.9,162.0
+Adyar,1975.0,4,5.0,0.0,1,Semi-furnished,3.6,203.4
+Anna Nagar,2097.0,3,3.0,15.0,0,Fully-furnished,5.2,169.9
+Velachery,1232.0,2,1.0,10.0,0,Unfurnished,0.8,90.3
+Adyar,1439.0,3,3.0,,1,Semi-furnished,0.3,158.9
+Anna Nagar,1802.0,3,2.0,19.0,0,Unfurnished,0.6,142.7
+Tambaram,1505.0,3,3.0,17.0,0,Fully-furnished,8.2,35.8
+Velachery,1561.0,2,1.0,11.0,0,Unfurnished,7.9,87.2
+Adyar,1513.0,3,3.0,4.0,1,Fully-furnished,0.2,165.1
+OMR,1551.0,2,1.0,21.0,1,Unfurnished,9.4,76.1
+Anna Nagar,1355.0,3,3.0,18.0,1,Unfurnished,7.9,101.4
+Velachery,1637.0,3,3.0,26.0,1,Unfurnished,8.7,96.5
+Velachery,673.0,1,1.0,13.0,0,Unfurnished,4.9,50.6
+Adyar,1201.0,1,1.0,30.0,0,Unfurnished,6.5,94.1
+OMR,741.0,1,1.0,3.0,0,Semi-furnished,6.0,33.1
+Porur,1370.0,3,2.0,3.0,1,Unfurnished,4.9,92.2
+Tambaram,1044.0,1,1.0,20.0,1,Unfurnished,3.8,20.7
+T Nagar,1686.0,3,3.0,26.0,1,Semi-furnished,4.3,150.9
+Porur,2052.0,3,3.0,28.0,0,Unfurnished,4.4,113.2
+Velachery,787.0,2,2.0,27.0,1,Semi-furnished,7.2,41.5
+Velachery,1020.0,1,1.0,8.0,1,Unfurnished,8.7,63.4
+OMR,1581.0,2,1.0,13.0,0,Fully-furnished,10.0,76.0
+Anna Nagar,2144.0,3,2.0,14.0,0,Unfurnished,8.6,157.3
+Velachery,1806.0,3,2.0,6.0,0,Semi-furnished,5.7,129.4
+Adyar,1639.0,2,2.0,12.0,1,Unfurnished,3.3,154.7
+Porur,1386.0,2,1.0,30.0,1,Semi-furnished,4.9,78.2
+Velachery,1191.0,2,2.0,2.0,1,Unfurnished,4.6,92.4
+T Nagar,1610.0,3,2.0,3.0,0,Unfurnished,5.3,168.4
+Anna Nagar,1669.0,2,1.0,10.0,1,Unfurnished,7.6,130.3
+Velachery,1496.0,2,1.0,26.0,0,Unfurnished,5.2,92.3
+Velachery,1121.0,1,1.0,19.0,1,Semi-furnished,3.6,77.3
+T Nagar,603.0,1,1.0,8.0,1,,9.4,99.7
+Porur,985.0,2,2.0,12.0,0,Semi-furnished,0.6,74.8
+OMR,1225.0,3,3.0,28.0,1,Semi-furnished,5.6,52.5
+Anna Nagar,827.0,1,1.0,28.0,1,Unfurnished,8.4,55.9
+T Nagar,1578.0,2,2.0,25.0,1,Semi-furnished,6.3,141.9
+Adyar,695.0,1,1.0,2.0,0,Semi-furnished,8.2,86.6
+OMR,1260.0,1,1.0,24.0,1,Unfurnished,9.1,50.6
+Velachery,1591.0,2,2.0,19.0,1,Semi-furnished,7.0,95.1
+Adyar,1826.0,2,2.0,21.0,1,Unfurnished,2.8,148.4
+Adyar,1537.0,3,3.0,0.0,0,Semi-furnished,8.5,129.3
+OMR,2024.0,3,,23.0,0,Semi-furnished,5.7,114.8
+OMR,1114.0,3,3.0,27.0,1,Semi-furnished,8.9,61.8
+OMR,1022.0,1,1.0,10.0,0,Unfurnished,3.1,64.7
+Adyar,1964.0,3,4.0,29.0,0,Fully-furnished,8.0,131.3
+Tambaram,969.0,2,1.0,28.0,1,Semi-furnished,3.7,20.1
+Anna Nagar,1335.0,2,2.0,4.0,0,Semi-furnished,4.7,118.2
+Anna Nagar,538.0,1,1.0,13.0,0,Semi-furnished,6.1,61.5
+Anna Nagar,1980.0,3,3.0,11.0,0,Semi-furnished,6.8,143.0
+Tambaram,1776.0,2,2.0,6.0,0,Semi-furnished,3.7,107.1
+Porur,1034.0,2,2.0,18.0,0,Semi-furnished,9.5,55.9
+Porur,531.0,1,2.0,11.0,0,Fully-furnished,5.4,34.7
+Velachery,1541.0,2,2.0,12.0,0,Semi-furnished,9.1,87.5
+OMR,1550.0,2,1.0,0.0,1,Semi-furnished,1.5,92.5
+Velachery,2002.0,4,3.0,23.0,0,Fully-furnished,4.9,140.3
+Velachery,2349.0,4,4.0,11.0,0,Unfurnished,3.4,164.3
+Adyar,1531.0,3,3.0,4.0,1,Semi-furnished,9.7,146.7
+OMR,1302.0,2,1.0,5.0,0,Unfurnished,8.8,73.8
+T Nagar,1293.0,2,1.0,11.0,1,Unfurnished,3.0,128.7
+Tambaram,1260.0,3,3.0,17.0,1,Unfurnished,1.9,40.5
+Tambaram,721.0,2,2.0,29.0,1,Semi-furnished,4.3,35.0
+Velachery,959.0,2,2.0,22.0,1,Unfurnished,5.2,57.5
+Adyar,1367.0,2,2.0,11.0,1,,5.5,141.9
+Adyar,581.0,1,1.0,4.0,0,Unfurnished,8.3,59.8
+Adyar,748.0,1,1.0,13.0,0,Semi-furnished,2.2,99.1
+OMR,2027.0,3,3.0,28.0,0,Unfurnished,6.7,115.8
+Velachery,1072.0,1,1.0,16.0,0,Semi-furnished,3.2,74.9
+Tambaram,1815.0,2,1.0,11.0,0,Unfurnished,9.2,53.0
+Anna Nagar,1965.0,4,3.0,20.0,1,Unfurnished,5.3,148.3
+Anna Nagar,1416.0,2,3.0,2.0,0,Unfurnished,9.5,100.5
+OMR,1830.0,2,1.0,19.0,0,Semi-furnished,5.8,89.4
+Tambaram,1321.0,1,1.0,4.0,1,Unfurnished,9.9,54.5
+Velachery,971.0,1,,5.0,0,Semi-furnished,6.7,72.7
+Adyar,1357.0,1,1.0,27.0,1,Unfurnished,8.1,96.7
+Adyar,1447.0,3,2.0,28.0,0,Fully-furnished,4.3,128.0
+OMR,1473.0,2,2.0,29.0,1,Unfurnished,5.5,68.6
+OMR,1449.0,3,3.0,7.0,1,Unfurnished,4.0,83.8
+Tambaram,1213.0,3,2.0,7.0,1,Unfurnished,3.6,53.7
+Porur,1948.0,3,3.0,3.0,1,Unfurnished,2.8,139.9
+OMR,1313.0,2,2.0,9.0,0,Semi-furnished,5.4,94.5
+OMR,1204.0,2,1.0,,0,Semi-furnished,2.6,65.8
+Porur,1881.0,3,3.0,0.0,1,Semi-furnished,7.2,128.5
+OMR,911.0,1,1.0,5.0,0,Unfurnished,6.4,33.6
+Adyar,1412.0,2,2.0,14.0,1,Fully-furnished,7.7,135.6
+Adyar,2157.0,3,3.0,24.0,0,Fully-furnished,7.7,147.5
+Anna Nagar,1447.0,2,2.0,11.0,1,Fully-furnished,7.9,126.9
+Velachery,2130.0,3,2.0,27.0,0,Semi-furnished,6.0,127.1
+Tambaram,1287.0,2,2.0,5.0,0,Unfurnished,9.4,45.0
+OMR,1160.0,2,2.0,13.0,1,Semi-furnished,9.4,52.7
+OMR,1336.0,1,2.0,22.0,1,Fully-furnished,6.6,60.0
+Tambaram,1136.0,1,1.0,1.0,1,Fully-furnished,2.5,75.9
+Velachery,1238.0,3,3.0,5.0,0,Fully-furnished,8.2,101.8
+Tambaram,1197.0,2,1.0,18.0,1,Unfurnished,2.2,51.3
+Tambaram,1821.0,3,2.0,5.0,0,Semi-furnished,8.5,92.7
+Adyar,1620.0,2,1.0,6.0,1,Unfurnished,3.3,145.9
+Velachery,1314.0,1,1.0,15.0,1,Fully-furnished,5.4,87.5
+Anna Nagar,1043.0,2,2.0,5.0,0,Unfurnished,1.8,104.2
+Adyar,3032.0,5,5.0,,0,Unfurnished,5.9,226.4
+Tambaram,1319.0,2,1.0,1.0,1,Unfurnished,2.5,66.9
+Velachery,2124.0,4,,2.0,1,Fully-furnished,4.8,175.5
+Tambaram,828.0,2,1.0,17.0,0,Semi-furnished,2.4,20.1
+Porur,1048.0,3,3.0,14.0,1,Fully-furnished,9.7,61.4
+T Nagar,2036.0,4,3.0,23.0,0,,1.5,179.8
+Velachery,868.0,2,2.0,2.0,0,Unfurnished,5.7,82.6
+OMR,883.0,1,1.0,23.0,0,Fully-furnished,4.8,28.7
+Anna Nagar,1392.0,2,2.0,19.0,0,Unfurnished,6.7,133.5
+Anna Nagar,1053.0,2,2.0,26.0,0,,6.5,79.4
+T Nagar,1273.0,2,1.0,9.0,1,Semi-furnished,7.6,127.3
+Velachery,1497.0,3,3.0,1.0,0,Semi-furnished,8.7,108.6
+Tambaram,1857.0,3,3.0,3.0,0,Unfurnished,7.7,84.3
+T Nagar,1512.0,2,2.0,11.0,1,Semi-furnished,3.7,151.3
+Tambaram,1568.0,2,3.0,1.0,0,Unfurnished,6.1,66.2
+Porur,2085.0,3,3.0,28.0,0,Unfurnished,7.6,124.4
+Anna Nagar,2131.0,3,3.0,30.0,1,Unfurnished,7.1,135.8
+Tambaram,1243.0,2,1.0,13.0,1,Semi-furnished,5.6,58.1
+Tambaram,489.0,1,1.0,12.0,0,Unfurnished,4.8,15.0
+Tambaram,914.0,2,1.0,20.0,0,Semi-furnished,8.7,15.0
+Velachery,1958.0,3,2.0,1.0,1,Semi-furnished,4.6,152.2
+Velachery,1181.0,3,2.0,30.0,1,Unfurnished,3.4,85.0
+OMR,1066.0,1,1.0,27.0,1,Fully-furnished,9.6,45.1
+Tambaram,1195.0,3,3.0,7.0,1,Semi-furnished,6.1,45.9
+Anna Nagar,2221.0,5,4.0,15.0,0,Unfurnished,8.7,176.7
+Anna Nagar,1450.0,2,1.0,10.0,0,Fully-furnished,6.2,129.2
+Velachery,1233.0,3,4.0,21.0,0,Unfurnished,4.4,87.4
+T Nagar,1070.0,2,2.0,17.0,0,Semi-furnished,8.1,103.2
+OMR,871.0,1,1.0,16.0,0,Semi-furnished,5.5,36.1
+Velachery,2839.0,4,4.0,5.0,1,Semi-furnished,7.1,168.6
+Velachery,1402.0,3,3.0,7.0,1,Fully-furnished,0.5,135.3
+Porur,1498.0,3,2.0,15.0,0,Fully-furnished,8.9,66.7
+OMR,1263.0,3,3.0,17.0,1,Semi-furnished,6.0,88.7
+OMR,1958.0,3,3.0,9.0,0,Unfurnished,1.9,127.4
+Anna Nagar,917.0,2,2.0,17.0,0,Fully-furnished,7.4,99.6
+Anna Nagar,458.0,1,1.0,22.0,0,Unfurnished,4.1,40.4
+Anna Nagar,1133.0,1,,3.0,1,Fully-furnished,8.7,97.7
+Velachery,1591.0,2,1.0,25.0,1,Semi-furnished,6.5,90.2
+OMR,2558.0,4,4.0,0.0,1,Unfurnished,8.5,138.1
+T Nagar,1385.0,2,1.0,26.0,1,,4.4,117.4
+Porur,990.0,2,1.0,9.0,1,Semi-furnished,5.6,70.1
+OMR,1309.0,2,2.0,13.0,0,Unfurnished,6.0,89.5
+Porur,1030.0,1,1.0,,1,Semi-furnished,5.4,60.5
+Velachery,1028.0,2,1.0,0.0,1,,2.5,101.4
+Velachery,1468.0,2,2.0,,0,Semi-furnished,6.9,80.6
+Velachery,1571.0,3,3.0,25.0,1,Semi-furnished,9.0,95.0
+Porur,1092.0,2,2.0,15.0,0,Unfurnished,4.8,69.6
+T Nagar,1975.0,4,5.0,3.0,0,Unfurnished,5.8,188.0
+OMR,1385.0,1,1.0,20.0,1,Fully-furnished,4.7,73.4
+Porur,1481.0,2,2.0,27.0,0,Fully-furnished,6.9,71.0
+Anna Nagar,1164.0,2,1.0,9.0,0,Unfurnished,3.4,106.5
+Tambaram,1609.0,1,1.0,0.0,0,Semi-furnished,2.6,84.6
+Velachery,1630.0,4,3.0,25.0,0,Unfurnished,6.1,106.4
+OMR,1757.0,2,2.0,11.0,1,Unfurnished,5.8,95.8
+Anna Nagar,1014.0,2,,26.0,1,Semi-furnished,4.6,83.8
+Porur,1742.0,3,3.0,4.0,1,Fully-furnished,4.6,120.9
+Adyar,1139.0,2,3.0,14.0,1,Semi-furnished,2.2,119.4
+Anna Nagar,1474.0,2,3.0,25.0,0,Semi-furnished,2.0,124.9
+Anna Nagar,1800.0,1,1.0,19.0,1,Semi-furnished,0.7,155.1
+Adyar,2187.0,4,3.0,16.0,1,Unfurnished,0.3,205.2
+OMR,1200.0,2,2.0,19.0,0,Unfurnished,8.8,38.3
+Velachery,868.0,2,1.0,,1,Semi-furnished,1.6,79.8
+Anna Nagar,1497.0,2,1.0,20.0,1,Semi-furnished,5.2,117.5
+Porur,2041.0,4,3.0,19.0,0,Unfurnished,5.9,120.9
+Anna Nagar,1261.0,2,2.0,19.0,0,Unfurnished,2.9,120.0
+Velachery,2649.0,4,3.0,23.0,0,Fully-furnished,7.8,157.2
+Porur,479.0,2,2.0,,0,Semi-furnished,6.5,21.4
+Porur,2184.0,3,3.0,20.0,1,Fully-furnished,3.5,150.9
+Velachery,2014.0,2,1.0,12.0,1,Unfurnished,3.0,143.1
+OMR,1987.0,3,2.0,10.0,1,Semi-furnished,7.1,117.7
+Tambaram,1010.0,2,1.0,3.0,1,Fully-furnished,9.7,36.5
+Tambaram,2112.0,4,3.0,9.0,0,Unfurnished,9.5,85.2
+Porur,2017.0,3,2.0,24.0,1,Semi-furnished,9.1,102.4
+Tambaram,2057.0,3,3.0,9.0,1,Semi-furnished,3.5,99.2
+Tambaram,1315.0,2,1.0,4.0,0,Unfurnished,3.5,57.7
+Porur,1307.0,2,3.0,6.0,0,Semi-furnished,6.9,82.2
+Adyar,2081.0,4,3.0,19.0,0,Fully-furnished,1.6,186.3
+Porur,1604.0,2,1.0,27.0,0,Semi-furnished,3.1,94.1
+Velachery,1247.0,2,2.0,6.0,0,Fully-furnished,1.1,95.7
+OMR,1009.0,1,1.0,22.0,0,Unfurnished,2.1,46.2
+Anna Nagar,1562.0,3,3.0,,0,Semi-furnished,7.7,129.7
+Tambaram,747.0,1,1.0,16.0,1,Semi-furnished,0.3,43.2
+Anna Nagar,1719.0,3,4.0,29.0,1,Unfurnished,4.4,127.4
+Tambaram,1508.0,2,1.0,4.0,1,Semi-furnished,4.8,83.2
+Anna Nagar,647.0,1,1.0,5.0,0,Unfurnished,0.9,94.3
+Velachery,1657.0,3,2.0,23.0,1,Unfurnished,5.9,100.3
+OMR,2034.0,4,4.0,0.0,0,Unfurnished,3.5,154.8
+Anna Nagar,1554.0,3,2.0,9.0,0,Semi-furnished,8.8,115.2
+Velachery,760.0,1,1.0,22.0,1,Semi-furnished,6.2,51.2
+OMR,1123.0,1,1.0,,1,Semi-furnished,4.2,70.0
+OMR,1850.0,2,2.0,4.0,0,Unfurnished,1.5,118.5
+Tambaram,774.0,2,1.0,21.0,1,Semi-furnished,7.9,16.5
+Porur,1240.0,2,1.0,4.0,1,Semi-furnished,2.7,111.5
+Tambaram,2004.0,4,4.0,17.0,1,Semi-furnished,0.9,101.4
+Anna Nagar,1284.0,3,3.0,4.0,0,Fully-furnished,1.0,157.0
+Porur,1135.0,2,2.0,11.0,0,Fully-furnished,1.5,71.5
+OMR,1833.0,4,4.0,25.0,1,Fully-furnished,9.8,83.8
+T Nagar,2238.0,3,3.0,7.0,0,Semi-furnished,6.0,198.2
+OMR,1627.0,3,3.0,24.0,1,Semi-furnished,6.6,88.2
+OMR,758.0,1,1.0,29.0,1,Fully-furnished,4.5,40.9
+Porur,615.0,1,1.0,27.0,1,Fully-furnished,6.4,21.7
+Tambaram,1300.0,2,2.0,14.0,1,Semi-furnished,2.5,68.3
+OMR,517.0,1,1.0,3.0,0,Unfurnished,6.1,15.0
+Velachery,1383.0,2,1.0,25.0,0,Fully-furnished,2.9,80.8
+OMR,1884.0,2,2.0,20.0,0,Unfurnished,5.3,83.5
+Velachery,450.0,1,1.0,18.0,0,Unfurnished,5.4,15.0
+OMR,1336.0,1,2.0,10.0,1,Unfurnished,5.3,73.6
+Tambaram,1589.0,2,2.0,25.0,1,Unfurnished,3.3,86.1
+OMR,1153.0,1,1.0,5.0,1,Fully-furnished,3.7,72.2
+OMR,1623.0,4,3.0,17.0,0,Semi-furnished,0.9,116.5
+OMR,1677.0,3,2.0,23.0,1,Unfurnished,2.8,92.8
+Adyar,1955.0,3,2.0,16.0,0,Unfurnished,5.3,168.1
+T Nagar,2787.0,3,2.0,22.0,0,Fully-furnished,0.3,214.0
+T Nagar,1587.0,2,2.0,17.0,0,Semi-furnished,2.6,164.1
+Velachery,972.0,1,1.0,21.0,1,Semi-furnished,1.3,72.3
+Tambaram,908.0,2,2.0,14.0,1,Unfurnished,8.8,15.0
+Velachery,802.0,2,2.0,14.0,1,Unfurnished,7.5,44.6
+Tambaram,1783.0,3,2.0,14.0,1,Semi-furnished,0.3,108.2
+Anna Nagar,1597.0,3,3.0,20.0,1,Unfurnished,3.3,139.2
+Adyar,1660.0,3,2.0,23.0,1,Fully-furnished,2.9,138.3
+Velachery,1525.0,2,2.0,5.0,1,Semi-furnished,1.5,107.6
+OMR,2229.0,4,4.0,28.0,0,Semi-furnished,1.0,126.7
+Tambaram,1976.0,3,2.0,29.0,1,Semi-furnished,7.8,65.9
+Velachery,1935.0,3,3.0,24.0,1,Unfurnished,4.3,123.7
+Velachery,1082.0,1,1.0,24.0,0,Fully-furnished,5.7,83.3
+OMR,1262.0,3,2.0,10.0,1,Unfurnished,5.8,81.8
+Velachery,767.0,1,1.0,11.0,0,Unfurnished,9.6,31.6
+Anna Nagar,1096.0,1,1.0,10.0,0,Unfurnished,4.8,100.3
+OMR,1469.0,4,4.0,8.0,1,Unfurnished,5.0,96.8
+T Nagar,807.0,1,1.0,26.0,0,Fully-furnished,3.7,86.4
+OMR,1102.0,2,3.0,9.0,0,Unfurnished,6.7,65.5
+Tambaram,2442.0,3,3.0,18.0,0,Fully-furnished,5.3,97.8
+Adyar,1331.0,1,1.0,27.0,0,Fully-furnished,5.4,101.0
+OMR,667.0,2,2.0,5.0,1,Fully-furnished,9.5,70.8
+T Nagar,795.0,1,1.0,13.0,0,Fully-furnished,5.1,92.0
+Adyar,1380.0,3,3.0,27.0,0,Semi-furnished,0.5,134.5
+Anna Nagar,1849.0,2,2.0,28.0,0,Semi-furnished,0.3,148.2
+Tambaram,1380.0,3,,21.0,0,Fully-furnished,5.0,48.7
+T Nagar,1861.0,3,4.0,19.0,0,Semi-furnished,7.5,156.0
+Velachery,1582.0,2,1.0,3.0,1,Unfurnished,5.6,128.2
+Velachery,862.0,1,1.0,7.0,1,Semi-furnished,9.5,57.2
+Adyar,1945.0,4,4.0,9.0,0,Semi-furnished,7.9,161.9
+Tambaram,1196.0,2,2.0,8.0,1,Unfurnished,5.1,42.0
+Anna Nagar,2374.0,4,4.0,21.0,1,Unfurnished,4.5,195.1
+Tambaram,1128.0,2,1.0,25.0,0,Semi-furnished,8.7,32.0
+Porur,1352.0,2,3.0,25.0,1,Unfurnished,1.7,83.2
+OMR,1150.0,3,3.0,17.0,1,Fully-furnished,5.9,83.9
+OMR,1290.0,3,3.0,0.0,1,Fully-furnished,5.8,96.3
+OMR,1655.0,3,3.0,8.0,0,Semi-furnished,10.0,88.2
+OMR,1330.0,2,2.0,16.0,0,Unfurnished,7.2,54.4
+Tambaram,2023.0,3,2.0,12.0,1,Semi-furnished,4.3,112.4
+Adyar,1640.0,2,2.0,11.0,0,Fully-furnished,1.3,151.4
+T Nagar,2224.0,4,3.0,17.0,1,Fully-furnished,7.3,191.0
+Velachery,1462.0,2,2.0,13.0,0,Unfurnished,4.6,102.7
+Adyar,2078.0,4,3.0,18.0,1,Unfurnished,6.3,182.7
+Porur,2034.0,4,3.0,25.0,0,Unfurnished,4.4,99.2
+Tambaram,1355.0,3,3.0,30.0,0,Semi-furnished,8.8,39.8
+Velachery,2708.0,3,2.0,23.0,1,Semi-furnished,8.0,164.2
+Adyar,2192.0,4,4.0,2.0,1,Fully-furnished,3.4,212.7
+Adyar,1704.0,2,1.0,13.0,0,Unfurnished,5.3,117.9
+Velachery,1330.0,2,2.0,29.0,1,Unfurnished,0.6,93.6
+OMR,1390.0,2,2.0,25.0,1,Fully-furnished,7.2,62.8
+OMR,1345.0,3,2.0,27.0,1,Unfurnished,9.5,66.7
+OMR,1575.0,3,3.0,17.0,0,Fully-furnished,6.3,106.4
+Velachery,861.0,2,3.0,19.0,0,Semi-furnished,9.9,47.8
+Tambaram,1461.0,3,2.0,8.0,0,Unfurnished,9.1,64.3
+Porur,1129.0,2,3.0,8.0,1,Unfurnished,2.3,78.6
+OMR,2272.0,4,3.0,21.0,0,Fully-furnished,0.5,151.6
+T Nagar,1820.0,3,2.0,20.0,1,Unfurnished,8.2,160.6
+Velachery,2275.0,4,5.0,1.0,0,Semi-furnished,4.8,168.0
+T Nagar,2635.0,4,4.0,23.0,0,Unfurnished,0.7,220.1
+Adyar,1676.0,2,1.0,26.0,0,Semi-furnished,7.8,110.7
+Anna Nagar,2451.0,4,4.0,4.0,0,Unfurnished,2.6,196.2
+Porur,1627.0,1,2.0,14.0,0,Fully-furnished,5.6,67.3
+T Nagar,1755.0,3,3.0,29.0,1,Fully-furnished,6.3,159.9
+OMR,961.0,2,1.0,7.0,1,Unfurnished,4.5,60.1
+Velachery,1480.0,2,2.0,16.0,0,Fully-furnished,3.2,79.0
+Adyar,2159.0,3,3.0,20.0,1,Unfurnished,1.3,173.2
+Tambaram,1688.0,3,2.0,8.0,1,Unfurnished,2.9,84.5
+OMR,1249.0,2,1.0,0.0,0,Fully-furnished,3.4,100.6
+Anna Nagar,1442.0,2,2.0,25.0,1,Unfurnished,9.5,99.1
+Adyar,1068.0,3,3.0,23.0,1,Semi-furnished,8.2,108.5
+Velachery,1101.0,2,2.0,10.0,1,Unfurnished,2.2,91.5
+OMR,716.0,2,2.0,28.0,0,Unfurnished,7.6,15.0
+Velachery,1998.0,3,2.0,25.0,0,Fully-furnished,8.2,115.9
+Anna Nagar,1990.0,3,2.0,13.0,0,Unfurnished,9.3,154.9
+Adyar,1384.0,3,3.0,11.0,0,Semi-furnished,3.0,148.5
+Anna Nagar,764.0,1,1.0,10.0,0,Semi-furnished,4.7,66.7
+OMR,1319.0,3,2.0,0.0,1,Fully-furnished,4.9,86.9
+Adyar,2451.0,4,4.0,30.0,0,Semi-furnished,4.3,191.6
+Tambaram,771.0,1,1.0,17.0,1,Semi-furnished,4.0,42.3
+OMR,1185.0,2,2.0,7.0,1,Unfurnished,1.7,70.0
+Velachery,1202.0,2,2.0,14.0,0,Unfurnished,4.9,79.9
+Adyar,1842.0,1,2.0,19.0,0,,5.6,158.1
+Velachery,800.0,1,1.0,2.0,1,Semi-furnished,3.1,78.0
+Tambaram,1572.0,3,2.0,17.0,1,Unfurnished,3.3,82.5
+Adyar,1026.0,1,1.0,24.0,1,Unfurnished,3.1,89.0
+Anna Nagar,1260.0,2,2.0,20.0,1,Unfurnished,2.8,102.5
+T Nagar,828.0,1,1.0,11.0,1,Semi-furnished,7.0,81.5
+OMR,1705.0,2,1.0,7.0,1,Unfurnished,6.1,106.8
+Tambaram,1192.0,2,2.0,18.0,1,Semi-furnished,2.0,62.2
+Porur,1142.0,1,1.0,3.0,0,Fully-furnished,5.1,95.9
+Anna Nagar,1992.0,4,4.0,21.0,1,Fully-furnished,5.3,150.6
+Tambaram,1615.0,2,1.0,30.0,0,,4.3,65.1
+Porur,2629.0,4,3.0,12.0,1,Semi-furnished,3.2,173.1
+Tambaram,1653.0,3,4.0,11.0,0,Unfurnished,7.2,81.1
+Velachery,1484.0,1,1.0,,0,Unfurnished,0.3,97.5
+Adyar,1504.0,2,1.0,3.0,0,Fully-furnished,5.4,148.2
+T Nagar,2827.0,5,5.0,24.0,0,Semi-furnished,5.0,232.4
+Anna Nagar,2070.0,4,4.0,0.0,0,Semi-furnished,4.8,196.9
+Velachery,1300.0,2,2.0,23.0,1,Semi-furnished,4.5,92.0
+OMR,1604.0,2,1.0,9.0,1,Unfurnished,1.2,107.4
+Velachery,1183.0,2,1.0,9.0,0,Unfurnished,10.0,63.9
+Anna Nagar,1777.0,2,1.0,30.0,0,Semi-furnished,6.7,133.2
+Tambaram,1190.0,2,2.0,14.0,1,Unfurnished,8.8,58.3
+Porur,1163.0,1,2.0,8.0,1,Unfurnished,8.0,74.9
+Porur,1666.0,2,1.0,18.0,0,Fully-furnished,6.9,74.9
+OMR,2125.0,4,3.0,22.0,0,Fully-furnished,1.7,123.0
+OMR,1873.0,3,2.0,12.0,0,Fully-furnished,6.5,100.9
+Anna Nagar,1819.0,2,2.0,14.0,0,Fully-furnished,6.2,161.7
+Tambaram,1464.0,2,1.0,,0,Fully-furnished,4.0,46.4
+Adyar,450.0,1,1.0,14.0,1,Unfurnished,3.2,85.9
+Adyar,1358.0,2,2.0,18.0,1,Semi-furnished,6.8,128.2
+Porur,13360.0,3,2.0,22.0,0,Unfurnished,0.4,85.6
+Porur,1710.0,3,3.0,3.0,1,Fully-furnished,1.0,131.3
+Anna Nagar,2324.0,3,3.0,0.0,1,Fully-furnished,1.3,210.8
+OMR,1823.0,3,3.0,1.0,1,Fully-furnished,7.6,137.5
+T Nagar,563.0,1,1.0,1.0,1,Unfurnished,3.4,107.6
+Velachery,1451.0,3,3.0,16.0,0,Semi-furnished,6.9,82.3
+Tambaram,1320.0,3,3.0,16.0,1,Unfurnished,0.6,70.5
+Tambaram,1801.0,3,2.0,23.0,1,Unfurnished,5.6,84.3
+Porur,1407.0,2,1.0,28.0,0,Semi-furnished,2.4,85.0
+OMR,474.0,1,1.0,9.0,0,Unfurnished,1.9,15.1
+OMR,981.0,1,1.0,9.0,0,Unfurnished,4.1,58.6
+Anna Nagar,1275.0,2,2.0,16.0,1,Semi-furnished,1.6,134.8
+OMR,450.0,1,1.0,1.0,0,Fully-furnished,1.6,45.6
+Porur,1372.0,3,2.0,26.0,0,Unfurnished,4.1,66.7
+Porur,1290.0,2,2.0,6.0,0,Unfurnished,1.6,89.6
+Tambaram,1973.0,2,1.0,7.0,0,Semi-furnished,3.4,92.0
+Porur,1373.0,2,2.0,8.0,1,Fully-furnished,8.3,88.8
+Anna Nagar,1117.0,1,1.0,21.0,0,Semi-furnished,5.6,82.8
+Velachery,1368.0,2,2.0,7.0,1,Fully-furnished,2.4,160.7
+Porur,1439.0,1,1.0,24.0,1,Fully-furnished,2.8,72.6
+Tambaram,1920.0,3,3.0,17.0,0,Fully-furnished,0.5,96.0
+OMR,947.0,1,1.0,9.0,1,Semi-furnished,3.4,57.9
+Velachery,450.0,2,1.0,29.0,0,Unfurnished,8.9,15.0
+Velachery,2820.0,4,4.0,13.0,1,Fully-furnished,6.8,174.0
+T Nagar,1811.0,3,2.0,17.0,1,Unfurnished,1.5,154.7
+Porur,1448.0,1,1.0,23.0,0,Unfurnished,4.7,69.7
+OMR,2651.0,4,3.0,25.0,1,Unfurnished,9.2,127.0
+Adyar,850.0,1,1.0,29.0,0,Unfurnished,9.8,68.7
+Porur,1027.0,2,3.0,25.0,0,Fully-furnished,2.3,62.4
+Adyar,1204.0,1,1.0,13.0,0,Semi-furnished,3.3,127.0
+OMR,1673.0,3,2.0,27.0,0,Unfurnished,5.6,78.7
+OMR,1193.0,2,1.0,15.0,0,Fully-furnished,6.6,64.0
+Tambaram,1821.0,3,2.0,6.0,1,Unfurnished,7.4,95.5
+Anna Nagar,1247.0,3,2.0,4.0,1,Unfurnished,0.5,146.1
+Adyar,2082.0,4,4.0,26.0,0,Unfurnished,3.7,163.3
+Porur,1660.0,3,2.0,28.0,1,Semi-furnished,8.5,89.4
+T Nagar,585.0,1,1.0,3.0,0,Unfurnished,9.4,80.3
+OMR,1408.0,1,1.0,11.0,1,Unfurnished,1.1,96.8
+Adyar,846.0,2,2.0,18.0,1,Fully-furnished,3.2,101.0
+Adyar,1353.0,2,1.0,13.0,1,Unfurnished,0.3,126.5
+Adyar,1422.0,2,1.0,18.0,0,Unfurnished,8.2,126.0
+OMR,2557.0,4,3.0,23.0,1,Semi-furnished,7.4,116.3
+T Nagar,1303.0,3,3.0,18.0,0,Semi-furnished,7.1,145.9
+Velachery,605.0,1,1.0,16.0,1,Semi-furnished,1.7,50.7
+Adyar,1475.0,2,1.0,3.0,0,Unfurnished,9.8,121.3
+OMR,830.0,1,1.0,30.0,1,Fully-furnished,0.9,53.2
+T Nagar,2347.0,2,2.0,5.0,1,Semi-furnished,1.7,198.4
+Adyar,1779.0,2,2.0,25.0,1,Semi-furnished,4.4,152.3
+OMR,22170.0,3,3.0,6.0,0,Semi-furnished,0.3,157.7
+Velachery,1216.0,1,1.0,23.0,1,Semi-furnished,7.2,50.1
+Adyar,888.0,2,1.0,14.0,0,Fully-furnished,9.8,70.0
+Tambaram,1566.0,4,3.0,3.0,0,Fully-furnished,1.0,98.1
+Velachery,719.0,1,1.0,2.0,1,Semi-furnished,8.0,57.7
+Velachery,927.0,2,3.0,15.0,1,Semi-furnished,0.8,80.5
+OMR,1031.0,2,2.0,11.0,0,Unfurnished,2.4,58.6
+Velachery,1343.0,2,2.0,27.0,1,Fully-furnished,4.3,89.6
+OMR,643.0,1,1.0,29.0,1,Semi-furnished,7.6,19.8
+Velachery,450.0,1,1.0,7.0,0,Unfurnished,4.7,43.5
+Anna Nagar,2142.0,4,4.0,25.0,0,Semi-furnished,9.8,154.5
+Velachery,1140.0,2,2.0,21.0,1,Unfurnished,0.5,93.0
+OMR,1323.0,2,2.0,1.0,1,Fully-furnished,1.2,99.1
+Anna Nagar,1718.0,3,3.0,15.0,0,Unfurnished,5.3,150.9
+Porur,1639.0,2,2.0,18.0,1,Unfurnished,5.9,86.7
+Porur,1084.0,2,2.0,26.0,0,Semi-furnished,4.8,44.8
+OMR,1190.0,2,2.0,10.0,0,Unfurnished,3.2,74.7
+Velachery,2237.0,4,4.0,0.0,1,Fully-furnished,5.9,172.0
+Anna Nagar,2057.0,2,2.0,2.0,0,Semi-furnished,6.4,156.3
+OMR,1799.0,3,3.0,30.0,1,Unfurnished,7.2,89.6
+OMR,2266.0,3,3.0,7.0,0,Unfurnished,9.4,108.4
+Velachery,461.0,1,,13.0,1,Semi-furnished,8.8,22.8
+Adyar,1488.0,3,4.0,16.0,0,Unfurnished,4.9,140.1
+OMR,1280.0,1,1.0,5.0,1,Semi-furnished,10.0,73.4
+Velachery,450.0,1,1.0,11.0,1,Unfurnished,2.5,53.9
+OMR,1596.0,3,2.0,9.0,0,Unfurnished,2.0,100.0
+Adyar,1753.0,3,3.0,11.0,0,Semi-furnished,6.8,151.9
+OMR,1557.0,1,1.0,9.0,0,Unfurnished,6.7,93.0
+Velachery,504.0,1,1.0,28.0,1,Unfurnished,4.8,15.0
+Tambaram,1315.0,2,2.0,0.0,1,Semi-furnished,9.9,45.4
+Anna Nagar,1534.0,2,2.0,0.0,0,Fully-furnished,3.6,141.5
+T Nagar,1304.0,2,2.0,5.0,0,Semi-furnished,4.1,131.0
+Anna Nagar,1570.0,2,2.0,4.0,1,Fully-furnished,4.4,150.9
+OMR,1681.0,3,4.0,24.0,1,Semi-furnished,6.9,96.7
+OMR,2151.0,3,3.0,11.0,0,Semi-furnished,5.0,118.6
+OMR,1548.0,4,4.0,24.0,1,Semi-furnished,4.4,112.2
+Adyar,2772.0,5,4.0,28.0,1,Unfurnished,7.4,203.4
+Porur,1540.0,3,2.0,15.0,1,Unfurnished,7.7,89.0
+T Nagar,1576.0,2,2.0,10.0,1,Semi-furnished,2.0,177.6
+Anna Nagar,1828.0,3,4.0,22.0,1,Semi-furnished,3.4,145.5
+T Nagar,1394.0,2,3.0,17.0,1,Unfurnished,9.3,120.1
+Porur,1266.0,2,1.0,12.0,0,Semi-furnished,7.9,95.4
+Tambaram,2064.0,3,2.0,15.0,0,Unfurnished,4.9,75.4
+Porur,450.0,1,1.0,6.0,1,Fully-furnished,7.0,37.3
+Porur,530.0,1,1.0,2.0,0,Semi-furnished,1.6,47.0
+Tambaram,2492.0,4,3.0,10.0,1,Semi-furnished,3.5,131.1
+Anna Nagar,1809.0,3,3.0,20.0,0,Unfurnished,3.0,133.9
+Porur,1710.0,3,2.0,12.0,0,Semi-furnished,3.5,103.2
+OMR,1589.0,1,1.0,18.0,0,Unfurnished,4.7,91.5
+Adyar,1579.0,3,2.0,27.0,0,Semi-furnished,1.4,126.6
+OMR,952.0,2,2.0,10.0,0,Semi-furnished,1.1,65.1
+T Nagar,1290.0,2,3.0,5.0,1,Semi-furnished,7.6,137.6
+Velachery,913.0,2,2.0,5.0,1,Unfurnished,0.5,104.3
+Adyar,2024.0,3,2.0,20.0,0,Semi-furnished,6.7,162.6
+Velachery,1761.0,2,2.0,13.0,0,Semi-furnished,0.3,126.3
+Adyar,1559.0,1,1.0,19.0,0,Semi-furnished,2.3,125.9
+T Nagar,1636.0,2,1.0,27.0,0,Semi-furnished,3.6,150.6
+Velachery,1370.0,3,2.0,8.0,0,Semi-furnished,5.1,110.6
+Velachery,850.0,1,1.0,27.0,1,Fully-furnished,2.3,70.5
+OMR,2307.0,3,2.0,29.0,0,Semi-furnished,5.6,113.4
+T Nagar,1770.0,3,2.0,25.0,1,Fully-furnished,1.2,162.3
+Porur,1350.0,1,1.0,29.0,1,Unfurnished,7.0,48.1
+T Nagar,1741.0,2,2.0,27.0,0,Unfurnished,5.4,139.9
+Velachery,2088.0,3,3.0,26.0,1,Semi-furnished,5.7,117.3
+T Nagar,2041.0,3,2.0,23.0,1,Unfurnished,2.0,187.9
+Tambaram,1777.0,2,2.0,27.0,0,Fully-furnished,3.6,95.0
+Velachery,1861.0,3,2.0,11.0,0,Fully-furnished,3.6,128.3
+Velachery,1323.0,2,2.0,7.0,0,Unfurnished,2.3,85.1
+T Nagar,2130.0,2,1.0,29.0,0,Semi-furnished,5.6,164.0
+OMR,1925.0,3,3.0,28.0,0,Unfurnished,1.3,102.1
+Anna Nagar,1925.0,2,1.0,16.0,1,Unfurnished,4.3,144.7
+Velachery,778.0,1,1.0,13.0,0,Unfurnished,3.0,56.0
+OMR,1769.0,2,1.0,5.0,1,Semi-furnished,1.9,127.9
+OMR,1782.0,3,4.0,5.0,0,Fully-furnished,10.0,113.0
+Velachery,1849.0,3,3.0,1.0,0,Unfurnished,9.7,108.4
+T Nagar,450.0,1,1.0,4.0,1,Unfurnished,7.6,74.7
+Tambaram,484.0,1,1.0,26.0,0,Fully-furnished,5.2,15.0
+Anna Nagar,1580.0,3,3.0,10.0,0,Semi-furnished,8.7,118.4
+T Nagar,953.0,1,1.0,11.0,1,Unfurnished,6.7,101.5
+Porur,1633.0,2,1.0,8.0,0,Unfurnished,5.0,85.7
+Tambaram,1388.0,3,3.0,2.0,1,Unfurnished,5.6,65.6
+T Nagar,1873.0,2,2.0,10.0,1,Fully-furnished,0.4,188.7
+T Nagar,1146.0,2,1.0,6.0,0,Unfurnished,2.3,145.5
+OMR,888.0,1,1.0,27.0,1,Fully-furnished,7.5,20.3
+Porur,1698.0,3,2.0,29.0,1,Semi-furnished,8.5,101.9
+Anna Nagar,1288.0,1,1.0,7.0,1,Fully-furnished,9.1,111.4
+Anna Nagar,828.0,2,3.0,30.0,0,Semi-furnished,8.2,80.2
+OMR,450.0,1,1.0,9.0,0,Unfurnished,3.4,18.3
+T Nagar,3036.0,3,3.0,,0,Unfurnished,5.8,231.5
+Anna Nagar,1242.0,2,2.0,18.0,1,Unfurnished,3.1,114.0
+Velachery,1302.0,2,1.0,2.0,1,Unfurnished,0.8,104.8
+OMR,450.0,1,1.0,29.0,1,Fully-furnished,1.7,20.0
+Anna Nagar,903.0,2,1.0,23.0,1,Semi-furnished,4.6,82.5
+T Nagar,1342.0,2,1.0,23.0,0,Unfurnished,5.3,123.9
+OMR,1591.0,2,2.0,3.0,1,Semi-furnished,2.2,86.4
+OMR,1822.0,2,2.0,15.0,1,Unfurnished,6.6,94.8
+Adyar,1040.0,1,1.0,,0,Semi-furnished,9.7,87.9
+OMR,1670.0,3,2.0,7.0,0,Unfurnished,8.6,87.7
+Porur,2013.0,3,2.0,3.0,0,Semi-furnished,4.6,126.5
+Velachery,1160.0,2,2.0,25.0,1,Fully-furnished,8.0,76.2
+Porur,1386.0,2,1.0,23.0,0,Fully-furnished,7.7,64.6
+Velachery,497.0,1,1.0,14.0,1,Unfurnished,0.9,46.7
+OMR,1002.0,1,1.0,1.0,0,Fully-furnished,6.7,65.0
+Tambaram,712.0,1,2.0,1.0,0,Fully-furnished,4.4,41.7
+Anna Nagar,1765.0,4,4.0,9.0,0,Semi-furnished,9.6,150.8
+T Nagar,1328.0,1,1.0,2.0,1,Unfurnished,0.9,145.2
+Velachery,2238.0,4,4.0,26.0,0,Semi-furnished,7.1,120.5
+Porur,1518.0,2,1.0,6.0,0,Semi-furnished,5.7,102.7
+Anna Nagar,1832.0,3,2.0,14.0,1,Fully-furnished,1.8,153.4
+Adyar,1686.0,3,2.0,15.0,1,Unfurnished,5.0,134.6
+Adyar,1526.0,2,1.0,23.0,1,Unfurnished,0.8,126.1
+OMR,871.0,1,1.0,11.0,1,Unfurnished,0.6,45.6
+OMR,2272.0,4,4.0,16.0,0,Unfurnished,9.8,117.1
+Adyar,1376.0,2,2.0,5.0,1,Unfurnished,2.4,130.6
+Anna Nagar,476.0,1,1.0,22.0,1,Unfurnished,7.1,52.3
+Anna Nagar,1125.0,3,3.0,16.0,0,Unfurnished,6.5,110.4
+Adyar,855.0,2,1.0,11.0,1,Semi-furnished,9.3,94.6
+OMR,2028.0,3,3.0,,1,Unfurnished,6.4,107.7
+Anna Nagar,1962.0,3,2.0,12.0,1,Semi-furnished,4.1,152.2
+Porur,2211.0,5,4.0,10.0,1,Semi-furnished,4.8,145.9
+Velachery,2548.0,4,4.0,,1,Unfurnished,6.2,169.4
+T Nagar,1088.0,2,1.0,9.0,1,Unfurnished,3.9,113.8
+T Nagar,450.0,1,1.0,17.0,0,Unfurnished,8.5,68.7
+OMR,937.0,1,1.0,10.0,0,Fully-furnished,5.9,44.0
+Porur,1633.0,2,3.0,21.0,0,Unfurnished,7.6,79.2
+Velachery,450.0,1,1.0,20.0,1,Semi-furnished,8.6,21.0
+Adyar,1112.0,2,2.0,2.0,0,Semi-furnished,8.2,130.3
+Anna Nagar,1858.0,2,2.0,4.0,0,Fully-furnished,5.3,159.2
+Velachery,982.0,1,1.0,26.0,1,Fully-furnished,3.4,90.4
+Adyar,1360.0,2,1.0,10.0,0,Unfurnished,0.9,128.3
+Porur,953.0,1,1.0,19.0,0,Unfurnished,7.4,44.4
+OMR,2325.0,3,2.0,17.0,1,Unfurnished,0.8,120.4
+Adyar,2431.0,2,1.0,25.0,0,Semi-furnished,3.0,177.6
+Tambaram,897.0,2,3.0,17.0,0,Semi-furnished,5.4,34.6
+Velachery,985.0,2,1.0,7.0,0,Unfurnished,8.9,46.7
+Tambaram,1492.0,2,2.0,24.0,0,Semi-furnished,7.9,35.1
+Tambaram,1787.0,3,4.0,5.0,0,Semi-furnished,4.4,92.6
+T Nagar,1653.0,2,1.0,14.0,0,Semi-furnished,3.1,145.6
+OMR,1774.0,3,2.0,23.0,1,Semi-furnished,4.2,118.0
+Anna Nagar,1952.0,1,1.0,12.0,1,Semi-furnished,9.0,138.2
+Porur,2072.0,3,2.0,16.0,1,Semi-furnished,9.7,101.6
+Tambaram,2426.0,3,4.0,7.0,0,Unfurnished,7.3,126.6
+Velachery,1552.0,3,2.0,22.0,0,Fully-furnished,10.0,93.7
+Porur,1221.0,2,2.0,9.0,1,Semi-furnished,2.9,93.4
+OMR,1430.0,2,2.0,22.0,1,Unfurnished,9.8,69.0
+Adyar,2629.0,3,2.0,6.0,0,Semi-furnished,4.7,199.3
+Velachery,1911.0,3,3.0,28.0,1,Fully-furnished,0.8,135.3
+Anna Nagar,1848.0,3,2.0,25.0,0,Semi-furnished,6.4,138.7
+Velachery,2178.0,4,3.0,14.0,0,Unfurnished,3.5,152.5
+OMR,2122.0,3,2.0,7.0,0,Fully-furnished,3.4,128.9
+Adyar,2708.0,4,3.0,10.0,0,Fully-furnished,3.6,228.4
+Porur,1065.0,1,1.0,25.0,1,,1.9,57.8
+Velachery,1589.0,2,1.0,7.0,0,Unfurnished,2.2,108.2
+Velachery,1876.0,2,1.0,21.0,0,Unfurnished,0.7,110.9
+OMR,1909.0,3,3.0,6.0,0,Fully-furnished,0.9,123.2
+Anna Nagar,1282.0,2,2.0,24.0,1,Semi-furnished,6.6,93.3
+OMR,638.0,1,2.0,17.0,0,Semi-furnished,4.2,15.0
+T Nagar,1339.0,2,1.0,22.0,1,Semi-furnished,6.2,124.0
+Velachery,1120.0,2,3.0,24.0,0,Unfurnished,5.9,50.3
+Adyar,1423.0,1,1.0,0.0,1,Unfurnished,7.6,128.3
+OMR,2049.0,2,2.0,8.0,1,Semi-furnished,1.1,136.9
+OMR,1840.0,3,2.0,9.0,0,Semi-furnished,5.3,126.1
+Adyar,880.0,1,2.0,24.0,1,Semi-furnished,3.7,94.4
+Velachery,1083.0,1,2.0,27.0,0,Semi-furnished,6.2,49.9
+Adyar,1573.0,4,3.0,30.0,0,Semi-furnished,4.4,124.7
+Tambaram,2063.0,4,3.0,,0,Unfurnished,3.4,109.3
+Tambaram,1436.0,3,2.0,8.0,1,Unfurnished,4.9,85.6
+Tambaram,1582.0,3,3.0,1.0,0,Unfurnished,2.1,77.9
+Porur,679.0,1,1.0,17.0,1,Fully-furnished,8.2,36.4
+Anna Nagar,1210.0,1,1.0,14.0,1,Semi-furnished,5.4,113.7
+Velachery,1050.0,3,3.0,6.0,1,Semi-furnished,3.5,110.7
+OMR,1563.0,2,1.0,25.0,0,Unfurnished,6.1,81.8
+Velachery,1316.0,2,1.0,13.0,1,Semi-furnished,1.9,107.8
+T Nagar,998.0,2,2.0,6.0,1,,3.6,121.8
+Velachery,886.0,1,1.0,6.0,0,Semi-furnished,3.1,78.1
+T Nagar,1557.0,3,2.0,18.0,1,Fully-furnished,4.1,157.3
+Anna Nagar,1107.0,1,1.0,7.0,0,Fully-furnished,6.9,103.9
+OMR,2034.0,3,2.0,14.0,0,Unfurnished,9.5,93.8
+Porur,1521.0,2,2.0,18.0,1,Semi-furnished,1.2,117.2
+OMR,1301.0,3,3.0,15.0,0,Unfurnished,7.7,57.5
+OMR,1910.0,3,2.0,9.0,0,Unfurnished,6.8,107.5
+Porur,816.0,1,1.0,20.0,1,Unfurnished,4.7,30.6
+Anna Nagar,1911.0,3,3.0,8.0,1,Semi-furnished,3.7,161.2
+OMR,1061.0,2,2.0,5.0,1,Fully-furnished,6.3,80.5
+Adyar,1811.0,2,2.0,24.0,0,Semi-furnished,9.1,122.9
+T Nagar,1079.0,2,2.0,28.0,0,Semi-furnished,4.0,108.0
+Anna Nagar,939.0,1,1.0,10.0,1,Semi-furnished,2.6,102.4
+Adyar,472.0,1,1.0,14.0,0,Unfurnished,2.6,56.7
+OMR,1450.0,2,1.0,11.0,1,Semi-furnished,6.7,56.0
+Anna Nagar,1678.0,3,3.0,3.0,1,Unfurnished,5.3,153.3
+T Nagar,701.0,1,1.0,0.0,0,Unfurnished,4.5,100.6
+OMR,2346.0,4,3.0,9.0,0,Fully-furnished,9.9,134.2
+Tambaram,1416.0,2,1.0,26.0,1,Semi-furnished,0.9,60.7
+OMR,838.0,1,1.0,25.0,0,Semi-furnished,2.2,36.6
+Tambaram,2438.0,4,4.0,1.0,1,Fully-furnished,0.3,159.1
+OMR,1211.0,2,1.0,9.0,1,Semi-furnished,7.9,61.2
+Tambaram,2180.0,4,4.0,20.0,1,Semi-furnished,6.2,118.7
+OMR,450.0,1,1.0,1.0,1,Semi-furnished,2.3,47.7
+OMR,2538.0,4,5.0,1.0,0,Semi-furnished,9.3,163.0
+OMR,1519.0,2,2.0,4.0,1,Semi-furnished,4.5,105.2
+Adyar,1418.0,2,1.0,23.0,1,Semi-furnished,2.4,128.9
+Anna Nagar,1586.0,2,2.0,17.0,1,Semi-furnished,5.0,119.4
+Porur,820.0,2,,27.0,0,Fully-furnished,2.6,45.2
+Anna Nagar,1899.0,3,4.0,24.0,0,Unfurnished,0.3,162.0
+Tambaram,1647.0,2,1.0,1.0,0,Semi-furnished,4.8,83.7
+T Nagar,1585.0,3,3.0,25.0,1,Unfurnished,8.0,147.2
+Adyar,1123.0,1,2.0,27.0,0,Fully-furnished,6.9,100.3
+Anna Nagar,814.0,3,4.0,30.0,0,Unfurnished,1.1,98.7
+Anna Nagar,1604.0,2,2.0,20.0,0,Unfurnished,6.5,114.0
+OMR,1841.0,2,2.0,21.0,0,Semi-furnished,6.2,95.1
+T Nagar,1488.0,3,4.0,29.0,0,Unfurnished,9.3,133.6
+OMR,1312.0,2,2.0,11.0,1,Fully-furnished,7.4,79.9
+Tambaram,1146.0,2,2.0,25.0,1,Unfurnished,5.5,19.8
+T Nagar,1786.0,3,3.0,23.0,0,Semi-furnished,5.8,162.6
+Tambaram,2166.0,3,4.0,19.0,1,Unfurnished,5.8,109.5
+OMR,1336.0,2,1.0,5.0,1,Semi-furnished,7.4,63.2
+Adyar,973.0,1,1.0,27.0,0,Unfurnished,9.9,65.3
+OMR,2689.0,4,5.0,8.0,0,Semi-furnished,9.7,160.6
+Adyar,610.0,1,1.0,29.0,0,Unfurnished,0.9,60.9
+Velachery,1548.0,3,3.0,7.0,1,Semi-furnished,4.7,120.2
+Anna Nagar,1361.0,2,2.0,23.0,1,Unfurnished,8.2,92.6
+Velachery,2092.0,4,4.0,19.0,1,Fully-furnished,3.2,154.5
+Adyar,1343.0,2,2.0,2.0,0,Semi-furnished,4.9,134.7
+Velachery,555.0,2,2.0,14.0,0,Unfurnished,0.9,49.0
+Porur,828.0,3,3.0,7.0,1,Semi-furnished,7.2,53.7
+Velachery,1470.0,2,2.0,9.0,1,Semi-furnished,6.1,108.0
+Velachery,1402.0,2,1.0,1.0,0,Semi-furnished,4.1,91.0
+Tambaram,1071.0,2,2.0,30.0,1,Unfurnished,5.2,26.5
+OMR,1124.0,3,3.0,6.0,1,Unfurnished,1.2,72.4
+Adyar,607.0,1,1.0,5.0,0,Semi-furnished,1.1,92.5
+OMR,649.0,2,1.0,6.0,1,Semi-furnished,3.0,66.5
+OMR,1089.0,1,1.0,,0,Unfurnished,9.7,35.2
+Tambaram,1058.0,1,1.0,26.0,1,,9.0,42.1
+Velachery,1341.0,2,2.0,26.0,1,Unfurnished,3.4,94.4
+Tambaram,806.0,2,2.0,26.0,1,Semi-furnished,8.7,15.0
+Porur,2221.0,4,4.0,5.0,1,Unfurnished,1.2,158.8
+Velachery,510.0,2,1.0,4.0,0,Unfurnished,2.3,46.1
+Velachery,1864.0,2,1.0,27.0,0,Semi-furnished,1.6,102.0
+Velachery,1701.0,3,3.0,4.0,1,Unfurnished,3.3,133.8
+OMR,2236.0,4,4.0,27.0,0,Unfurnished,4.1,119.0
+Velachery,2133.0,3,4.0,14.0,0,,9.0,117.0
+Tambaram,741.0,2,2.0,21.0,0,Unfurnished,1.9,15.0
+Velachery,1606.0,3,2.0,16.0,1,Semi-furnished,10.0,101.1
+T Nagar,18170.0,3,3.0,8.0,1,Unfurnished,5.2,183.8
+Adyar,1911.0,2,1.0,0.0,0,Fully-furnished,4.9,200.1
+Velachery,1691.0,2,2.0,19.0,0,Unfurnished,2.2,100.6
+Velachery,1133.0,2,2.0,25.0,1,Unfurnished,1.7,96.5
+OMR,2093.0,3,3.0,1.0,1,Semi-furnished,1.4,131.4
+Porur,1368.0,2,2.0,20.0,1,Semi-furnished,4.4,81.8
+Adyar,1178.0,2,1.0,10.0,1,Unfurnished,8.5,114.7
+Anna Nagar,1526.0,2,2.0,30.0,0,Fully-furnished,2.7,109.9
+Velachery,1201.0,2,2.0,14.0,1,Unfurnished,2.4,91.2
+OMR,1088.0,1,1.0,6.0,0,Fully-furnished,2.0,71.2
+OMR,1495.0,3,3.0,24.0,1,Semi-furnished,10.0,71.4
+Porur,2786.0,4,4.0,26.0,0,,9.7,140.3
+Anna Nagar,1599.0,2,3.0,7.0,1,Semi-furnished,3.9,143.0
+Porur,1476.0,1,1.0,18.0,1,Semi-furnished,8.7,79.5
+Anna Nagar,1203.0,2,2.0,29.0,1,Fully-furnished,3.6,98.4
+T Nagar,1615.0,3,3.0,15.0,1,Semi-furnished,1.2,170.3
+OMR,827.0,2,3.0,13.0,0,Semi-furnished,7.9,49.0
+Porur,1685.0,3,3.0,24.0,0,Semi-furnished,8.3,77.2
+Tambaram,1574.0,3,3.0,0.0,0,Unfurnished,7.3,76.0
+OMR,1481.0,3,3.0,5.0,1,Semi-furnished,9.9,79.4
+Anna Nagar,1680.0,2,1.0,6.0,0,Semi-furnished,5.9,147.8
+T Nagar,1334.0,3,2.0,6.0,0,Semi-furnished,8.5,150.1
+Velachery,1777.0,3,2.0,26.0,1,Fully-furnished,2.3,121.5
+Anna Nagar,1712.0,2,2.0,19.0,0,Semi-furnished,0.9,135.8
+Velachery,1723.0,5,5.0,3.0,1,Unfurnished,4.2,128.4
+Velachery,1438.0,3,4.0,12.0,1,Unfurnished,5.1,120.3
+T Nagar,1889.0,3,3.0,1.0,0,Semi-furnished,6.3,176.1
+T Nagar,1342.0,3,2.0,23.0,1,Fully-furnished,5.7,123.5
+Anna Nagar,2097.0,3,,9.0,0,Unfurnished,2.5,164.2
+Porur,1379.0,1,1.0,1.0,0,Semi-furnished,4.9,81.4
+Adyar,2091.0,4,3.0,17.0,0,Fully-furnished,8.5,172.6
+Adyar,1567.0,3,3.0,20.0,1,Semi-furnished,7.7,137.7
+Anna Nagar,1421.0,2,2.0,2.0,1,Semi-furnished,3.6,142.0
+OMR,921.0,1,1.0,8.0,1,Semi-furnished,9.4,54.8
+OMR,1761.0,3,2.0,21.0,1,Unfurnished,6.1,85.2
+Velachery,1621.0,2,1.0,10.0,0,Fully-furnished,10.0,92.2
+T Nagar,1461.0,3,3.0,13.0,1,Unfurnished,1.3,157.8
+Tambaram,1647.0,1,1.0,21.0,1,Semi-furnished,7.8,56.7
+Tambaram,1506.0,3,3.0,7.0,0,Fully-furnished,8.7,78.8
+Anna Nagar,967.0,1,1.0,25.0,1,Semi-furnished,9.4,64.3
+T Nagar,835.0,1,1.0,5.0,0,Semi-furnished,8.9,82.2
+Velachery,1762.0,3,3.0,23.0,1,Semi-furnished,1.2,137.8
+Adyar,1531.0,2,1.0,17.0,0,Unfurnished,9.9,100.9
+Velachery,2219.0,3,3.0,30.0,1,Semi-furnished,8.5,136.8
+Velachery,2470.0,3,3.0,12.0,0,Semi-furnished,3.0,151.0
+Anna Nagar,1863.0,1,1.0,28.0,1,Fully-furnished,9.0,139.5
+Tambaram,1767.0,2,1.0,25.0,0,Semi-furnished,2.6,74.1
+Velachery,1729.0,3,3.0,19.0,1,Semi-furnished,4.5,116.8
+Adyar,1492.0,1,1.0,26.0,1,Fully-furnished,2.6,140.4
+Porur,1111.0,1,1.0,8.0,0,Semi-furnished,5.5,66.8
+Tambaram,450.0,1,1.0,3.0,1,Semi-furnished,5.2,15.5
+Anna Nagar,1831.0,3,2.0,26.0,0,Semi-furnished,4.1,136.9
+Velachery,1741.0,3,2.0,28.0,1,Unfurnished,2.8,116.9
+Velachery,1457.0,3,2.0,12.0,0,Unfurnished,0.4,113.8
+OMR,1506.0,2,2.0,26.0,1,Unfurnished,4.2,96.0
+Anna Nagar,1937.0,3,3.0,25.0,1,Semi-furnished,4.4,158.8
+Anna Nagar,1910.0,3,3.0,27.0,1,Semi-furnished,1.9,155.6
+Tambaram,1538.0,2,3.0,14.0,0,Semi-furnished,6.4,60.4
+OMR,1312.0,2,2.0,26.0,1,Semi-furnished,8.8,48.8
+OMR,1748.0,3,4.0,12.0,1,Semi-furnished,9.0,87.7
+Porur,1850.0,2,1.0,20.0,1,Semi-furnished,7.1,99.4
+Tambaram,2573.0,3,2.0,21.0,0,Unfurnished,5.6,97.9
+T Nagar,973.0,1,1.0,27.0,0,Semi-furnished,1.5,108.4
+Velachery,1695.0,3,3.0,,1,Semi-furnished,2.6,119.2
+Porur,988.0,2,1.0,21.0,0,Unfurnished,6.2,60.1
+Adyar,1206.0,2,2.0,30.0,0,Fully-furnished,8.3,82.6
+Tambaram,2643.0,4,5.0,19.0,1,Unfurnished,8.0,121.6
+OMR,1227.0,2,1.0,1.0,0,Unfurnished,6.2,59.9
+OMR,1375.0,3,3.0,4.0,0,Unfurnished,5.4,89.1
+Tambaram,1143.0,2,2.0,17.0,0,Unfurnished,0.7,48.6
+Porur,1882.0,2,3.0,22.0,0,Semi-furnished,7.0,100.1
+Tambaram,1223.0,2,3.0,3.0,0,Unfurnished,8.4,37.3
+Velachery,584.0,1,2.0,18.0,0,Semi-furnished,6.7,36.6
+Tambaram,1511.0,2,2.0,16.0,1,Semi-furnished,9.2,47.1
+Velachery,1862.0,3,3.0,3.0,1,Unfurnished,2.7,150.6
+OMR,1425.0,2,1.0,11.0,1,Unfurnished,3.5,75.7
+Anna Nagar,1518.0,3,2.0,2.0,0,Unfurnished,6.2,128.7
+Velachery,1079.0,1,1.0,24.0,0,Semi-furnished,6.0,64.2
+Porur,954.0,1,1.0,30.0,0,Semi-furnished,5.9,24.0
+Velachery,1438.0,2,2.0,1.0,0,Semi-furnished,6.2,91.4
+Tambaram,852.0,2,1.0,1.0,1,Semi-furnished,7.9,31.4
+Velachery,1207.0,1,1.0,18.0,1,,7.8,60.8
+Tambaram,925.0,3,3.0,24.0,0,Semi-furnished,8.1,18.3
+Adyar,1311.0,1,1.0,17.0,1,Semi-furnished,1.7,130.3
+Adyar,1840.0,3,2.0,19.0,0,Unfurnished,5.8,150.2
+Adyar,1413.0,2,2.0,30.0,0,Unfurnished,8.1,102.4
+Adyar,2013.0,3,4.0,6.0,0,Fully-furnished,5.7,188.2
+Porur,1618.0,3,3.0,24.0,0,Semi-furnished,9.7,71.9
+Adyar,1362.0,3,3.0,5.0,1,Unfurnished,4.5,152.7
+OMR,963.0,2,2.0,6.0,1,Semi-furnished,1.6,64.6
+Tambaram,1480.0,2,2.0,29.0,0,Semi-furnished,1.4,58.0
+Tambaram,830.0,1,1.0,3.0,0,Unfurnished,9.0,15.0
+T Nagar,1816.0,3,4.0,20.0,0,Semi-furnished,0.9,179.8
+Anna Nagar,735.0,1,1.0,2.0,1,Semi-furnished,2.4,94.6
+Velachery,710.0,1,1.0,27.0,0,Unfurnished,3.6,43.7
+T Nagar,985.0,2,1.0,19.0,1,Semi-furnished,2.8,102.7
+OMR,564.0,1,1.0,23.0,0,Unfurnished,4.7,15.0
+Velachery,1478.0,2,1.0,6.0,1,Semi-furnished,9.2,94.2
+Velachery,1026.0,2,1.0,14.0,1,Unfurnished,1.5,75.5
+Adyar,1185.0,2,1.0,28.0,1,Semi-furnished,2.8,123.9
+T Nagar,1740.0,3,2.0,4.0,0,Semi-furnished,2.4,158.9
+Tambaram,450.0,1,1.0,16.0,1,Fully-furnished,4.2,15.0
+Porur,1295.0,1,2.0,30.0,0,Unfurnished,9.0,32.5
+Anna Nagar,1604.0,1,1.0,4.0,0,Semi-furnished,0.3,136.9
+Tambaram,1946.0,3,3.0,9.0,0,Fully-furnished,8.1,92.4
+Adyar,1490.0,2,1.0,27.0,1,Unfurnished,8.5,107.1
+Velachery,1077.0,1,1.0,22.0,1,Semi-furnished,7.8,39.0
+T Nagar,1901.0,2,2.0,23.0,0,Semi-furnished,5.3,154.5
+OMR,1897.0,4,3.0,9.0,1,Semi-furnished,3.7,148.6
+Tambaram,2559.0,4,4.0,16.0,0,Semi-furnished,3.3,150.7
+Anna Nagar,2527.0,5,4.0,23.0,1,Fully-furnished,7.1,196.5
+OMR,1316.0,2,1.0,28.0,1,Unfurnished,9.6,52.7
+Tambaram,2126.0,2,2.0,0.0,1,Unfurnished,6.5,110.6
+Anna Nagar,1530.0,3,2.0,3.0,1,Fully-furnished,6.8,136.6
+Tambaram,899.0,2,2.0,20.0,1,Unfurnished,7.6,15.0
+Anna Nagar,1785.0,2,2.0,19.0,1,Unfurnished,3.2,141.7
+OMR,2094.0,2,2.0,9.0,1,Fully-furnished,7.4,115.8
+Velachery,450.0,1,1.0,19.0,1,Semi-furnished,5.9,22.7
+Anna Nagar,2106.0,3,2.0,27.0,1,Fully-furnished,0.7,150.3
+Porur,996.0,3,2.0,13.0,1,Fully-furnished,4.9,68.2
+T Nagar,2248.0,3,3.0,11.0,1,Fully-furnished,4.8,202.5
+Velachery,1544.0,3,2.0,21.0,1,Semi-furnished,9.7,80.6
+Velachery,1500.0,1,1.0,30.0,0,Semi-furnished,8.3,78.1
+Porur,2140.0,3,2.0,7.0,0,Fully-furnished,2.4,138.6
+OMR,1251.0,2,1.0,29.0,1,Fully-furnished,9.5,48.3
+Tambaram,2496.0,4,4.0,19.0,1,Fully-furnished,7.7,110.1
+OMR,928.0,2,2.0,3.0,1,Semi-furnished,7.8,47.6
+Tambaram,1113.0,3,3.0,12.0,0,Semi-furnished,5.9,57.8
+Velachery,863.0,2,1.0,2.0,0,Fully-furnished,8.2,54.9
+Adyar,1697.0,4,4.0,27.0,1,Unfurnished,7.8,144.5
+Porur,1383.0,2,2.0,13.0,1,Semi-furnished,2.1,104.1
+T Nagar,1830.0,3,2.0,14.0,1,Unfurnished,8.3,153.9
+Tambaram,1981.0,3,3.0,22.0,1,Fully-furnished,2.9,101.7
+Velachery,1826.0,4,4.0,14.0,1,Semi-furnished,5.5,128.6
+Anna Nagar,1972.0,2,2.0,1.0,1,Semi-furnished,2.0,170.6
+T Nagar,1977.0,3,3.0,10.0,0,Semi-furnished,6.6,189.4
+OMR,1372.0,2,2.0,26.0,1,Semi-furnished,5.0,65.3
+OMR,1035.0,1,2.0,27.0,0,Unfurnished,1.9,62.4
+Adyar,910.0,2,2.0,28.0,0,Semi-furnished,6.7,104.3
+OMR,1796.0,2,,7.0,0,Semi-furnished,9.7,94.0
+T Nagar,1139.0,1,1.0,0.0,0,Semi-furnished,0.4,134.1
+OMR,912.0,1,1.0,1.0,1,Unfurnished,1.9,60.3
+Velachery,978.0,1,1.0,3.0,0,Unfurnished,7.3,63.2
+Porur,1296.0,1,1.0,7.0,1,Semi-furnished,8.8,78.1
+Adyar,1525.0,3,2.0,4.0,1,Unfurnished,0.9,148.4
+OMR,1276.0,3,3.0,2.0,0,Semi-furnished,1.6,79.6
+OMR,877.0,1,1.0,20.0,0,Semi-furnished,7.1,44.3
+OMR,1681.0,1,1.0,28.0,0,Fully-furnished,2.7,93.5
+Velachery,450.0,1,1.0,5.0,0,Unfurnished,3.2,46.6
+Anna Nagar,1234.0,2,1.0,5.0,0,Fully-furnished,9.6,106.5
+Porur,1930.0,2,2.0,24.0,1,Fully-furnished,9.2,94.0
+OMR,1533.0,2,2.0,23.0,0,Unfurnished,9.7,60.5
+OMR,2005.0,2,3.0,1.0,0,Semi-furnished,3.9,128.4
+Velachery,1447.0,3,3.0,26.0,1,Semi-furnished,4.3,95.6
+Porur,1690.0,2,1.0,12.0,1,Semi-furnished,8.2,89.8
+Porur,1414.0,2,2.0,18.0,1,Fully-furnished,5.9,82.5
+Porur,1170.0,2,2.0,14.0,1,Fully-furnished,3.0,73.9
+OMR,1584.0,2,1.0,24.0,0,Fully-furnished,9.0,65.7
+Anna Nagar,1886.0,4,4.0,26.0,1,Semi-furnished,2.5,148.8
+Anna Nagar,450.0,1,1.0,16.0,1,Semi-furnished,8.4,60.9
+Anna Nagar,968.0,1,1.0,1.0,1,Semi-furnished,7.1,107.3
+OMR,450.0,1,1.0,19.0,1,Fully-furnished,0.6,33.3
+Tambaram,902.0,1,1.0,13.0,1,Unfurnished,0.9,57.3
+Anna Nagar,720.0,2,2.0,21.0,0,Semi-furnished,2.2,81.2
+Porur,1130.0,3,2.0,12.0,1,Unfurnished,8.4,67.9
+Porur,1222.0,3,3.0,16.0,0,Unfurnished,6.0,62.4
+Tambaram,1863.0,4,4.0,8.0,0,Unfurnished,7.1,95.4
+T Nagar,2003.0,4,3.0,3.0,0,Unfurnished,1.3,187.7
+Porur,958.0,2,2.0,11.0,0,Unfurnished,2.1,68.5
+Tambaram,1116.0,2,2.0,29.0,0,Unfurnished,1.0,28.6
+Tambaram,1688.0,3,3.0,11.0,1,Semi-furnished,3.4,107.6
+Velachery,1038.0,2,2.0,8.0,0,Unfurnished,8.6,62.3
+Velachery,1159.0,2,2.0,6.0,0,Unfurnished,1.6,75.8
+OMR,450.0,2,2.0,0.0,0,Unfurnished,2.6,45.0
+Tambaram,1739.0,2,2.0,,0,Unfurnished,2.6,101.6
+Anna Nagar,1500.0,1,1.0,23.0,1,Unfurnished,3.1,124.0
+Tambaram,874.0,1,1.0,16.0,0,Fully-furnished,2.1,38.1
+Adyar,688.0,2,2.0,22.0,1,Semi-furnished,6.6,89.5
+T Nagar,821.0,1,1.0,26.0,0,Unfurnished,9.8,80.9
+T Nagar,1589.0,2,2.0,7.0,0,Semi-furnished,8.3,138.8
+T Nagar,1117.0,1,1.0,29.0,0,Semi-furnished,6.9,94.4
+T Nagar,741.0,1,1.0,3.0,1,Fully-furnished,2.0,108.1
+Anna Nagar,1198.0,2,3.0,1.0,0,Semi-furnished,0.4,130.1
+Anna Nagar,1805.0,4,3.0,14.0,0,Unfurnished,2.5,151.5
+Tambaram,2007.0,3,3.0,0.0,0,Fully-furnished,6.7,120.2
+OMR,2055.0,4,5.0,17.0,1,Semi-furnished,4.1,136.5
+Adyar,1437.0,2,1.0,20.0,1,Semi-furnished,4.5,125.8
+Adyar,1508.0,3,3.0,3.0,0,Fully-furnished,2.0,173.7
+OMR,1527.0,4,4.0,17.0,0,Unfurnished,7.2,86.9
+Porur,1720.0,3,3.0,26.0,0,Unfurnished,1.9,121.8
+Velachery,1682.0,3,3.0,6.0,0,Semi-furnished,1.8,125.3
+Velachery,890.0,2,,22.0,1,Unfurnished,9.7,30.1
+OMR,1006.0,1,2.0,0.0,1,Fully-furnished,6.2,61.9
+Velachery,1185.0,2,2.0,10.0,1,Fully-furnished,2.7,96.9
+OMR,1743.0,2,1.0,27.0,1,Semi-furnished,1.8,104.9
+T Nagar,1122.0,2,1.0,16.0,1,Semi-furnished,6.6,122.9
+Adyar,990.0,1,1.0,16.0,0,Unfurnished,8.8,74.9
+Adyar,1904.0,4,4.0,9.0,1,Unfurnished,1.3,181.3
+Porur,2128.0,3,2.0,6.0,1,Semi-furnished,4.6,134.6
+Porur,920.0,2,1.0,29.0,1,Semi-furnished,1.4,51.9
+Tambaram,1313.0,2,2.0,10.0,0,Unfurnished,1.7,76.2
+Tambaram,1973.0,3,3.0,,1,Semi-furnished,4.8,100.4
+OMR,1180.0,1,1.0,4.0,0,Semi-furnished,1.4,79.2
+Anna Nagar,1853.0,4,4.0,8.0,1,Unfurnished,7.1,161.2
+T Nagar,661.0,1,1.0,12.0,0,Semi-furnished,3.9,94.3
+Tambaram,1272.0,2,1.0,30.0,0,Fully-furnished,5.4,25.2
+Tambaram,1719.0,3,3.0,13.0,0,Fully-furnished,5.1,108.8
+T Nagar,2165.0,3,3.0,1.0,0,Fully-furnished,4.5,194.3
+T Nagar,1869.0,3,2.0,1.0,1,Semi-furnished,1.0,190.3
+Adyar,558.0,2,2.0,11.0,1,Semi-furnished,4.2,83.2
+Velachery,600.0,1,1.0,26.0,1,Fully-furnished,6.9,37.9
+OMR,940.0,1,1.0,,1,Unfurnished,4.5,59.3
+Velachery,1805.0,3,2.0,,0,Semi-furnished,2.1,134.0
+OMR,1754.0,1,1.0,20.0,0,Fully-furnished,5.5,101.1
+OMR,1936.0,2,3.0,14.0,0,,5.9,111.1
+Adyar,1735.0,2,2.0,0.0,1,Semi-furnished,8.0,152.8
+Anna Nagar,1090.0,1,1.0,4.0,0,Semi-furnished,1.2,110.3
+Tambaram,1189.0,1,1.0,15.0,1,Unfurnished,4.5,78.7
+Porur,928.0,2,2.0,21.0,1,Semi-furnished,9.6,35.8
+Velachery,1806.0,3,2.0,17.0,0,Unfurnished,10.0,93.0
+Porur,738.0,1,1.0,8.0,0,Semi-furnished,5.6,72.7
+Porur,1413.0,2,2.0,21.0,1,Semi-furnished,4.7,80.8
+OMR,1507.0,2,3.0,5.0,0,Unfurnished,3.8,97.1
+Tambaram,2009.0,3,3.0,27.0,1,Unfurnished,6.1,72.6
+Porur,991.0,2,1.0,28.0,1,Unfurnished,8.5,18.3
+Porur,1585.0,3,3.0,3.0,0,Unfurnished,6.6,86.6
+Porur,871.0,2,1.0,25.0,1,Unfurnished,4.4,40.3
+Anna Nagar,1904.0,3,3.0,12.0,0,Unfurnished,8.5,136.0
+OMR,1196.0,2,3.0,28.0,1,Unfurnished,2.5,66.7
+Adyar,1224.0,2,1.0,27.0,1,Fully-furnished,7.0,110.9
+Anna Nagar,896.0,1,1.0,12.0,0,Unfurnished,7.8,67.9
+Anna Nagar,1071.0,2,1.0,3.0,0,Semi-furnished,2.9,100.3
+Velachery,1051.0,1,2.0,7.0,0,Unfurnished,2.6,66.6
+OMR,1070.0,1,1.0,3.0,1,Unfurnished,5.5,61.1
+Anna Nagar,1972.0,2,1.0,26.0,0,Semi-furnished,7.1,128.1
+Porur,878.0,1,1.0,5.0,1,Semi-furnished,5.7,58.5
+Velachery,1505.0,3,2.0,4.0,0,Semi-furnished,5.7,112.5
+Velachery,1808.0,3,3.0,16.0,0,Semi-furnished,1.1,142.9
+Tambaram,804.0,1,1.0,26.0,1,Semi-furnished,5.9,15.0
+Porur,450.0,1,1.0,13.0,1,Unfurnished,0.3,32.7
+T Nagar,1621.0,3,2.0,23.0,1,,6.2,157.6
+Tambaram,541.0,1,1.0,13.0,0,Fully-furnished,6.1,15.0
+Velachery,986.0,2,2.0,17.0,0,Fully-furnished,8.1,57.8
+Tambaram,1332.0,2,1.0,5.0,1,Unfurnished,6.1,59.7
+Adyar,1521.0,3,3.0,4.0,0,Unfurnished,5.3,147.8
+Tambaram,1245.0,1,1.0,6.0,1,Fully-furnished,6.2,63.4
+Porur,1023.0,1,1.0,26.0,0,Semi-furnished,1.5,45.0
+Porur,1887.0,2,,30.0,0,Semi-furnished,8.3,82.6
+Velachery,1496.0,3,3.0,27.0,0,Semi-furnished,1.5,96.3
+Tambaram,2360.0,4,3.0,20.0,1,Fully-furnished,4.0,139.1
+OMR,9230.0,1,1.0,20.0,1,Semi-furnished,3.9,49.6
+Velachery,1336.0,1,1.0,10.0,1,Unfurnished,8.1,65.4
+Velachery,1360.0,2,3.0,0.0,1,Unfurnished,6.9,95.5
+Velachery,1657.0,2,1.0,28.0,1,Unfurnished,1.3,115.4
+Velachery,1500.0,1,1.0,,0,Semi-furnished,9.4,101.3
+Adyar,1395.0,3,3.0,15.0,1,Unfurnished,0.3,147.2
+Anna Nagar,2379.0,4,4.0,18.0,1,Semi-furnished,4.0,193.4
+OMR,1302.0,3,2.0,2.0,0,Semi-furnished,6.5,86.1
+OMR,1607.0,2,1.0,30.0,1,Semi-furnished,0.4,82.5
+Tambaram,1479.0,3,3.0,14.0,0,Unfurnished,4.1,77.2
+Adyar,1074.0,1,1.0,5.0,0,Semi-furnished,2.5,116.5
+Anna Nagar,1762.0,3,2.0,10.0,1,Semi-furnished,7.0,127.3
+Adyar,450.0,1,2.0,,1,Unfurnished,0.2,79.9
+Porur,1965.0,3,2.0,13.0,0,Unfurnished,4.4,105.6
+Anna Nagar,595.0,1,1.0,10.0,1,Unfurnished,0.4,80.9
+Anna Nagar,1225.0,1,2.0,,0,Semi-furnished,6.0,111.7
+T Nagar,1436.0,2,3.0,12.0,1,Semi-furnished,3.2,152.6
+OMR,1135.0,2,2.0,8.0,1,Semi-furnished,9.0,72.3
+Tambaram,1120.0,1,1.0,10.0,0,Unfurnished,5.2,30.5
+Adyar,1992.0,3,2.0,20.0,0,Semi-furnished,6.1,166.6
+Velachery,2599.0,5,5.0,14.0,0,Unfurnished,1.8,195.1
+OMR,1914.0,4,4.0,2.0,0,Fully-furnished,9.9,111.3
+Tambaram,1467.0,2,1.0,9.0,0,Fully-furnished,1.7,66.5
+Anna Nagar,1066.0,1,1.0,7.0,1,Fully-furnished,9.1,109.8
+T Nagar,995.0,2,2.0,7.0,1,Semi-furnished,2.6,158.1
+OMR,1999.0,4,4.0,3.0,0,Fully-furnished,5.6,130.6
+OMR,1839.0,3,3.0,2.0,1,Semi-furnished,1.3,132.0
+Velachery,2054.0,3,3.0,3.0,1,Fully-furnished,2.2,147.2
+Tambaram,1894.0,3,3.0,29.0,0,Semi-furnished,7.5,71.7
+OMR,2058.0,3,3.0,,1,Semi-furnished,2.7,124.2
+Porur,1080.0,2,3.0,20.0,0,Unfurnished,4.7,71.8
+Porur,986.0,1,1.0,27.0,0,Semi-furnished,5.0,57.2
+T Nagar,871.0,2,1.0,20.0,0,Unfurnished,2.2,100.1
+Tambaram,1370.0,3,3.0,2.0,0,Unfurnished,7.9,65.3
+Tambaram,1286.0,1,1.0,3.0,1,Semi-furnished,6.2,47.1
+Adyar,1440.0,3,3.0,4.0,1,Unfurnished,3.5,147.1
+OMR,773.0,1,2.0,9.0,1,Semi-furnished,1.1,68.5
+Porur,1471.0,3,2.0,27.0,0,Unfurnished,4.2,73.0
+Velachery,1792.0,3,2.0,19.0,1,Unfurnished,6.9,103.4
+Porur,1423.0,2,2.0,4.0,1,Fully-furnished,8.3,96.7
+Adyar,450.0,1,1.0,8.0,0,Semi-furnished,10.0,44.8
+Anna Nagar,1371.0,2,1.0,21.0,0,Fully-furnished,0.8,125.0
+Anna Nagar,1202.0,1,2.0,15.0,0,Semi-furnished,0.2,109.4
+OMR,1847.0,3,3.0,2.0,1,Unfurnished,9.4,120.4
+Velachery,1302.0,2,2.0,27.0,0,Unfurnished,9.2,52.6
+T Nagar,1703.0,3,3.0,6.0,0,Semi-furnished,0.6,163.7
+Anna Nagar,1187.0,2,1.0,19.0,1,Fully-furnished,0.4,110.0
+Velachery,1548.0,1,1.0,7.0,1,Fully-furnished,6.6,102.5
+Velachery,1874.0,3,2.0,8.0,0,Unfurnished,7.3,129.2
+OMR,1246.0,2,1.0,6.0,1,Semi-furnished,9.8,43.4
+OMR,1539.0,3,3.0,16.0,0,Semi-furnished,9.0,87.2
+Tambaram,1465.0,3,3.0,28.0,0,Semi-furnished,4.0,74.6
+Tambaram,1692.0,3,3.0,28.0,1,Unfurnished,3.8,61.0
+Velachery,1323.0,2,2.0,26.0,0,Unfurnished,6.0,60.3
+Porur,1623.0,2,2.0,3.0,0,Unfurnished,4.5,99.5
+Porur,459.0,2,1.0,16.0,1,Semi-furnished,6.3,38.8
+Velachery,1266.0,3,3.0,3.0,0,Unfurnished,3.6,104.2
+T Nagar,1800.0,3,3.0,23.0,0,Unfurnished,9.7,146.9
+Adyar,1721.0,2,1.0,21.0,1,Fully-furnished,1.6,155.4
+OMR,896.0,2,1.0,23.0,0,Semi-furnished,5.1,42.6
+OMR,979.0,1,1.0,19.0,1,Unfurnished,7.0,40.3
+Anna Nagar,1582.0,3,3.0,6.0,1,Unfurnished,0.7,152.5
+Adyar,1563.0,2,,14.0,0,Semi-furnished,2.9,128.2
+Porur,1616.0,2,1.0,13.0,1,Unfurnished,9.4,88.8
+OMR,1414.0,2,1.0,20.0,1,Unfurnished,0.5,95.5
+T Nagar,1436.0,2,2.0,18.0,0,Semi-furnished,7.2,123.6
+Porur,1904.0,3,3.0,5.0,1,Semi-furnished,1.5,136.5
+Anna Nagar,912.0,1,1.0,4.0,0,Fully-furnished,3.8,99.7
+Anna Nagar,685.0,1,1.0,8.0,0,Unfurnished,9.3,46.4
+Velachery,1890.0,3,3.0,0.0,1,Fully-furnished,4.4,141.0
+Adyar,997.0,2,2.0,22.0,1,Semi-furnished,4.0,87.7
+OMR,1727.0,3,3.0,6.0,1,Semi-furnished,8.5,77.5
+T Nagar,1040.0,2,2.0,27.0,0,Fully-furnished,2.8,106.5
+Velachery,826.0,2,2.0,26.0,0,,5.2,52.2
+OMR,2157.0,4,3.0,18.0,1,Semi-furnished,0.5,131.5
+OMR,1346.0,2,2.0,21.0,0,Unfurnished,8.8,54.5
+Porur,672.0,1,1.0,19.0,0,Fully-furnished,5.8,15.0
+Adyar,1269.0,3,3.0,23.0,0,Semi-furnished,8.3,108.1
+OMR,1292.0,2,1.0,27.0,1,Semi-furnished,1.3,71.7
+Tambaram,766.0,1,1.0,9.0,0,Semi-furnished,7.1,15.0
+T Nagar,1610.0,3,2.0,3.0,0,Unfurnished,5.3,168.4
+Anna Nagar,1470.0,2,3.0,15.0,1,Semi-furnished,2.4,139.5
+T Nagar,2004.0,4,3.0,6.0,1,Unfurnished,5.3,193.8
+Anna Nagar,2038.0,2,,20.0,1,Unfurnished,4.0,161.8
+OMR,920.0,1,1.0,17.0,0,Semi-furnished,6.7,45.9
+Tambaram,703.0,1,1.0,18.0,1,Semi-furnished,7.1,15.0
+Porur,1210.0,1,1.0,18.0,1,Fully-furnished,1.8,75.1
+OMR,1623.0,3,2.0,21.0,0,Fully-furnished,1.1,93.0
+Porur,1085.0,1,1.0,3.0,0,Unfurnished,7.5,58.7
+OMR,2266.0,4,5.0,4.0,1,Fully-furnished,3.4,155.2
+Velachery,1345.0,2,2.0,24.0,1,Unfurnished,9.8,64.1
+Tambaram,2007.0,3,3.0,0.0,0,Fully-furnished,6.7,120.2
+Anna Nagar,1717.0,2,2.0,5.0,1,Unfurnished,3.1,137.0
+Velachery,1689.0,2,1.0,22.0,0,Fully-furnished,0.3,112.2
+Porur,2337.0,4,3.0,,0,Semi-furnished,7.4,150.3
+Anna Nagar,1104.0,2,1.0,23.0,1,Fully-furnished,1.5,110.0
+Adyar,2013.0,3,4.0,6.0,0,Fully-furnished,5.7,188.2
+Adyar,1619.0,3,2.0,0.0,1,Fully-furnished,7.2,161.2
+T Nagar,659.0,2,2.0,19.0,0,Unfurnished,5.6,84.2
+OMR,1346.0,2,2.0,21.0,0,Unfurnished,8.8,54.5
+OMR,1767.0,3,,24.0,0,Unfurnished,1.5,105.2
+OMR,1971.0,2,2.0,10.0,0,Unfurnished,10.0,91.0
+Anna Nagar,1838.0,2,2.0,18.0,1,Unfurnished,2.9,155.8
+Anna Nagar,1518.0,3,2.0,2.0,0,Unfurnished,6.2,128.7
+OMR,865.0,1,1.0,27.0,0,Fully-furnished,9.2,15.0
+Anna Nagar,1361.0,2,2.0,23.0,1,Unfurnished,8.2,92.6
+Velachery,2080.0,4,4.0,6.0,1,Semi-furnished,5.0,158.2
+Tambaram,862.0,1,1.0,2.0,0,Semi-furnished,7.9,27.1
+Anna Nagar,830.0,1,1.0,28.0,1,Unfurnished,3.6,69.9
+Adyar,2571.0,3,3.0,22.0,0,Semi-furnished,9.0,176.9
+Adyar,1170.0,2,1.0,18.0,0,Unfurnished,1.5,105.2
+Anna Nagar,1733.0,2,1.0,0.0,1,Fully-furnished,6.7,154.2
+Adyar,1811.0,2,2.0,24.0,0,Semi-furnished,9.1,122.9
+Anna Nagar,1043.0,2,2.0,5.0,0,Unfurnished,1.8,104.2
+Velachery,959.0,2,2.0,8.0,1,Unfurnished,7.7,73.8
+OMR,1316.0,2,1.0,21.0,0,Unfurnished,5.4,48.7
+Anna Nagar,1747.0,3,2.0,9.0,1,Semi-furnished,1.6,157.1
+Adyar,1026.0,1,1.0,24.0,1,Unfurnished,3.1,89.0
+Velachery,1958.0,3,2.0,1.0,1,Semi-furnished,4.6,152.2
